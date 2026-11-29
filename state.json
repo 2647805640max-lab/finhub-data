@@ -1,13 +1,13 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-11-30 04:01:56",
-  "ts": 1795982516505,
+  "generatedAt": "2026-11-30 04:31:56",
+  "ts": 1795984316182,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
     "degraded": true,
     "reason": "VPS 代理流量用尽（服务器存活），run.py 链路暂停；由本机用现有契约接管",
-    "observedAt": "2026-11-30 04:01:56",
+    "observedAt": "2026-11-30 04:31:56",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -22,7 +22,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-30 04:00:44"
+      "asOf": "2026-11-30 04:30:44"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -30,15 +30,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-30 04:00:44"
+      "asOf": "2026-11-30 04:30:44"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-11-30 04:01:35"
+      "asOf": "2026-11-30 04:31:35"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-11-30 04:01:35"
+      "asOf": "2026-11-30 04:31:35"
     }
   },
   "market": {
@@ -80,7 +80,7 @@
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2026-11-30 04:00:44"
+    "asOf": "2026-11-30 04:30:44"
   },
   "bonds": {
     "F2": {
@@ -192,14 +192,14 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-11-30 04:01:56",
+    "builtAt": "2026-11-30 04:31:56",
     "worst": "ok",
     "staleCount": 0,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2026-11-30 04:00:44",
+        "asOf": "2026-11-30 04:30:44",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -208,14 +208,14 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-11-29 08:30:48",
-        "ageDays": 0.81,
+        "ageDays": 0.83,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-11-30 04:01:35",
+        "asOf": "2026-11-30 04:31:35",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -224,7 +224,7 @@
         "id": "holdings.json",
         "label": "持仓快照",
         "asOf": "2026-11-29 23:44:21",
-        "ageDays": 0.18,
+        "ageDays": 0.2,
         "maxAgeDays": 1.5,
         "stale": false
       }
