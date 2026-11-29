@@ -1,13 +1,13 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-11-29 23:42:13",
-  "ts": 1795966933488,
+  "generatedAt": "2026-11-29 23:49:51",
+  "ts": 1795967391711,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
     "degraded": true,
     "reason": "VPS 代理流量用尽（服务器存活），run.py 链路暂停；由本机用现有契约接管",
-    "observedAt": "2026-11-29 23:42:13",
+    "observedAt": "2026-11-29 23:49:51",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -22,7 +22,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-29 23:30:44"
+      "asOf": "2026-11-29 23:44:32"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -30,15 +30,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-29 23:30:44"
+      "asOf": "2026-11-29 23:44:32"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-11-29 23:31:39"
+      "asOf": "2026-11-29 23:45:24"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-11-29 23:31:39"
+      "asOf": "2026-11-29 23:45:24"
     }
   },
   "market": {
@@ -80,7 +80,7 @@
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2026-11-29 23:30:44"
+    "asOf": "2026-11-29 23:44:32"
   },
   "bonds": {
     "F2": {
@@ -130,28 +130,28 @@
   },
   "discipline": {
     "status": "COMPLIANT",
-    "strictRiskPct": 10.71,
+    "strictRiskPct": 10.3,
     "strictRiskCapPct": 15,
     "targetStrictRiskPct": 15,
     "authorityPct": 35.92,
-    "goldPct": 27.81,
+    "goldPct": 25.66,
     "goldAlertPct": 30,
     "goldMaxPct": 35,
     "thesisGate": "valid",
     "thesisNote": "2026-11-09 用户裁定「标为已处理」结案。前置事实：2026-10-31 T1 置 false（依据：10月 PMI 49.3% 破位、新订单 49.4%、建筑业新订单 40.0%，「主动补库未转收入」成立），对应减仓执行单 18,656.00 元。当前风险仓 9,436.59 元（10.71%），已低于目标 15%、处于无交易带 [8%,22%] 内，且在年风险预算 9,692 元以内——减仓动作已完成，无待执行事项。原 invalid 标志导致每次复检重复输出 REDUCE，属于已完结动作的噪音。结案条件：本标志仅表示「旧论点的对应动作已执行完毕」，不代表宏观改善；新证据（11 月 PMI，约 11-30）若再度恶化，将重新评估并置 false。",
     "thesisUpdatedAt": 1794191096137,
-    "holdingsAsOf": "2026-11-05",
-    "holdingsAgeDays": 24,
-    "holdingsStale": true,
+    "holdingsAsOf": "2026-11-29",
+    "holdingsAgeDays": 0,
+    "holdingsStale": false,
     "positionBasis": "strict-risk-excl-gold-bond-cash-v4",
     "crossCheck": {
-      "wealth": 88112.29,
-      "risky": 9436.59,
-      "gold": 24502.67,
-      "lowRisk": 53411.24,
+      "wealth": 84513.69,
+      "risky": 8706.82,
+      "gold": 21686.47,
+      "lowRisk": 53358.61,
       "cash": 761.79,
-      "riskyPct": 10.71,
-      "goldPct": 27.81
+      "riskyPct": 10.3,
+      "goldPct": 25.66
     },
     "note": "仓位取 board.today.position（L1 真值）；crossCheck 用 finwatch 同一口径（strict-risk-excl-gold-bond-cash）从 holdings.json 自算，两者应一致，不一致就是上游口径出问题。"
   },
@@ -192,15 +192,15 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-11-29 23:42:13",
-    "worst": "critical",
-    "staleCount": 1,
+    "builtAt": "2026-11-29 23:49:51",
+    "worst": "ok",
+    "staleCount": 0,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2026-11-29 23:30:44",
-        "ageDays": 0.01,
+        "asOf": "2026-11-29 23:44:32",
+        "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
       },
@@ -208,28 +208,28 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-11-29 08:30:48",
-        "ageDays": 0.63,
+        "ageDays": 0.64,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-11-29 23:31:39",
-        "ageDays": 0.01,
+        "asOf": "2026-11-29 23:45:24",
+        "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
       },
       {
         "id": "holdings.json",
         "label": "持仓快照",
-        "asOf": "2026-11-05 22:55:34",
-        "ageDays": 24.03,
+        "asOf": "2026-11-29 23:44:21",
+        "ageDays": 0.0,
         "maxAgeDays": 1.5,
-        "stale": true
+        "stale": false
       }
     ]
   },
   "tunnelUrl": null,
-  "holdingsIntegrityStatus": "BLOCK"
+  "holdingsIntegrityStatus": "PASS"
 }
