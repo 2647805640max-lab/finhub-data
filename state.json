@@ -1,13 +1,13 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-11-29 23:38:18",
-  "ts": 1795966698575,
+  "generatedAt": "2026-11-29 23:42:13",
+  "ts": 1795966933488,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
     "degraded": true,
     "reason": "VPS 代理流量用尽（服务器存活），run.py 链路暂停；由本机用现有契约接管",
-    "observedAt": "2026-11-29 23:38:18",
+    "observedAt": "2026-11-29 23:42:13",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -192,7 +192,7 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-11-29 23:38:18",
+    "builtAt": "2026-11-29 23:42:13",
     "worst": "critical",
     "staleCount": 1,
     "items": [
@@ -216,7 +216,7 @@
         "id": "board.json",
         "label": "看板契约",
         "asOf": "2026-11-29 23:31:39",
-        "ageDays": 0.0,
+        "ageDays": 0.01,
         "maxAgeDays": 0.25,
         "stale": false
       },
