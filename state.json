@@ -1,13 +1,13 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-11-29 23:49:51",
-  "ts": 1795967391711,
+  "generatedAt": "2026-11-29 23:59:36",
+  "ts": 1795967976996,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
     "degraded": true,
     "reason": "VPS 代理流量用尽（服务器存活），run.py 链路暂停；由本机用现有契约接管",
-    "observedAt": "2026-11-29 23:49:51",
+    "observedAt": "2026-11-29 23:59:36",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -34,11 +34,11 @@
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-11-29 23:45:24"
+      "asOf": "2026-11-29 23:58:32"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-11-29 23:45:24"
+      "asOf": "2026-11-29 23:58:32"
     }
   },
   "market": {
@@ -192,7 +192,7 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-11-29 23:49:51",
+    "builtAt": "2026-11-29 23:59:36",
     "worst": "ok",
     "staleCount": 0,
     "items": [
@@ -200,7 +200,7 @@
         "id": "market-live.json",
         "label": "行情快照",
         "asOf": "2026-11-29 23:44:32",
-        "ageDays": 0.0,
+        "ageDays": 0.01,
         "maxAgeDays": 0.25,
         "stale": false
       },
@@ -208,14 +208,14 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-11-29 08:30:48",
-        "ageDays": 0.64,
+        "ageDays": 0.65,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-11-29 23:45:24",
+        "asOf": "2026-11-29 23:58:32",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -224,7 +224,7 @@
         "id": "holdings.json",
         "label": "持仓快照",
         "asOf": "2026-11-29 23:44:21",
-        "ageDays": 0.0,
+        "ageDays": 0.01,
         "maxAgeDays": 1.5,
         "stale": false
       }
