@@ -1,6 +1,6 @@
 {
     "schema":  "board/v1",
-    "generatedAt":  "2026-11-30 00:01:30",
+    "generatedAt":  "2026-11-30 00:13:22",
     "generatedBy":  "[已移除]",
     "ips":  {
                 "asOf":  "2026-11-07 22:55:52",
@@ -1706,7 +1706,7 @@
                                     },
                                     {
                                         "item":  "决策账本",
-                                        "asOf":  "2026-11-30 00:01",
+                                        "asOf":  "2026-11-30 00:13",
                                         "ageDays":  0,
                                         "stale":  false
                                     }
@@ -4720,7 +4720,7 @@
                           "fullVersion":  "仅本地 contracts/board.json（不得直接推公开仓）"
                       },
     "_freshness":  {
-                       "checkedAt":  "2026-11-30 00:01:31",
+                       "checkedAt":  "2026-11-30 00:13:24",
                        "worst":  "stale",
                        "staleCount":  3,
                        "items":  [
@@ -4728,7 +4728,7 @@
                                          "id":  "holdings",
                                          "label":  "持仓快照",
                                          "asOf":  "2026-11-29 23:44",
-                                         "ageDays":  0.01,
+                                         "ageDays":  0.02,
                                          "maxAgeDays":  1.5,
                                          "stale":  false
                                      },
@@ -4744,7 +4744,7 @@
                                          "id":  "factor-registry",
                                          "label":  "因子登记表",
                                          "asOf":  "2026-11-02 23:27",
-                                         "ageDays":  27.02,
+                                         "ageDays":  27.03,
                                          "maxAgeDays":  30,
                                          "stale":  false
                                      },
@@ -4752,7 +4752,7 @@
                                          "id":  "news-mapping",
                                          "label":  "新闻映射",
                                          "asOf":  "2026-11-02 23:26",
-                                         "ageDays":  27.02,
+                                         "ageDays":  27.03,
                                          "maxAgeDays":  30,
                                          "stale":  false
                                      },
@@ -4768,7 +4768,7 @@
                                          "id":  "decisions",
                                          "label":  "决策账本",
                                          "asOf":  "2026-11-02 23:43",
-                                         "ageDays":  27.01,
+                                         "ageDays":  27.02,
                                          "maxAgeDays":  7,
                                          "stale":  true
                                      },
@@ -4776,7 +4776,7 @@
                                          "id":  "rules",
                                          "label":  "风控规则",
                                          "asOf":  "2026-11-09 10:24",
-                                         "ageDays":  20.57,
+                                         "ageDays":  20.58,
                                          "maxAgeDays":  14,
                                          "stale":  true
                                      },
@@ -4784,7 +4784,7 @@
                                          "id":  "market-live",
                                          "label":  "行情快照",
                                          "asOf":  "2026-11-30 00:00",
-                                         "ageDays":  0,
+                                         "ageDays":  0.01,
                                          "maxAgeDays":  0.25,
                                          "stale":  false
                                      }
@@ -4793,8 +4793,8 @@
                    },
     "nationalTeam":  {
                          "ok":  true,
-                         "lastSuccess":  "2026-11-29 23:51:42",
-                         "asOf":  "2026-11-29 23:51:42",
+                         "lastSuccess":  "2026-11-30 00:06:43",
+                         "asOf":  "2026-11-30 00:06:43",
                          "note":  "",
                          "items":  [
                                        {
@@ -4976,8 +4976,8 @@
                                    ],
                          "error":  null,
                          "discipline":  "ETF 份额变化来自全市场申赎，机构/套利/个人共同参与。「净申购=国家队买入」属推断，不得写成确证。",
-                         "dateCurrent":  "2026-11-29",
-                         "datePrev":  "2026-11-28",
+                         "dateCurrent":  "2026-11-30",
+                         "datePrev":  "2026-11-29",
                          "summary":  {
                                          "total":  22,
                                          "up":  0,
@@ -4986,7 +4986,7 @@
                                      }
                      },
     "notifications":  {
-                          "generatedAt":  "2026-11-30 00:01:41",
+                          "generatedAt":  "2026-11-30 00:13:25",
                           "count":  0,
                           "byLevel":  {
                                           "urgent":  0,
@@ -5117,7 +5117,7 @@
                                }
                },
     "automation":  {
-                       "generatedAt":  "2026-11-30 00:01:44",
+                       "generatedAt":  "2026-11-30 00:13:28",
                        "jobsSha256":  "c6d339af4d374b049e4cdf4fe6790343aabf0a683f2b3f68f2c6ee724e44a521",
                        "source":  "jobs.json + \\DSH\\ 计划任务 + _audit/jobs/status.json（触发层）；harness schedule store + _audit/refresh-log.jsonl（数据层）",
                        "note":  "单向耦合：触发层(计划任务/jobs.py) → 本文件 → board.json → 页面。页面无法反向触发任务。schedules 为 Harness 历史侧，superseded=true 表示已迁出、不再是驱动者。",
@@ -5174,9 +5174,9 @@
                                             "name":  "pipeline",
                                             "title":  "数据实时性流水线",
                                             "schedule":  "every 30min",
-                                            "state":  "Running",
+                                            "state":  "Ready",
                                             "lastRunAt":  "2026-11-30 00:00:41",
-                                            "lastResult":  267009,
+                                            "lastResult":  2,
                                             "nextRunAt":  "2026-11-30 00:30:40",
                                             "level":  "warn",
                                             "exitCode":  2,
@@ -5207,12 +5207,6 @@
 
                                          ],
                        "lastRuns":  [
-                                        {
-                                            "at":  "2026-11-29T15:34:09+08:00",
-                                            "overall":  "WARN",
-                                            "durationMs":  207745,
-                                            "dataAgeMin":  2.7
-                                        },
                                         {
                                             "at":  "2026-11-29T16:04:31+08:00",
                                             "overall":  "WARN",
@@ -5326,6 +5320,12 @@
                                             "overall":  "WARN",
                                             "durationMs":  312695,
                                             "dataAgeMin":  4.4
+                                        },
+                                        {
+                                            "at":  "2026-11-30T00:09:57+08:00",
+                                            "overall":  "WARN",
+                                            "durationMs":  555075,
+                                            "dataAgeMin":  8.5
                                         }
                                     ],
                        "stats":  {
@@ -5333,8 +5333,8 @@
                                      "ok":  6,
                                      "warn":  14,
                                      "fail":  0,
-                                     "consecutiveBad":  1,
-                                     "lastRunAt":  "2026-11-29T23:49:43+08:00",
+                                     "consecutiveBad":  2,
+                                     "lastRunAt":  "2026-11-30T00:09:57+08:00",
                                      "lastOverall":  "WARN"
                                  },
                        "health":  {
@@ -5348,7 +5348,7 @@
     "holdingsIntegrity":  {
                               "status":  "PASS",
                               "canRecommend":  true,
-                              "checkedAt":  "2026-11-30T00:01:44.381834+08:00",
+                              "checkedAt":  "2026-11-30T00:13:29.481579+08:00",
                               "schemaVersion":  "1.0",
                               "issues":  [
 
@@ -5357,7 +5357,7 @@
                                              {
                                                  "id":  "holdings",
                                                  "status":  "PASS",
-                                                 "maxAgeHours":  0.29027412055555557,
+                                                 "maxAgeHours":  0.48613516083333336,
                                                  "thresholdHours":  36.0
                                              },
                                              {
@@ -5383,89 +5383,20 @@
                                          },
                               "source":  "investment-os/tools/export-holdings-integrity.py",
                               "keyId":  "board-v1",
-                              "signedDigest":  "2b7478b2989ce768985624d31065049e38cd5a8ea195505c580c35b0149298e3",
-                              "signature":  "ce65e0e1c5eba9637dbf03bcce3287cb568660e52a3656496ffb48ba4148ae3acbb30fad71e6ae2afd31577e512d3b749eaafbe0661770f9e8a6b2b50e6fb807"
+                              "signedDigest":  "05df4ab9aeaf9cdea79c054d7da42255b9e689dcde76c252a1ffe723ddbfc1ed",
+                              "signature":  "7aad5fc4621a36f063dcbc916d87768967e2e40cf88865d3d3b82968fce65ba110baf01e54f9b76acca7ff21a9dfdcd5442007e43c07af7a70ddef1b41740c0a"
                           },
     "decisionIntegrity":  {
-        "schema": "decision-integrity/v1",
-        "source": "finhub-data/tools/board_integrity.py",
-        "status": "BLOCK",
-        "canRecommend": false,
-        "checkedAt": "2026-11-30T00:02:30.661190+08:00",
-        "policy": {
-            "maxHoldingsAgeHours": 36.0,
-            "maxMarketAgeDays": 4.0,
-            "maxBoardAgeHours": 24.0,
-            "requiredIndexCodes": [
-                "sh000001",
-                "sh000300",
-                "sz399001",
-                "sz399006"
-            ],
-            "unresolvedPolicyItemsBlock": true,
-            "requiresHoldingsVerdict": true,
-            "holdingsVerdictMaxAgeHours": 24.0,
-            "requiresHoldingsVerdictSignature": true,
-            "thresholdSource": "contracts/thresholds.json",
-            "thresholdDigest": "2388dbea35bff856eca566bd579a9f304c8ed4304dc7c3bbeb53bea6aa3063d1"
-        },
-        "checks": [
-            {
-                "id": "board",
-                "maxAgeHours": 24.0
-            },
-            {
-                "id": "holdings",
-                "ageHours": 0.0,
-                "maxAgeHours": 36.0
-            },
-            {
-                "id": "holdingsVerdict",
-                "status": "PASS",
-                "maxAgeHours": 24.0,
-                "engineStatus": "PASS",
-                "engineIssues": [],
-                "canRecommend": true,
-                "checkedAt": "2026-11-30T00:01:44.381834+08:00",
-                "schemaVersion": "1.0",
-                "signatureVerified": true
-            },
-            {
-                "id": "market",
-                "indices": 4,
-                "expectedIndices": 4,
-                "maxAgeDays": 4.0
-            },
-            {
-                "id": "policy",
-                "unresolvedItems": 4,
-                "status": "BLOCK"
-            }
-        ],
-        "issues": [
-            {
-                "code": "POLICY_UNRESOLVED",
-                "message": "政策契约仍存在未裁定 warn/gap 项，暂不允许给出动作",
-                "actual": [
-                    {
-                        "name": "再平衡方式",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "风险预算",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "回撤熔断",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "交易频率上限",
-                        "status": "gap"
-                    }
-                ]
-            }
-        ],
-        "message": "决策已阻断：输入时效、行情完整性或政策口径尚未通过审计"
-    }
+                              "status":  "BLOCK",
+                              "canRecommend":  false,
+                              "checkedAt":  "2026-11-30T00:13:29.481579+08:00",
+                              "message":  "决策已阻断：政策契约仍有 4 项待裁定（再平衡方式、风险预算、回撤熔断、交易频率上限）",
+                              "issues":  [
+                                             {
+                                                 "code":  "POLICY_UNRESOLVED",
+                                                 "message":  "决策已阻断：政策契约仍有 4 项待裁定（再平衡方式、风险预算、回撤熔断、交易频率上限）"
+                                             }
+                                         ],
+                              "source":  "investment-os/tools/export-board.ps1#decisionIntegrity（由 holdingsIntegrity + IPS 状态投影；canonical 裁决 = finhub-data/tools/board_integrity.py）"
+                          }
 }
