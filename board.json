@@ -5404,5 +5404,111 @@
                               "keyId":  "board-v1",
                               "signedDigest":  "c550e98ba5246374511392f5ff1f77ddcb84a7b7f004e0e91a3c94c26ca9f513",
                               "signature":  "7b92619d26fc9b639ec92e368a18d942bcfe580e37d579d3eb18153ea34271a2e98a6ae0c3e159dcac12836e0168c50ec1c6fb34766da9751c8be00af75a5700"
-                          }
+                          },
+    "decisionIntegrity": {
+        "schema": "decision-integrity/v1",
+        "source": "finhub-data/tools/board_integrity.py",
+        "status": "BLOCK",
+        "canRecommend": false,
+        "checkedAt": "2026-11-29T16:32:10.004500+08:00",
+        "policy": {
+            "maxHoldingsAgeHours": 36.0,
+            "maxMarketAgeDays": 4.0,
+            "maxBoardAgeHours": 24.0,
+            "requiredIndexCodes": [
+                "sh000001",
+                "sh000300",
+                "sz399001",
+                "sz399006"
+            ],
+            "unresolvedPolicyItemsBlock": true,
+            "requiresHoldingsVerdict": true,
+            "holdingsVerdictMaxAgeHours": 24.0,
+            "requiresHoldingsVerdictSignature": true,
+            "thresholdSource": "contracts/thresholds.json",
+            "thresholdDigest": "2388dbea35bff856eca566bd579a9f304c8ed4304dc7c3bbeb53bea6aa3063d1"
+        },
+        "checks": [
+            {
+                "id": "board",
+                "maxAgeHours": 24.0
+            },
+            {
+                "id": "holdings",
+                "ageHours": 568.8,
+                "maxAgeHours": 36.0
+            },
+            {
+                "id": "holdingsVerdict",
+                "status": "BLOCK",
+                "maxAgeHours": 24.0,
+                "engineStatus": "BLOCK",
+                "engineIssues": [
+                    "HOLDINGS_STALE"
+                ],
+                "canRecommend": false,
+                "checkedAt": "2026-11-29T16:31:32.875588+08:00",
+                "schemaVersion": "1.0",
+                "signatureVerified": true
+            },
+            {
+                "id": "market",
+                "indices": 4,
+                "expectedIndices": 4,
+                "maxAgeDays": 4.0
+            },
+            {
+                "id": "policy",
+                "unresolvedItems": 4,
+                "status": "BLOCK"
+            }
+        ],
+        "issues": [
+            {
+                "code": "HOLDINGS_STALE",
+                "message": "持仓快照超过36小时",
+                "actual": 568.8
+            },
+            {
+                "code": "HOLDINGS_MARKED_STALE",
+                "message": "上游已标记持仓快照过期"
+            },
+            {
+                "code": "HOLDINGS_FRESHNESS_STALE",
+                "message": "全局 freshness 中的持仓快照超过36小时",
+                "actual": 23.73
+            },
+            {
+                "code": "HOLDINGS_VERDICT_BLOCK",
+                "message": "引擎闸门 A 判定持仓输入不可用于决策，数据仓必须一并阻断",
+                "actual": [
+                    "HOLDINGS_STALE"
+                ],
+                "engineStatus": "BLOCK"
+            },
+            {
+                "code": "POLICY_UNRESOLVED",
+                "message": "政策契约仍存在未裁定 warn/gap 项，暂不允许给出动作",
+                "actual": [
+                    {
+                        "name": "再平衡方式",
+                        "status": "warn"
+                    },
+                    {
+                        "name": "风险预算",
+                        "status": "warn"
+                    },
+                    {
+                        "name": "回撤熔断",
+                        "status": "warn"
+                    },
+                    {
+                        "name": "交易频率上限",
+                        "status": "gap"
+                    }
+                ]
+            }
+        ],
+        "message": "决策已阻断：输入时效、行情完整性或政策口径尚未通过审计"
+    }
 }
