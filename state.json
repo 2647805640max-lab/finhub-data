@@ -1,13 +1,13 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-11-30 14:05:19",
-  "ts": 1796018719007,
+  "generatedAt": "2026-11-30 14:35:09",
+  "ts": 1796020509513,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
     "degraded": true,
     "reason": "VPS 代理流量用尽（服务器存活），run.py 链路暂停；由本机用现有契约接管",
-    "observedAt": "2026-11-30 14:05:19",
+    "observedAt": "2026-11-30 14:35:09",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -22,7 +22,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-30 14:00:52"
+      "asOf": "2026-11-30 14:30:44"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -30,15 +30,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-11-30 14:00:52"
+      "asOf": "2026-11-30 14:30:44"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-11-30 14:01:44"
+      "asOf": "2026-11-30 14:31:57"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-11-30 14:01:44"
+      "asOf": "2026-11-30 14:31:57"
     }
   },
   "market": {
@@ -46,41 +46,41 @@
       {
         "code": "sh000300",
         "name": "沪深300",
-        "price": 4090.35,
-        "chg": 27.29,
-        "chgPct": 0.67,
-        "asOf": "2026-11-30 14:00:48",
+        "price": 4108.38,
+        "chg": 45.32,
+        "chgPct": 1.12,
+        "asOf": "2026-11-30 14:30:42",
         "note": "本机 market-live.json（腾讯指数源）"
       },
       {
         "code": "sz399001",
         "name": "深证成指",
-        "price": 11070.46,
-        "chg": 256.44,
-        "chgPct": 2.37,
-        "asOf": "2026-11-30 14:00:48",
+        "price": 11143.14,
+        "chg": 329.12,
+        "chgPct": 3.04,
+        "asOf": "2026-11-30 14:30:39",
         "note": "本机 market-live.json（腾讯指数源）"
       },
       {
         "code": "sz399006",
         "name": "创业板指",
-        "price": 2513.66,
-        "chg": 69.7,
-        "chgPct": 2.85,
-        "asOf": "2026-11-30 14:00:48",
+        "price": 2544.34,
+        "chg": 100.38,
+        "chgPct": 4.11,
+        "asOf": "2026-11-30 14:30:39",
         "note": "本机 market-live.json（腾讯指数源）"
       },
       {
         "code": "sh000001",
         "name": "上证指数",
-        "price": 3649.51,
-        "chg": 43.02,
-        "chgPct": 1.19,
-        "asOf": "2026-11-30 14:00:48",
+        "price": 3661.17,
+        "chg": 54.68,
+        "chgPct": 1.52,
+        "asOf": "2026-11-30 14:30:42",
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2026-11-30 14:00:52"
+    "asOf": "2026-11-30 14:30:44"
   },
   "bonds": {
     "F2": {
@@ -101,29 +101,29 @@
   },
   "commodity": {
     "OIL": {
-      "price": 92.032,
+      "price": 92.174,
       "prev": null,
       "chgPct": null,
-      "time": "14:00:51",
-      "asOf": "2026-11-30 14:00:51",
+      "time": "14:30:38",
+      "asOf": "2026-11-30 14:30:38",
       "label": "布伦特原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "CL": {
-      "price": 84.267,
+      "price": 84.381,
       "prev": null,
       "chgPct": null,
-      "time": "14:00:50",
-      "asOf": "2026-11-30 14:00:50",
+      "time": "14:30:38",
+      "asOf": "2026-11-30 14:30:38",
       "label": "纽约原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "XAU": {
-      "price": 3688.44,
+      "price": 3687.36,
       "prev": null,
       "chgPct": null,
-      "time": "14:00:52",
-      "asOf": "2026-11-30 14:00:52",
+      "time": "14:30:43",
+      "asOf": "2026-11-30 14:30:43",
       "label": "纽约黄金",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     }
@@ -192,14 +192,14 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-11-30 14:05:19",
+    "builtAt": "2026-11-30 14:35:09",
     "worst": "ok",
     "staleCount": 0,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2026-11-30 14:00:52",
+        "asOf": "2026-11-30 14:30:44",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -208,14 +208,14 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-11-30 08:30:49",
-        "ageDays": 0.23,
+        "ageDays": 0.25,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-11-30 14:01:44",
+        "asOf": "2026-11-30 14:31:57",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -224,7 +224,7 @@
         "id": "holdings.json",
         "label": "持仓快照",
         "asOf": "2026-11-29 23:44:21",
-        "ageDays": 0.6,
+        "ageDays": 0.62,
         "maxAgeDays": 1.5,
         "stale": false
       }
