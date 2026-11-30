@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01 05:40:18",
- "ts": 1796074818417,
+ "generatedAt": "2026-12-01 06:11:25",
+ "ts": 1796076685800,
  "overseas": {
   "fetchedAt": 1795085023665,
   "quotes": {
@@ -839,7 +839,7 @@
     "amount": 92754534.0
    }
   ],
-  "fetchedAt": 1796074818627
+  "fetchedAt": 1796076686045
  },
  "bonds": {
   "asof": "2026-11-30",
@@ -864,22 +864,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 90.706,
+   "price": 90.55,
    "prev": 90.84,
-   "chgPct": -0.15,
-   "time": "05:40:01"
+   "chgPct": -0.32,
+   "time": "06:05:51"
   },
   "CL": {
-   "price": 82.611,
+   "price": 82.485,
    "prev": 83.08,
-   "chgPct": -0.56,
-   "time": "05:40:17"
+   "chgPct": -0.72,
+   "time": "05:59:59"
   },
   "XAU": {
-   "price": 3626.29,
+   "price": 3626.59,
    "prev": 3654.15,
-   "chgPct": -0.76,
-   "time": "05:40:00"
+   "chgPct": -0.75,
+   "time": "05:58:00"
   }
  },
  "engine": {
@@ -997,7 +997,7 @@
     "kind": "idx",
     "price": 9438.7088,
     "chgPct": 2.74,
-    "asof": "2026-12-01 05:40"
+    "asof": "2026-12-01 06:11"
    },
    {
     "code": "int_hangseng",
@@ -1035,7 +1035,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1796074819919
+  "fetchedAt": 1796076687461
  },
  "causal": {
   "tier": "causal",
@@ -1150,7 +1150,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-11-27",
-  "builtAt": "2026-12-01 05:40:20",
+  "builtAt": "2026-12-01 06:11:27",
   "yields": {
    "record": {
     "value": 4.94,
@@ -1172,32 +1172,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-01 05:40:20"
+  "checkedAt": "2026-12-01 06:11:27"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-01 05:40:20"
- },
- "discipline": {
-  "status": "COMPLIANT",
-  "strictRiskPct": 7.76,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 31.22,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": []
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "HOLD_NO_NEW_RISK",
- "disciplineAsOf": "2026-11-30",
- "disciplineGeneratedAt": "2026-11-30T21:41:10.580Z"
+  "observedAt": "2026-12-01 06:11:27"
+ }
 }
