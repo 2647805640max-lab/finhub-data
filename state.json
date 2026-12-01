@@ -487,16 +487,16 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-01 18:17:30",
+  "builtAt": "2026-12-01 18:48:26",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 29,
+   "newItems": 32,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 326,
+   "recent": 343,
    "clusters": [
     {
      "keyword": "预期",
@@ -508,12 +508,30 @@
      ]
     },
     {
+     "keyword": "万股",
+     "n": 7,
+     "sample": [
+      "生益电子：截至11月30日已累计回购180.35万股 支付金额1.3亿元",
+      "亨通光电：截至11月30日已累计回购105万股 支付金额3853.48万元",
+      "海光信息今日大宗交易折价成交75.49万股 成交额1.4亿元"
+     ]
+    },
+    {
      "keyword": "月制造业",
      "n": 6,
      "sample": [
       "印度11月制造业PMI终值为55.7，预期55.3",
       "俄罗斯11月制造业PMI降至48.9",
       "欧元区11月制造业PMI为53"
+     ]
+    },
+    {
+     "keyword": "截至",
+     "n": 6,
+     "sample": [
+      "生益电子：截至11月30日已累计回购180.35万股 支付金额1.3亿元",
+      "亨通光电：截至11月30日已累计回购105万股 支付金额3853.48万元",
+      "天孚通信：截至11月30日已累计回购102万股 耗资1.26亿元"
      ]
     },
     {
@@ -535,6 +553,15 @@
      ]
     },
     {
+     "keyword": "英伟达",
+     "n": 5,
+     "sample": [
+      "英伟达：美光宣布在美国投资超2500亿美元建设先进半导体制造及研发设施",
+      "英伟达：AI基础设施建设预计2026年为美国GDP贡献4850亿美元 支持超10万个就业岗位",
+      "英伟达Groq 3 LPX实现量子纠错突破 解码准确率提高5倍、速度提升14倍"
+     ]
+    },
+    {
      "keyword": "评级",
      "n": 4,
      "sample": [
@@ -542,63 +569,36 @@
       "高盛：存储器股短期正面催化剂或有限 重申三星电子及SK海力士“买入”评级",
       "中金：下调六福集团目标价至24.76港元 维持“跑赢行业”评级"
      ]
-    },
-    {
-     "keyword": "万股",
-     "n": 4,
-     "sample": [
-      "生益电子：截至11月30日已累计回购180.35万股 支付金额1.3亿元",
-      "亨通光电：截至11月30日已累计回购105万股 支付金额3853.48万元",
-      "海光信息今日大宗交易折价成交75.49万股 成交额1.4亿元"
-     ]
-    },
-    {
-     "keyword": "截至",
-     "n": 4,
-     "sample": [
-      "生益电子：截至11月30日已累计回购180.35万股 支付金额1.3亿元",
-      "亨通光电：截至11月30日已累计回购105万股 支付金额3853.48万元",
-      "天孚通信：截至11月30日已累计回购102万股 耗资1.26亿元"
-     ]
-    },
-    {
-     "keyword": "取得不超",
-     "n": 4,
-     "sample": [
-      "广电电气：取得不超0.72亿元股票回购专项贷款承诺函",
-      "坤泰股份：取得不超3600万元股票回购专项贷款承诺函",
-      "海鸥股份：取得不超2.7亿元股票回购专项贷款承诺函"
-     ]
     }
    ]
   },
   "cards": [],
   "watchlist": [
    {
+    "event": "地缘冲突",
+    "confidence": "mid",
+    "keywords": [
+     "谈判"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
+     "黄金",
+     "原油"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
+   },
+   {
     "event": "经济数据",
     "confidence": "mid",
     "keywords": [
      "cpi",
-     "pmi",
      "gdp"
     ],
     "clusterDocs": 0,
     "buckets": [
      "权益",
      "债券"
-    ],
-    "type": "watch",
-    "note": "单关键词或密度不足，只进观察清单"
-   },
-   {
-    "event": "异动行情",
-    "confidence": "mid",
-    "keywords": [
-     "暴跌"
-    ],
-    "clusterDocs": 0,
-    "buckets": [
-     "权益"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
@@ -609,7 +609,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-01 18:17:30",
+  "builtAt": "2026-12-01 18:48:26",
   "inSession": false,
   "items": [
    {
@@ -617,7 +617,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-01 18:13",
+    "asof": "2026-12-01 18:43",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 26,
@@ -631,7 +631,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-01 16:00",
-    "ageHours": 2.3,
+    "ageHours": 2.8,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -643,7 +643,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-01 18:17",
+    "asof": "2026-12-01 18:48",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -656,7 +656,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-01 18:17",
+    "asof": "2026-12-01 18:48",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -669,7 +669,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-01 18:13",
+    "asof": "2026-12-01 18:44",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -682,7 +682,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-01 18:13",
+    "asof": "2026-12-01 18:43",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -695,7 +695,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-01 18:13",
+    "asof": "2026-12-01 18:44",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -709,7 +709,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-01 16:00",
-    "ageHours": 2.3,
+    "ageHours": 2.8,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -722,7 +722,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-01 16:00",
-    "ageHours": 2.3,
+    "ageHours": 2.8,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -735,7 +735,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-11-30 16:00",
-    "ageHours": 26.3,
+    "ageHours": 26.8,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -747,7 +747,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-01 18:17",
+    "asof": "2026-12-01 18:48",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -761,7 +761,7 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 26.3,
+    "ageHours": 26.8,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -1259,7 +1259,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-11-30",
-  "builtAt": "2026-12-01 18:44:09"
+  "builtAt": "2026-12-01 18:44:09",
+  "yields": {
+   "record": {
+    "value": 4.93,
+    "date": "2026-11-30",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 4.94,
+    "date": "2026-11-27",
+    "src": "FRED"
+   },
+   "deltaBp": -1.0,
+   "verdict": "日期不同（记录源 2026-11-30 / 校验源 2026-11-27），差值 -1bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1274,5 +1288,25 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-01 18:48:10"
- }
+ },
+ "discipline": {
+  "status": "COMPLIANT",
+  "strictRiskPct": 7.76,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 31.22,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": []
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "HOLD_NO_NEW_RISK",
+ "disciplineAsOf": "2026-11-30",
+ "disciplineGeneratedAt": "2026-12-01T10:48:26.944Z"
 }
