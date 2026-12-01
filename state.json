@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01 15:07:45",
- "ts": 1796108865274,
+ "generatedAt": "2026-12-01 15:09:58",
+ "ts": 1796108998943,
  "source": "vps",
  "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 116554755.0
    }
   ],
-  "fetchedAt": 1796108866165
+  "fetchedAt": 1796108999853
  },
  "bonds": {
   "asof": "2026-11-30",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1796108867088,
+  "fetchedAt": 1796109000867,
   "quotes": {
    "items": [
     {
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22752.02,
-     "chgPct": -0.66,
-     "asof": "2026-12-01 06:52"
+     "price": 22757.55,
+     "chgPct": -0.63,
+     "asof": "2026-12-01 06:54"
     },
     {
      "code": "^DJI",
@@ -181,26 +181,26 @@
      "kind": "idx",
      "unit": "",
      "price": 104.39,
-     "chgPct": -0.0,
-     "asof": "2026-12-01 06:57"
+     "chgPct": 0.0,
+     "asof": "2026-12-01 06:59"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3671.6,
-     "chgPct": 0.16,
-     "asof": "2026-12-01 06:57"
+     "price": 3672.3,
+     "chgPct": 0.18,
+     "asof": "2026-12-01 06:59"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 83.92,
-     "chgPct": 1.84,
-     "asof": "2026-12-01 06:57"
+     "price": 83.89,
+     "chgPct": 1.81,
+     "asof": "2026-12-01 07:00"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.61,
-     "chgPct": 1.09,
-     "asof": "2026-12-01 06:57"
+     "chgPct": 1.15,
+     "asof": "2026-12-01 06:59"
     },
     {
      "code": "^TNX",
@@ -217,7 +217,7 @@
      "kind": "yld",
      "unit": "%",
      "price": 4.92,
-     "chgPct": -50.07,
+     "chgPct": -0.26,
      "asof": "2026-11-30 19:59"
     },
     {
@@ -226,12 +226,12 @@
      "kind": "yld",
      "unit": "%",
      "price": 5.3,
-     "chgPct": -50.11,
+     "chgPct": -0.45,
      "asof": "2026-11-30 19:59"
     }
    ],
    "errors": null,
-   "fetchedAt": 1796108868441
+   "fetchedAt": 1796109002229
   },
   "fred": {
    "items": [
@@ -608,9 +608,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22752.02,
-    "chgPct": -0.66,
-    "asof": "2026-12-01 06:52",
+    "price": 22757.55,
+    "chgPct": -0.63,
+    "asof": "2026-12-01 06:54",
     "src": "yahoo"
    },
    {
@@ -681,26 +681,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1796108870228
+  "fetchedAt": 1796109003562
  },
  "commodity": {
   "OIL": {
-   "price": 92.176,
+   "price": 92.23,
    "prev": 90.44,
-   "chgPct": 1.92,
-   "time": "15:07:41"
+   "chgPct": 1.98,
+   "time": "15:10:01"
   },
   "CL": {
-   "price": 83.99,
+   "price": 84.027,
    "prev": 82.4,
-   "chgPct": 1.93,
-   "time": "15:07:48"
+   "chgPct": 1.97,
+   "time": "15:10:03"
   },
   "XAU": {
-   "price": 3646.95,
+   "price": 3647.52,
    "prev": 3626.59,
-   "chgPct": 0.56,
-   "time": "15:07:00"
+   "chgPct": 0.58,
+   "time": "15:09:00"
   }
  },
  "engine": {
@@ -813,7 +813,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-01T15:07:55.408522+08:00",
+   "checkedAt": "2026-12-01T15:10:10.769465+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -917,7 +917,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": -0.66,
+     "chgPct": -0.63,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -967,7 +967,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-11-30",
-  "builtAt": "2026-12-01 15:07:58"
+  "builtAt": "2026-12-01 15:10:13"
  },
  "freshness": {
   "builtAt": "2026-12-01 15:00:12",
