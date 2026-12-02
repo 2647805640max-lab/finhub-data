@@ -1,6 +1,6 @@
 {
     "schema":  "board/v1",
-    "generatedAt":  "2026-12-02 20:01:25",
+    "generatedAt":  "2026-12-02 20:31:27",
     "generatedBy":  "[已移除]",
     "ips":  {
                 "asOf":  "2026-11-07 22:55:52",
@@ -50,7 +50,7 @@
                           ],
                 "alerts":  [
                                "回撤熔断当前 computable=False（截至 2026-12-02）：组合同步点仅 1 个（需 ≥3），回撤算不出（不是\"没风险\"，是\"看不见\"）",
-                               "持仓快照停在 2026-12-02（0.7 天前）：其后的组合回撤从未被观测（不是\"没风险\"，是\"看不见\"）",
+                               "持仓快照停在 2026-12-02（0.8 天前）：其后的组合回撤从未被观测（不是\"没风险\"，是\"看不见\"）",
                                "10-25 减仓执行单由推演直接产出，违反 PROJECT.md §7.5 第 2 条（推演不直接触发交易）"
                            ],
                 "footer":  "口径根 = investment-engine 源码；契约 = contracts/engine-policy.json（带源码 sha256）"
@@ -1652,7 +1652,7 @@
                                    "authorityPct":  35.92,
                                    "hardMaxPct":  15,
                                    "dataAsOf":  "2026-12-02",
-                                   "dataAgeDays":  0.7,
+                                   "dataAgeDays":  0.8,
                                    "stale":  false,
                                    "note":  "L1 真值：直接由 holdings.json 快照按名称归类算四桶；无快照时才回落 metrics 派生值",
                                    "source":  "holdings.json（用户上传快照，非推算）"
@@ -1695,7 +1695,7 @@
                                     {
                                         "item":  "持仓快照 holdings.json",
                                         "asOf":  "2026-12-02",
-                                        "ageDays":  0.7,
+                                        "ageDays":  0.8,
                                         "stale":  false
                                     },
                                     {
@@ -1706,7 +1706,7 @@
                                     },
                                     {
                                         "item":  "决策账本",
-                                        "asOf":  "2026-12-02 20:01",
+                                        "asOf":  "2026-12-02 20:31",
                                         "ageDays":  0,
                                         "stale":  false
                                     }
@@ -1714,7 +1714,7 @@
                   "drawdown":  {
                                    "observable":  false,
                                    "asOf":  "2026-12-02",
-                                   "reason":  "持仓快照停在 2026-12-02（0.7 天前）；组合同步点仅 1 个（需 ≥3），组合回撤不可观测（不是\"没风险\"，是\"看不见\"）",
+                                   "reason":  "持仓快照停在 2026-12-02（0.8 天前）；组合同步点仅 1 个（需 ≥3），组合回撤不可观测（不是\"没风险\"，是\"看不见\"）",
                                    "valuePct":  null
                                },
                   "positionHistory":  [
@@ -2014,7 +2014,7 @@
                 },
     "qis":  {
                 "schema":  "factors-qis/v1",
-                "generatedAt":  "2026-12-02 20:00:43",
+                "generatedAt":  "2026-12-02 20:30:44",
                 "producer":  "tools/qis-factors.py（因子演算唯一生产者）",
                 "consumer":  "08:45 推演任务只读本文件，不得自行演算或自行判阈",
                 "caliber_status":  "registered_production",
@@ -2088,76 +2088,76 @@
                                                   }
                                               ]
                              },
-                "cacheAgeSeconds":  1797.5,
+                "cacheAgeSeconds":  1798.5,
                 "cacheAgeSecondsBySymbol":  {
-                                                "sh510050":  1797.5,
-                                                "sh510170":  1796.9,
-                                                "sh510210":  1796.4,
-                                                "sh510300":  1795.8,
-                                                "sh510500":  1795.3,
-                                                "sh512010":  1793.6,
-                                                "sh512070":  1793.0,
-                                                "sh512170":  1792.5,
-                                                "sh512200":  1791.9,
-                                                "sh512400":  1791.4,
-                                                "sh512580":  1790.8,
-                                                "sh512660":  1790.3,
-                                                "sh512690":  1789.7,
-                                                "sh512800":  1789.2,
-                                                "sh512880":  1788.6,
-                                                "sh512890":  1788.1,
-                                                "sh512940":  1787.5,
-                                                "sh512950":  1786.9,
-                                                "sh512980":  1786.4,
-                                                "sh515030":  1785.8,
-                                                "sh515070":  1785.2,
-                                                "sh515170":  1784.6,
-                                                "sh515210":  1784.1,
-                                                "sh515220":  1783.5,
-                                                "sh515790":  1782.9,
-                                                "sh515880":  1782.3,
-                                                "sh516110":  1781.8,
-                                                "sh516150":  1781.3,
-                                                "sh516160":  1780.8,
-                                                "sh516510":  1780.2,
-                                                "sh516860":  1779.6,
-                                                "sh516970":  1779.1,
-                                                "sh517520":  1778.5,
-                                                "sh518850":  1778.0,
-                                                "sh518880":  1777.4,
-                                                "sh560080":  1776.8,
-                                                "sh560780":  1776.3,
-                                                "sh562500":  1775.7,
-                                                "sh562960":  1775.2,
-                                                "sh588000":  1774.6,
-                                                "sh588080":  1774.0,
-                                                "sh588200":  1773.5,
-                                                "sz159157":  1772.9,
-                                                "sz159327":  1772.3,
-                                                "sz159545":  1771.8,
-                                                "sz159566":  1771.2,
-                                                "sz159570":  1770.7,
-                                                "sz159611":  1770.1,
-                                                "sz159625":  1769.6,
-                                                "sz159666":  1769.1,
-                                                "sz159732":  1768.5,
-                                                "sz159745":  1768.0,
-                                                "sz159755":  1767.4,
-                                                "sz159766":  1766.9,
-                                                "sz159825":  1766.3,
-                                                "sz159852":  1765.7,
-                                                "sz159859":  1765.1,
-                                                "sz159865":  1764.6,
-                                                "sz159869":  1764.0,
-                                                "sz159870":  1763.5,
-                                                "sz159928":  1762.9,
-                                                "sz159934":  1762.3,
-                                                "sz159937":  1761.8,
-                                                "sz159949":  1761.3,
-                                                "sz159981":  1760.7,
-                                                "sz159995":  1760.1,
-                                                "sz159996":  1759.6,
-                                                "sz159998":  1759.0
+                                                "sh510050":  1798.5,
+                                                "sh510170":  1797.9,
+                                                "sh510210":  1797.4,
+                                                "sh510300":  1796.9,
+                                                "sh510500":  1796.3,
+                                                "sh512010":  1794.7,
+                                                "sh512070":  1794.2,
+                                                "sh512170":  1793.7,
+                                                "sh512200":  1793.1,
+                                                "sh512400":  1792.6,
+                                                "sh512580":  1792.1,
+                                                "sh512660":  1791.5,
+                                                "sh512690":  1791.0,
+                                                "sh512800":  1790.4,
+                                                "sh512880":  1789.9,
+                                                "sh512890":  1789.4,
+                                                "sh512940":  1788.9,
+                                                "sh512950":  1788.4,
+                                                "sh512980":  1787.8,
+                                                "sh515030":  1787.3,
+                                                "sh515070":  1786.8,
+                                                "sh515170":  1786.2,
+                                                "sh515210":  1785.7,
+                                                "sh515220":  1785.1,
+                                                "sh515790":  1784.6,
+                                                "sh515880":  1784.0,
+                                                "sh516110":  1783.5,
+                                                "sh516150":  1782.9,
+                                                "sh516160":  1782.4,
+                                                "sh516510":  1781.8,
+                                                "sh516860":  1781.3,
+                                                "sh516970":  1780.8,
+                                                "sh517520":  1780.2,
+                                                "sh518850":  1779.7,
+                                                "sh518880":  1779.1,
+                                                "sh560080":  1778.6,
+                                                "sh560780":  1778.0,
+                                                "sh562500":  1777.5,
+                                                "sh562960":  1777.0,
+                                                "sh588000":  1776.4,
+                                                "sh588080":  1775.9,
+                                                "sh588200":  1775.3,
+                                                "sz159157":  1774.8,
+                                                "sz159327":  1774.3,
+                                                "sz159545":  1773.7,
+                                                "sz159566":  1773.2,
+                                                "sz159570":  1772.7,
+                                                "sz159611":  1772.2,
+                                                "sz159625":  1771.6,
+                                                "sz159666":  1771.1,
+                                                "sz159732":  1770.6,
+                                                "sz159745":  1770.0,
+                                                "sz159755":  1769.5,
+                                                "sz159766":  1769.0,
+                                                "sz159825":  1768.4,
+                                                "sz159852":  1767.9,
+                                                "sz159859":  1767.4,
+                                                "sz159865":  1766.9,
+                                                "sz159869":  1766.3,
+                                                "sz159870":  1765.8,
+                                                "sz159928":  1765.2,
+                                                "sz159934":  1764.7,
+                                                "sz159937":  1764.2,
+                                                "sz159949":  1763.7,
+                                                "sz159981":  1763.2,
+                                                "sz159995":  1762.6,
+                                                "sz159996":  1762.1,
+                                                "sz159998":  1761.5
                                             },
                 "refresh":  {
                                 "ok":  true,
@@ -4736,7 +4736,7 @@
                           "fullVersion":  "仅本地 contracts/board.json（不得直接推公开仓）"
                       },
     "_freshness":  {
-                       "checkedAt":  "2026-12-02 20:01:26",
+                       "checkedAt":  "2026-12-02 20:31:28",
                        "worst":  "stale",
                        "staleCount":  3,
                        "items":  [
@@ -4744,7 +4744,7 @@
                                          "id":  "holdings",
                                          "label":  "持仓快照",
                                          "asOf":  "2026-12-02 02:22",
-                                         "ageDays":  0.74,
+                                         "ageDays":  0.76,
                                          "maxAgeDays":  1.5,
                                          "stale":  false
                                      },
@@ -4752,7 +4752,7 @@
                                          "id":  "engine-policy",
                                          "label":  "引擎政策契约",
                                          "asOf":  "2026-11-07 22:55",
-                                         "ageDays":  24.88,
+                                         "ageDays":  24.9,
                                          "maxAgeDays":  14,
                                          "stale":  true
                                      },
@@ -4760,7 +4760,7 @@
                                          "id":  "factor-registry",
                                          "label":  "因子登记表",
                                          "asOf":  "2026-11-02 23:27",
-                                         "ageDays":  29.86,
+                                         "ageDays":  29.88,
                                          "maxAgeDays":  30,
                                          "stale":  false
                                      },
@@ -4768,7 +4768,7 @@
                                          "id":  "news-mapping",
                                          "label":  "新闻映射",
                                          "asOf":  "2026-11-02 23:26",
-                                         "ageDays":  29.86,
+                                         "ageDays":  29.88,
                                          "maxAgeDays":  30,
                                          "stale":  false
                                      },
@@ -4776,7 +4776,7 @@
                                          "id":  "chain-rules",
                                          "label":  "推演规则",
                                          "asOf":  "2026-11-02 23:23",
-                                         "ageDays":  29.86,
+                                         "ageDays":  29.88,
                                          "maxAgeDays":  30,
                                          "stale":  false
                                      },
@@ -4784,7 +4784,7 @@
                                          "id":  "decisions",
                                          "label":  "决策账本",
                                          "asOf":  "2026-11-02 23:43",
-                                         "ageDays":  29.85,
+                                         "ageDays":  29.87,
                                          "maxAgeDays":  7,
                                          "stale":  true
                                      },
@@ -4792,14 +4792,14 @@
                                          "id":  "rules",
                                          "label":  "风控规则",
                                          "asOf":  "2026-11-09 10:24",
-                                         "ageDays":  23.4,
+                                         "ageDays":  23.42,
                                          "maxAgeDays":  14,
                                          "stale":  true
                                      },
                                      {
                                          "id":  "market-live",
                                          "label":  "行情快照",
-                                         "asOf":  "2026-12-02 20:00",
+                                         "asOf":  "2026-12-02 20:30",
                                          "ageDays":  0,
                                          "maxAgeDays":  0.25,
                                          "stale":  false
@@ -4809,8 +4809,8 @@
                    },
     "nationalTeam":  {
                          "ok":  true,
-                         "lastSuccess":  "2026-12-02 19:58:07",
-                         "asOf":  "2026-12-02 19:58:07",
+                         "lastSuccess":  "2026-12-02 20:28:12",
+                         "asOf":  "2026-12-02 20:28:12",
                          "note":  "",
                          "items":  [
                                        {
@@ -5002,7 +5002,7 @@
                                      }
                      },
     "notifications":  {
-                          "generatedAt":  "2026-12-02 20:01:39",
+                          "generatedAt":  "2026-12-02 20:31:30",
                           "count":  0,
                           "byLevel":  {
                                           "urgent":  0,
@@ -5015,7 +5015,7 @@
                           "policy":  "通知内容脱敏：不含金额、不含持仓名称；明细需解锁查看"
                       },
     "market":  {
-                   "generatedAt":  "2026-12-02 20:00:42",
+                   "generatedAt":  "2026-12-02 20:30:43",
                    "source":  "qt.gtimg.cn（指数）+ hq.sinajs.cn（外盘/汇率）",
                    "note":  "cn10y / us30y 无可用公开接口，已如实标 missing；下游不得把缺失当 0 或沿用旧值。",
                    "okCount":  5,
@@ -5068,12 +5068,12 @@
                                                  "ok":  true,
                                                  "kind":  "quote",
                                                  "error":  null,
-                                                 "asOf":  "2026-12-02 20:00:39",
+                                                 "asOf":  "2026-12-02 20:30:42",
                                                  "value":  {
                                                                "code":  "hf_OIL",
                                                                "name":  "布伦特原油",
-                                                               "price":  96.304,
-                                                               "asOf":  "2026-12-02 20:00:39",
+                                                               "price":  96.253,
+                                                               "asOf":  "2026-12-02 20:30:42",
                                                                "label":  "布伦特原油"
                                                            }
                                              },
@@ -5081,12 +5081,12 @@
                                                "ok":  true,
                                                "kind":  "quote",
                                                "error":  null,
-                                               "asOf":  "2026-12-02 20:00:42",
+                                               "asOf":  "2026-12-02 20:30:40",
                                                "value":  {
                                                              "code":  "hf_CL",
                                                              "name":  "纽约原油",
-                                                             "price":  87.708,
-                                                             "asOf":  "2026-12-02 20:00:42",
+                                                             "price":  87.77,
+                                                             "asOf":  "2026-12-02 20:30:40",
                                                              "label":  "纽约原油"
                                                          }
                                            },
@@ -5094,12 +5094,12 @@
                                                 "ok":  true,
                                                 "kind":  "quote",
                                                 "error":  null,
-                                                "asOf":  "2026-12-02 20:00:41",
+                                                "asOf":  "2026-12-02 20:30:34",
                                                 "value":  {
                                                               "code":  "hf_GC",
                                                               "name":  "纽约黄金",
-                                                              "price":  3659.919,
-                                                              "asOf":  "2026-12-02 20:00:41",
+                                                              "price":  3663.931,
+                                                              "asOf":  "2026-12-02 20:30:34",
                                                               "label":  "纽约黄金"
                                                           }
                                             },
@@ -5107,12 +5107,12 @@
                                                   "ok":  true,
                                                   "kind":  "quote",
                                                   "error":  null,
-                                                  "asOf":  "2026-12-02 20:00:01",
+                                                  "asOf":  "2026-12-02 20:30:00",
                                                   "value":  {
                                                                 "code":  "USDCNY",
                                                                 "name":  "美元人民币",
-                                                                "price":  6.6599,
-                                                                "asOf":  "2026-12-02 20:00:01",
+                                                                "price":  6.6603,
+                                                                "asOf":  "2026-12-02 20:30:00",
                                                                 "label":  "美元人民币"
                                                             }
                                               },
@@ -5133,7 +5133,7 @@
                                }
                },
     "automation":  {
-                       "generatedAt":  "2026-12-02 20:01:41",
+                       "generatedAt":  "2026-12-02 20:31:32",
                        "jobsSha256":  "c6d339af4d374b049e4cdf4fe6790343aabf0a683f2b3f68f2c6ee724e44a521",
                        "source":  "jobs.json + \\DSH\\ 计划任务 + _audit/jobs/status.json（触发层）；harness schedule store + _audit/refresh-log.jsonl（数据层）",
                        "note":  "单向耦合：触发层(计划任务/jobs.py) → 本文件 → board.json → 页面。页面无法反向触发任务。schedules 为 Harness 历史侧，superseded=true 表示已迁出、不再是驱动者。",
@@ -5144,7 +5144,7 @@
                                              "kind":  "every",
                                              "everySeconds":  1800,
                                              "scheduledAt":  "2026-11-09T14:43:56.989Z",
-                                             "nextRunAt":  "2026-12-02 20:13:56",
+                                             "nextRunAt":  "2026-12-02 20:43:56",
                                              "status":  "paused",
                                              "superseded":  true
                                          }
@@ -5191,9 +5191,9 @@
                                             "title":  "数据实时性流水线",
                                             "schedule":  "every 30min",
                                             "state":  "Running",
-                                            "lastRunAt":  "2026-12-02 20:00:41",
+                                            "lastRunAt":  "2026-12-02 20:30:41",
                                             "lastResult":  267009,
-                                            "nextRunAt":  "2026-12-02 20:30:40",
+                                            "nextRunAt":  "2026-12-02 21:00:40",
                                             "level":  "warn",
                                             "exitCode":  2,
                                             "failStreak":  0
@@ -5240,12 +5240,6 @@
                                              }
                                          ],
                        "lastRuns":  [
-                                        {
-                                            "at":  "2026-12-02T10:04:31+08:00",
-                                            "overall":  "WARN",
-                                            "durationMs":  228806,
-                                            "dataAgeMin":  3
-                                        },
                                         {
                                             "at":  "2026-12-02T10:34:27+08:00",
                                             "overall":  "WARN",
@@ -5359,6 +5353,12 @@
                                             "overall":  "WARN",
                                             "durationMs":  264861,
                                             "dataAgeMin":  3.7
+                                        },
+                                        {
+                                            "at":  "2026-12-02T20:05:10+08:00",
+                                            "overall":  "WARN",
+                                            "durationMs":  268632,
+                                            "dataAgeMin":  3.8
                                         }
                                     ],
                        "stats":  {
@@ -5366,13 +5366,13 @@
                                      "ok":  4,
                                      "warn":  16,
                                      "fail":  0,
-                                     "consecutiveBad":  2,
-                                     "lastRunAt":  "2026-12-02T19:35:06+08:00",
+                                     "consecutiveBad":  3,
+                                     "lastRunAt":  "2026-12-02T20:05:10+08:00",
                                      "lastOverall":  "WARN"
                                  },
                        "health":  {
-                                      "status":  "warning",
-                                      "reason":  "最近一次 WARN（部分采集失败或线上未确认）"
+                                      "status":  "degraded",
+                                      "reason":  "连续 3 次异常（最近 = WARN）"
                                   },
                        "degraded":  [
 
@@ -5381,7 +5381,7 @@
     "holdingsIntegrity":  {
                               "status":  "BLOCK",
                               "canRecommend":  false,
-                              "checkedAt":  "2026-12-02T20:01:42.233754+08:00",
+                              "checkedAt":  "2026-12-02T20:31:33.539699+08:00",
                               "schemaVersion":  "1.0",
                               "issues":  [
                                              {
@@ -5393,7 +5393,7 @@
                                              {
                                                  "id":  "holdings",
                                                  "status":  "BLOCK",
-                                                 "maxAgeHours":  46.11125965388889,
+                                                 "maxAgeHours":  46.60884463861111,
                                                  "thresholdHours":  36.0
                                              },
                                              {
@@ -5419,111 +5419,24 @@
                                          },
                               "source":  "investment-os/tools/export-holdings-integrity.py",
                               "keyId":  "board-v1",
-                              "signedDigest":  "9583a70518ec6509150224a2050dccf7b859f7d7628901b4f9d9d1b297e1ee20",
-                              "signature":  "23c7cf64d42966b3396c368892efd4de4e107ee5fc91dd116580cad01c6e3bc5171dabbab2d36d4ff7c1b3b63beb953597b8ea84ceaf1ba4971002f7284a0c0f"
+                              "signedDigest":  "e31868ce4cf6597f2f0005a19d681764395ef03a330f6ae917173e74cde157b8",
+                              "signature":  "76c33d5fdbdfdc7f645ffc3127d7cc2d1142739849712961767ac1a034c171f10caead6efee59115e016a6ad005423dcbbeaf166dc47f3606cc0b723d2033204"
                           },
     "decisionIntegrity":  {
-        "schema": "decision-integrity/v1",
-        "source": "finhub-data/tools/board_integrity.py",
-        "status": "BLOCK",
-        "canRecommend": false,
-        "checkedAt": "2026-12-02T20:02:34.791055+08:00",
-        "policy": {
-            "maxHoldingsAgeHours": 36.0,
-            "maxMarketAgeDays": 4.0,
-            "maxBoardAgeHours": 24.0,
-            "requiredIndexCodes": [
-                "sh000001",
-                "sh000300",
-                "sz399001",
-                "sz399006"
-            ],
-            "unresolvedPolicyItemsBlock": true,
-            "requiresHoldingsVerdict": true,
-            "holdingsVerdictMaxAgeHours": 24.0,
-            "requiresHoldingsVerdictSignature": true,
-            "thresholdSource": "contracts/thresholds.json",
-            "thresholdDigest": "2388dbea35bff856eca566bd579a9f304c8ed4304dc7c3bbeb53bea6aa3063d1"
-        },
-        "checks": [
-            {
-                "id": "board",
-                "maxAgeHours": 24.0
-            },
-            {
-                "id": "holdings",
-                "ageHours": 16.8,
-                "maxAgeHours": 36.0
-            },
-            {
-                "id": "holdingsVerdict",
-                "status": "BLOCK",
-                "maxAgeHours": 24.0,
-                "engineStatus": "BLOCK",
-                "engineIssues": [
-                    "HOLDINGS_STALE"
-                ],
-                "canRecommend": false,
-                "checkedAt": "2026-12-02T20:01:42.233754+08:00",
-                "schemaVersion": "1.0",
-                "signatureVerified": true
-            },
-            {
-                "id": "market",
-                "indices": 4,
-                "expectedIndices": 4,
-                "maxAgeDays": 4.0
-            },
-            {
-                "id": "policy",
-                "unresolvedItems": 4,
-                "status": "BLOCK"
-            }
-        ],
-        "issues": [
-            {
-                "code": "HOLDINGS_VERDICT_BLOCK",
-                "message": "引擎闸门 A 判定持仓输入不可用于决策，数据仓必须一并阻断",
-                "actual": [
-                    "HOLDINGS_STALE"
-                ],
-                "engineStatus": "BLOCK"
-            },
-            {
-                "code": "HOLDINGS_VERDICT_FIELD_MISMATCH",
-                "message": "裁定的持仓年龄与 position 自述的年龄对不上（容差 2.0 小时）—— 两处必有一处被单独改过",
-                "actual": {
-                    "verdictAgeHours": 46.11,
-                    "positionAgeHours": 16.8
-                }
-            },
-            {
-                "code": "DRAWDOWN_UNOBSERVABLE",
-                "message": "组合回撤当前不可观测，不能把缺失解释为无风险"
-            },
-            {
-                "code": "POLICY_UNRESOLVED",
-                "message": "政策契约仍存在未裁定 warn/gap 项，暂不允许给出动作",
-                "actual": [
-                    {
-                        "name": "再平衡方式",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "风险预算",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "回撤熔断",
-                        "status": "warn"
-                    },
-                    {
-                        "name": "交易频率上限",
-                        "status": "gap"
-                    }
-                ]
-            }
-        ],
-        "message": "决策已阻断：输入时效、行情完整性或政策口径尚未通过审计"
-    }
+                              "status":  "BLOCK",
+                              "canRecommend":  false,
+                              "checkedAt":  "2026-12-02T20:31:33.539699+08:00",
+                              "message":  "决策已阻断：政策契约仍有 4 项待裁定（再平衡方式、风险预算、回撤熔断、交易频率上限）",
+                              "issues":  [
+                                             {
+                                                 "code":  "POLICY_UNRESOLVED",
+                                                 "message":  "决策已阻断：政策契约仍有 4 项待裁定（再平衡方式、风险预算、回撤熔断、交易频率上限）"
+                                             },
+                                             {
+                                                 "code":  "HOLDINGS_STALE",
+                                                 "message":  "持仓快照超过允许时效"
+                                             }
+                                         ],
+                              "source":  "investment-os/tools/export-board.ps1#decisionIntegrity（由 holdingsIntegrity + IPS 状态投影；canonical 裁决 = finhub-data/tools/board_integrity.py）"
+                          }
 }
