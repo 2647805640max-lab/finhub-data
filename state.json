@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02 12:44:07",
- "ts": 1796186647574,
+ "generatedAt": "2026-12-02 12:46:23",
+ "ts": 1796186783937,
  "source": "vps",
  "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 34836877.0
    }
   ],
-  "fetchedAt": 1796186648463
+  "fetchedAt": 1796186784820
  },
  "bonds": {
   "asof": "2026-12-01",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1796186649601,
+  "fetchedAt": 1796186785484,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5355.8,
-     "chgPct": 1.35,
-     "asof": "2026-12-02 04:24"
+     "price": 5352.68,
+     "chgPct": 1.29,
+     "asof": "2026-12-02 04:26"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60865.44,
-     "chgPct": 0.84,
-     "asof": "2026-12-02 04:29"
+     "price": 60849.28,
+     "chgPct": 0.82,
+     "asof": "2026-12-02 04:31"
     },
     {
      "code": "^HSI",
@@ -180,27 +180,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 104.72,
+     "price": 104.71,
      "chgPct": -0.01,
-     "asof": "2026-12-02 04:34"
+     "asof": "2026-12-02 04:36"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3625.0,
-     "chgPct": -0.07,
-     "asof": "2026-12-02 04:34"
+     "price": 3624.9,
+     "chgPct": -0.08,
+     "asof": "2026-12-02 04:36"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 86.65,
-     "chgPct": 0.28,
-     "asof": "2026-12-02 04:33"
+     "price": 86.68,
+     "chgPct": 0.31,
+     "asof": "2026-12-02 04:36"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.61,
-     "chgPct": 0.44,
-     "asof": "2026-12-02 04:33"
+     "chgPct": 0.46,
+     "asof": "2026-12-02 04:36"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1796186651298
+   "fetchedAt": 1796186786991
   },
   "fred": {
    "items": [
@@ -599,9 +599,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60865.44,
-    "chgPct": 0.84,
-    "asof": "2026-12-02 04:29",
+    "price": 60849.28,
+    "chgPct": 0.82,
+    "asof": "2026-12-02 04:31",
     "src": "yahoo"
    },
    {
@@ -626,9 +626,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5355.8,
-    "chgPct": 1.35,
-    "asof": "2026-12-02 04:24",
+    "price": 5352.68,
+    "chgPct": 1.29,
+    "asof": "2026-12-02 04:26",
     "src": "yahoo"
    },
    {
@@ -681,26 +681,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1796186652671
+  "fetchedAt": 1796186788346
  },
  "commodity": {
   "OIL": {
-   "price": 95.102,
+   "price": 95.093,
    "prev": 94.79,
-   "chgPct": 0.33,
-   "time": "12:44:13"
+   "chgPct": 0.32,
+   "time": "12:46:21"
   },
   "CL": {
-   "price": 86.761,
+   "price": 86.752,
    "prev": 86.41,
-   "chgPct": 0.41,
-   "time": "12:44:13"
+   "chgPct": 0.4,
+   "time": "12:46:26"
   },
   "XAU": {
-   "price": 3604.35,
+   "price": 3604.43,
    "prev": 3606.41,
-   "chgPct": -0.06,
-   "time": "12:44:00"
+   "chgPct": -0.05,
+   "time": "12:46:00"
   }
  },
  "engine": {
@@ -813,7 +813,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-02T12:44:21.478261+08:00",
+   "checkedAt": "2026-12-02T12:46:35.687261+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -903,7 +903,7 @@
    }
   ],
   "correlation": {
-   "score": 10.7,
+   "score": 10.6,
    "items": [
     {
      "name": "费城半导体",
@@ -912,7 +912,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": 0.84,
+     "chgPct": 0.82,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -927,7 +927,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 1.35,
+     "chgPct": 1.29,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -967,7 +967,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-01",
-  "builtAt": "2026-12-02 12:44:23"
+  "builtAt": "2026-12-02 12:46:39"
  },
  "freshness": {
   "builtAt": "2026-12-02 12:42:31",
@@ -1260,5 +1260,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-02 12:32:17"
+ "extrasAsOf": "2026-12-02 12:42:31"
 }
