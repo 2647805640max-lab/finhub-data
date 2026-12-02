@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02 21:56:27",
- "ts": 1796219787064,
+ "generatedAt": "2026-12-02 22:27:55",
+ "ts": 1796221675246,
  "overseas": {
   "fetchedAt": 1796219134275,
   "quotes": {
@@ -867,7 +867,7 @@
     "amount": 54166407.0
    }
   ],
-  "fetchedAt": 1796219133472
+  "fetchedAt": 1796221675518
  },
  "bonds": {
   "asof": "2026-12-02",
@@ -892,22 +892,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 95.268,
+   "price": 95.851,
    "prev": 94.79,
-   "chgPct": 0.5,
-   "time": "21:45:34"
+   "chgPct": 1.12,
+   "time": "22:27:48"
   },
   "CL": {
-   "price": 87.171,
+   "price": 87.495,
    "prev": 86.41,
-   "chgPct": 0.88,
-   "time": "21:45:37"
+   "chgPct": 1.26,
+   "time": "22:27:56"
   },
   "XAU": {
-   "price": 3677.25,
+   "price": 3645.98,
    "prev": 3606.41,
-   "chgPct": 1.96,
-   "time": "21:45:00"
+   "chgPct": 1.1,
+   "time": "22:27:00"
   }
  },
  "engine": {
@@ -1015,99 +1015,24 @@
    "note": "未提供 portfolio.json；当前仅为市场层信号。"
   },
   "marketAction": "WAIT",
-  "finalSuggestedAction": "WAIT",
-  "marketIntegrity": {
-   "schemaVersion": "1.0",
-   "status": "PASS",
-   "canRecommend": true,
-   "checkedAt": "2026-12-02T21:45:42.911208+08:00",
-   "policy": {
-    "maxMarketAgeDays": 4.0,
-    "requiredIndices": [
-     "sh000001",
-     "sh000300",
-     "sz399001",
-     "sz399006"
-    ]
-   },
-   "checks": [
-    {
-     "id": "market",
-     "indices": 4,
-     "expectedIndices": 4,
-     "newestBar": "2026-12-02",
-     "maxAgeDays": 4.0
-    }
-   ],
-   "issues": [],
-   "message": "行情完整性通过"
-  },
-  "actionScope": "market-only"
+  "finalSuggestedAction": "WAIT"
  },
  "expanded": {
   "items": [
    {
-    "code": "^SOX",
+    "code": "gb_sox",
     "name": "费城半导体",
     "kind": "idx",
-    "price": 9883.19,
-    "chgPct": 4.71,
-    "asof": "2026-12-01 22:15",
-    "src": "yahoo"
+    "price": 9883.1853,
+    "chgPct": 0.0,
+    "asof": "2026-12-02 09:18"
    },
    {
-    "code": "^N225",
-    "name": "日经225",
-    "kind": "idx",
-    "price": 60632.73,
-    "chgPct": 0.46,
-    "asof": "2026-12-02 06:45",
-    "src": "yahoo"
-   },
-   {
-    "code": "^HSI",
+    "code": "int_hangseng",
     "name": "恒生指数",
     "kind": "idx",
     "price": 22663.35,
-    "chgPct": -0.6,
-    "asof": "2026-12-02 08:08",
-    "src": "yahoo"
-   },
-   {
-    "code": "^DJI",
-    "name": "道琼斯",
-    "kind": "idx",
-    "price": 50935.33,
-    "chgPct": 0.22,
-    "asof": "2026-12-01 21:50",
-    "src": "yahoo"
-   },
-   {
-    "code": "^KS11",
-    "name": "韩国KOSPI",
-    "kind": "idx",
-    "price": 5348.86,
-    "chgPct": 1.22,
-    "asof": "2026-12-02 11:05",
-    "src": "yahoo"
-   },
-   {
-    "code": "^IXIC",
-    "name": "纳斯达克",
-    "kind": "idx",
-    "price": 24800.05,
-    "chgPct": 1.31,
-    "asof": "2026-12-01 22:15",
-    "src": "yahoo"
-   },
-   {
-    "code": "^GSPC",
-    "name": "标普500",
-    "kind": "idx",
-    "price": 7404.2,
-    "chgPct": 0.81,
-    "asof": "2026-12-01 21:50",
-    "src": "yahoo"
+    "chgPct": -0.6
    },
    {
     "code": "nf_LC0",
@@ -1116,32 +1041,29 @@
     "price": 85880.0,
     "prev": 84160.0,
     "chgPct": 2.04,
-    "asof": "2026-12-02",
-    "src": "sina"
+    "asof": "2026-12-02"
    },
    {
     "code": "nf_FG0",
     "name": "玻璃主连",
     "kind": "fut",
-    "price": 895.0,
+    "price": 884.0,
     "prev": 877.0,
-    "chgPct": 2.05,
-    "asof": "2026-12-02",
-    "src": "sina"
+    "chgPct": 0.8,
+    "asof": "2026-12-02"
    },
    {
     "code": "nf_M0",
     "name": "豆粕主连",
     "kind": "fut",
-    "price": 3235.0,
+    "price": 3238.0,
     "prev": 3225.0,
-    "chgPct": 0.31,
-    "asof": "2026-12-02",
-    "src": "sina"
+    "chgPct": 0.4,
+    "asof": "2026-12-02"
    }
   ],
   "errors": null,
-  "fetchedAt": 1796219137465
+  "fetchedAt": 1796221712495
  },
  "causal": {
   "tier": "causal",
@@ -1164,7 +1086,8 @@
     "evidence": "历史上中国10Y 20日上行>15bp 共 198 次，其后20交易日创业板平均 -2.91%、胜率 37.9%",
     "evidenceKey": "中10Y↑>15bp → 创业板",
     "vote": 0,
-    "tier": "causal"
+    "tier": "causal",
+    "src": "东财 datacenter（唯一记录源）"
    },
    {
     "id": "C2",
@@ -1176,7 +1099,8 @@
     "evidence": "历史上美10Y 20日上行>15bp 共 533 次，其后20交易日半导体平均 -2.04%、胜率 50.3%",
     "evidenceKey": "美10Y↑>15bp → 半导体",
     "vote": 0,
-    "tier": "causal"
+    "tier": "causal",
+    "src": "东财 datacenter（唯一记录源）"
    },
    {
     "id": "C3",
@@ -1189,13 +1113,14 @@
     "evidenceKey": "美10Y↓>15bp → 黄金",
     "vote": 0,
     "tier": "causal",
-    "divergence": null
+    "divergence": null,
+    "src": "东财 datacenter（唯一记录源）"
    },
    {
     "id": "C4",
     "name": "美联储议息事件",
-    "read": "最近决议 2026-09-16 +25bp，距今 77 天（已出窗口）",
-    "asof": "2026-09-16",
+    "read": "最近决议 2025-10-29 -25bp，距今 399 天（已出窗口）",
+    "asof": "2025-10-29",
     "mechanism": "决议改变的是政策利率路径预期 → 美元与美债曲线 → 全球风险偏好与无息资产持有成本",
     "target": "创业板（加息压制）/ 黄金（降息利多）",
     "evidence": "2015-2025 加息 20 次后20交易日创业板平均 -2.44%、胜率 30.0%；降息 10 次后黄金平均 4.68%、胜率 80.0%",
@@ -1203,47 +1128,22 @@
     "vote": 0,
     "tier": "causal",
     "inWindow": false,
-    "src": "内置+Fed官网(29条新)",
+    "src": "内置",
     "stale": true,
-    "staleNote": "决议表停在 2026-09-16，之后的决议未收录 → 本因子当前不计票，只作背景"
+    "staleNote": "决议表停在 2025-10-29，之后的决议未收录 → 本因子当前不计票，只作背景"
    }
   ],
   "correlation": {
-   "score": 12.5,
+   "score": 21.1,
    "items": [
     {
      "name": "费城半导体",
-     "chgPct": 4.71,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "日经225",
-     "chgPct": 0.46,
+     "chgPct": 0.0,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
      "name": "恒生指数",
      "chgPct": -0.6,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "道琼斯",
-     "chgPct": 0.22,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "韩国KOSPI",
-     "chgPct": 1.22,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "纳斯达克",
-     "chgPct": 1.31,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "标普500",
-     "chgPct": 0.81,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -1253,13 +1153,18 @@
     },
     {
      "name": "玻璃主连",
-     "chgPct": 2.05,
+     "chgPct": 0.8,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
      "name": "豆粕主连",
-     "chgPct": 0.31,
+     "chgPct": 0.4,
      "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "AI 新闻情绪",
+     "chgPct": 10.0,
+     "note": "文本情绪，方向命中未验证"
     }
    ],
    "tier": "correlation",
@@ -1273,7 +1178,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-01",
-  "builtAt": "2026-12-02 21:45:45",
+  "builtAt": "2026-12-02 22:28:33",
   "yields": {
    "record": {
     "value": 5.06,
@@ -1295,34 +1200,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-02 21:56:52"
+  "checkedAt": "2026-12-02 22:28:33"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-02 21:56:52"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 7.49,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.18,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-02",
- "disciplineGeneratedAt": "2026-12-02T13:57:18.257Z"
+  "observedAt": "2026-12-02 22:28:33"
+ }
 }
