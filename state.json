@@ -487,33 +487,24 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-03 20:25:10",
+  "builtAt": "2026-12-03 20:57:16",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 15,
+   "newItems": 19,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 300,
+   "recent": 283,
    "clusters": [
     {
      "keyword": "美元",
-     "n": 13,
+     "n": 10,
      "sample": [
-      "投行Baird将Salesforce目标价从300美元下调至220美元",
-      "现货铂金涨近3% 至1377.25美元/盎司",
-      "现货黄金突破3680美元/盎司"
-     ]
-    },
-    {
-     "keyword": "盎司",
-     "n": 5,
-     "sample": [
-      "现货铂金涨近3% 至1377.25美元/盎司",
-      "现货黄金突破3680美元/盎司",
-      "现货白银价格涨3.44% 站上46美元/盎司"
+      "加拿大皇家银行资本市场将Salesforce目标价从300美元下调至260美元",
+      "比特币跌破55000美元 过去24小时大跌8%",
+      "比特币/美元跌破55300美元 日内跌超6.5%"
      ]
     },
     {
@@ -523,15 +514,6 @@
       "金钼股份：拟24.3亿元收购金仓矿业35%股权",
       "天承科技：拟5.32亿至5.6亿元收购慧科高新70%股权",
       "今创集团：拟2.19亿元收购常赛电气42.5%股权"
-     ]
-    },
-    {
-     "keyword": "目标价从",
-     "n": 4,
-     "sample": [
-      "投行Baird将Salesforce目标价从300美元下调至220美元",
-      "加拿大皇家银行资本市场将Salesforce目标价从300美元下调至260美元",
-      "花旗将Snowflake目标价从470美元上调至500美元"
      ]
     },
     {
@@ -569,19 +551,39 @@
       "上海：推进专利产品备案 培育高附加值专利密集型产品",
       "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节 开展专利挖掘、全球布局与侵权风险预警"
      ]
+    },
+    {
+     "keyword": "目标价从",
+     "n": 3,
+     "sample": [
+      "加拿大皇家银行资本市场将Salesforce目标价从300美元下调至260美元",
+      "花旗将Snowflake目标价从470美元上调至500美元",
+      "伯恩斯坦将Salesforce目标价从195美元下调至174美元"
+     ]
+    },
+    {
+     "keyword": "专项贷款承诺",
+     "n": 3,
+     "sample": [
+      "鹏辉能源：取得1.5亿元股票回购专项贷款承诺函",
+      "江特电机：取得1.8亿元股票回购专项贷款承诺函",
+      "钛能化学：取得7亿元股票回购专项贷款承诺函"
+     ]
     }
    ]
   },
   "cards": [],
   "watchlist": [
    {
-    "event": "信用事件",
+    "event": "美联储政策",
     "confidence": "high",
     "keywords": [
-     "调查"
+     "美联储",
+     "加息"
     ],
     "clusterDocs": 0,
     "buckets": [
+     "黄金",
      "权益"
     ],
     "type": "watch",
@@ -593,7 +595,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-03 20:25:10",
+  "builtAt": "2026-12-03 20:57:16",
   "inSession": false,
   "items": [
    {
@@ -601,7 +603,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 26,
@@ -615,7 +617,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-03 16:00",
-    "ageHours": 4.4,
+    "ageHours": 5.0,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -627,7 +629,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -640,7 +642,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -653,7 +655,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -667,7 +669,7 @@
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
     "asof": "2026-12-03 19:43",
-    "ageHours": 0.7,
+    "ageHours": 1.2,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -679,7 +681,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -693,7 +695,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-03 16:00",
-    "ageHours": 4.4,
+    "ageHours": 5.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -706,7 +708,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-03 16:00",
-    "ageHours": 4.4,
+    "ageHours": 5.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -719,7 +721,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-02 16:00",
-    "ageHours": 28.4,
+    "ageHours": 29.0,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -731,7 +733,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-03 20:24",
+    "asof": "2026-12-03 20:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -745,7 +747,7 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 76.4,
+    "ageHours": 77.0,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -1179,5 +1181,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-03 20:56:55"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 7.49,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.18,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-02",
+ "disciplineGeneratedAt": "2026-12-03T12:57:23.549Z"
 }
