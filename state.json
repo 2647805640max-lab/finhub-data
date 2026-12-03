@@ -1,106 +1,8 @@
 {
- "generatedAt": "2026-12-03 15:09:32",
- "ts": 1796281772052,
- "source": "vps",
- "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
- "market": {
-  "indices": [
-   {
-    "code": "sh000001",
-    "name": "上证指数",
-    "price": 3664.0214,
-    "chg": -3.7337,
-    "chgPct": -0.1
-   },
-   {
-    "code": "sh000300",
-    "name": "沪深300",
-    "price": 4059.9323,
-    "chg": -16.1598,
-    "chgPct": -0.4
-   },
-   {
-    "code": "sz399001",
-    "name": "深证成指",
-    "price": 11035.2,
-    "chg": -27.229,
-    "chgPct": -0.25
-   },
-   {
-    "code": "sz399006",
-    "name": "创业板指",
-    "price": 2464.51,
-    "chg": -19.794,
-    "chgPct": -0.8
-   }
-  ],
-  "watch": [
-   {
-    "code": "sh518880",
-    "name": "黄金ETF华安",
-    "price": 7.499,
-    "prev": 7.348,
-    "chgPct": 2.05,
-    "amount": 5010470088.0
-   },
-   {
-    "code": "sh512400",
-    "name": "有色ETF南方",
-    "price": 1.342,
-    "prev": 1.333,
-    "chgPct": 0.68,
-    "amount": 398612915.0
-   },
-   {
-    "code": "sh512480",
-    "name": "半导体ETF国联安",
-    "price": 0.841,
-    "prev": 0.853,
-    "chgPct": -1.41,
-    "amount": 848316452.0
-   },
-   {
-    "code": "sh515790",
-    "name": "光伏ETF",
-    "price": 0.667,
-    "prev": 0.67,
-    "chgPct": -0.45,
-    "amount": 89391015.0
-   },
-   {
-    "code": "sh516010",
-    "name": "游戏动漫ETF",
-    "price": 0.917,
-    "prev": 0.918,
-    "chgPct": -0.11,
-    "amount": 45150632.0
-   }
-  ],
-  "fetchedAt": 1796281772931
- },
- "bonds": {
-  "asof": "2026-12-02",
-  "F2": {
-   "value": 1.5509,
-   "prev": 1.5626,
-   "spread": 0.3821,
-   "date": "2026-12-02"
-  },
-  "F3": {
-   "value": 5.42,
-   "prev": 5.41,
-   "us10y": 5.07,
-   "date": "2026-12-02"
-  },
-  "dates": {
-   "F2": "2026-12-02",
-   "F3": "2026-12-02",
-   "us10y": "2026-12-02",
-   "spread": "2026-12-02"
-  }
- },
+ "generatedAt": "2026-12-03 15:41:25",
+ "ts": 1796283685271,
  "overseas": {
-  "fetchedAt": 1796281774084,
+  "fetchedAt": 1796281906645,
   "quotes": {
    "items": [
     {
@@ -135,9 +37,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22539.29,
+     "price": 22539.13,
      "chgPct": -0.55,
-     "asof": "2026-12-03 06:54"
+     "asof": "2026-12-03 06:56"
     },
     {
      "code": "^DJI",
@@ -180,27 +82,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 105.02,
-     "chgPct": 0.17,
-     "asof": "2026-12-03 06:59"
+     "price": 105.01,
+     "chgPct": 0.16,
+     "asof": "2026-12-03 07:01"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3707.3,
-     "chgPct": 0.76,
-     "asof": "2026-12-03 06:59"
+     "price": 3712.5,
+     "chgPct": 0.9,
+     "asof": "2026-12-03 07:01"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 86.81,
-     "chgPct": -0.21,
-     "asof": "2026-12-03 06:59"
+     "price": 86.74,
+     "chgPct": -0.29,
+     "asof": "2026-12-03 07:01"
     },
     {
      "code": "HG=F",
@@ -208,8 +110,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.71,
-     "chgPct": 0.63,
-     "asof": "2026-12-03 06:59"
+     "chgPct": 0.71,
+     "asof": "2026-12-03 07:01"
     },
     {
      "code": "^TNX",
@@ -231,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1796281775549
+   "fetchedAt": 1796281908472
   },
   "fred": {
    "items": [
@@ -584,123 +486,398 @@
   },
   "errors": null
  },
- "expanded": {
-  "items": [
+ "burst": {
+  "builtAt": "2026-12-03 15:08:09",
+  "poll": {
+   "ok": true,
+   "cached": false,
+   "newItems": 6,
+   "error": null
+  },
+  "cluster": {
+   "windowHours": 6,
+   "recent": 346,
+   "clusters": [
+    {
+     "keyword": "美元",
+     "n": 11,
+     "sample": [
+      "现货白银向上触及45美元/盎司 日内上涨1.69%",
+      "英镑兑美元跌破1.30美元 为2025年4月来首次",
+      "TD Cowen将梅西百货目标价从25美元下调至22美元"
+     ]
+    },
+    {
+     "keyword": "涨停",
+     "n": 10,
+     "sample": [
+      "可控核聚变概念异动拉升 兰石重装直线涨停",
+      "电池板块短线拉升 紫竹高科触及涨停",
+      "军工电子板块异动拉升 合众思壮直线涨停"
+     ]
+    },
+    {
+     "keyword": "台交所加权股",
+     "n": 4,
+     "sample": [
+      "台交所加权股价指数上涨1%至41,668.25点",
+      "台交所加权股价指数上涨2.1%至42,113.81点",
+      "台交所加权股价指数收涨1.92%"
+     ]
+    },
+    {
+     "keyword": "亿美元",
+     "n": 4,
+     "sample": [
+      "Salesforce第三季度营收116亿美元 同比增长13%",
+      "华通线缆：调整安哥拉项目投资方案引资近1亿美元",
+      "博雷顿：签订战略合作框架协议 合作项目投资总额上限8亿美元"
+     ]
+    },
+    {
+     "keyword": "拉升",
+     "n": 4,
+     "sample": [
+      "电池板块短线拉升 紫竹高科触及涨停",
+      "教育板块盘初拉升 学大教育、全通教育涨超5%",
+      "元件板块短线拉升 泰晶科技涨停"
+     ]
+    },
+    {
+     "keyword": "盎司",
+     "n": 4,
+     "sample": [
+      "现货白银向上触及45美元/盎司 日内上涨1.69%",
+      "现货铂金涨近3% 至1377.25美元/盎司",
+      "现货黄金突破3680美元/盎司"
+     ]
+    },
+    {
+     "keyword": "潘功胜",
+     "n": 4,
+     "sample": [
+      "潘功胜：中国经济展现出强劲韧性和活力",
+      "潘功胜：央行将坚持实施适度宽松的货币政策",
+      "潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系"
+     ]
+    },
+    {
+     "keyword": "轮融资",
+     "n": 4,
+     "sample": [
+      "宁德时代独家战略投资华天航空动力A轮融资",
+      "乐橘科技完成数亿元C轮融资 五粮液基金与德赛西威联合领投",
+      "隐功科技完成近2亿元A轮融资 IDG资本领投"
+     ]
+    }
+   ]
+  },
+  "cards": [],
+  "watchlist": [
    {
-    "code": "^SOX",
-    "name": "费城半导体",
-    "kind": "idx",
-    "price": 9626.8,
-    "chgPct": -2.59,
-    "asof": "2026-12-02 22:15",
-    "src": "yahoo"
-   },
-   {
-    "code": "^N225",
-    "name": "日经225",
-    "kind": "idx",
-    "price": 61609.9,
-    "chgPct": 1.61,
-    "asof": "2026-12-03 06:45",
-    "src": "yahoo"
-   },
-   {
-    "code": "^HSI",
-    "name": "恒生指数",
-    "kind": "idx",
-    "price": 22539.29,
-    "chgPct": -0.55,
-    "asof": "2026-12-03 06:54",
-    "src": "yahoo"
-   },
-   {
-    "code": "^DJI",
-    "name": "道琼斯",
-    "kind": "idx",
-    "price": 51257.32,
-    "chgPct": 0.63,
-    "asof": "2026-12-02 21:30",
-    "src": "yahoo"
-   },
-   {
-    "code": "^KS11",
-    "name": "韩国KOSPI",
-    "kind": "idx",
-    "price": 5518.27,
-    "chgPct": 3.17,
-    "asof": "2026-12-03 06:30",
-    "src": "yahoo"
-   },
-   {
-    "code": "^IXIC",
-    "name": "纳斯达克",
-    "kind": "idx",
-    "price": 24689.01,
-    "chgPct": -0.45,
-    "asof": "2026-12-02 22:15",
-    "src": "yahoo"
-   },
-   {
-    "code": "^GSPC",
-    "name": "标普500",
-    "kind": "idx",
-    "price": 7401.26,
-    "chgPct": -0.04,
-    "asof": "2026-12-02 21:29",
-    "src": "yahoo"
-   },
-   {
-    "code": "nf_LC0",
-    "name": "碳酸锂主连",
-    "kind": "fut",
-    "price": 88520.0,
-    "prev": 86320.0,
-    "chgPct": 2.55,
-    "asof": "2026-12-03",
-    "src": "sina"
-   },
-   {
-    "code": "nf_FG0",
-    "name": "玻璃主连",
-    "kind": "fut",
-    "price": 886.0,
-    "prev": 877.0,
-    "chgPct": 1.03,
-    "asof": "2026-12-03",
-    "src": "sina"
-   },
-   {
-    "code": "nf_M0",
-    "name": "豆粕主连",
-    "kind": "fut",
-    "price": 3233.0,
-    "prev": 3225.0,
-    "chgPct": 0.25,
-    "asof": "2026-12-03",
-    "src": "sina"
+    "event": "异动行情",
+    "confidence": "mid",
+    "keywords": [
+     "跌停"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
+     "权益"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
    }
   ],
-  "errors": null,
-  "fetchedAt": 1796281777107
+  "gaps": [],
+  "incomplete": false,
+  "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
+ },
+ "freshness": {
+  "builtAt": "2026-12-03 15:11:04",
+  "inSession": false,
+  "items": [
+   {
+    "key": "market",
+    "name": "A股四大指数",
+    "tier": "quote",
+    "source": "新浪实时（本机）/ VPS",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 26,
+    "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "bonds",
+    "name": "中美国债收益率",
+    "tier": "daily",
+    "source": "东财 datacenter（收盘口径，唯一记录源）",
+    "asof": "2026-12-02 16:00",
+    "ageHours": 23.2,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "commodity",
+    "name": "商品盘中观测",
+    "tier": "quote",
+    "source": "新浪 hf_（非判定口径）",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "engine",
+    "name": "投资引擎裁决",
+    "tier": "daily",
+    "source": "invest-engine core_engine_v1_1（收盘序列）",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 40 小时未重跑（引擎按日线，盘中不重跑属正常）",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "expanded",
+    "name": "扩展指数/商品主力",
+    "tier": "quote",
+    "source": "VPS 海外层 / 新浪",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "overseas",
+    "name": "海外宏观（VIX/美元/金/美债）",
+    "tier": "quote",
+    "source": "Yahoo + FRED（VPS 直连）",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "causal",
+    "name": "因子推演（因果层 C1-C4）",
+    "tier": "daily",
+    "source": "macro_causal.build（东财+腾讯日线）",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 40 小时未重建",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "news",
+    "name": "每日新闻详读",
+    "tier": "daily",
+    "source": "~/projects/daily-news/digest_*.md",
+    "asof": "2026-12-03 16:00",
+    "ageHours": -0.8,
+    "valid": true,
+    "limitHours": 40,
+    "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "newsscore",
+    "name": "AI 新闻情绪分",
+    "tier": "daily",
+    "source": "DeepSeek 打分（按 digest 日期缓存）",
+    "asof": "2026-12-03 16:00",
+    "ageHours": -0.8,
+    "valid": true,
+    "limitHours": 40,
+    "invalidIf": "与 digest 不同日 / 打分报错",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "holdings",
+    "name": "持仓快照",
+    "tier": "manual",
+    "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
+    "asof": "2026-12-02 16:00",
+    "ageHours": 23.2,
+    "valid": true,
+    "limitHours": 168,
+    "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "alerts",
+    "name": "告警",
+    "tier": "quote",
+    "source": "finwatch alerts.json",
+    "asof": "2026-12-03 15:09",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 168,
+    "invalidIf": "超过 7 天无数据",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "chain",
+    "name": "链式推演",
+    "tier": "daily",
+    "source": "E:/q4-2026/reports/chain-model.md + daily-log",
+    "asof": "2026-11-30 16:00",
+    "ageHours": 71.2,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": false
+   }
+  ],
+  "gaps": [],
+  "counts": {
+   "total": 12,
+   "valid": 12,
+   "invalid": 0,
+   "hardInvalid": 0
+  },
+  "incomplete": false,
+  "confidenceAdjust": "正常"
+ },
+ "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
+ "market": {
+  "indices": [
+   {
+    "code": "sh000001",
+    "name": "上证指数",
+    "price": 3664.0214,
+    "chg": -3.7337,
+    "chgPct": -0.1
+   },
+   {
+    "code": "sh000300",
+    "name": "沪深300",
+    "price": 4059.9323,
+    "chg": -16.1598,
+    "chgPct": -0.4
+   },
+   {
+    "code": "sz399001",
+    "name": "深证成指",
+    "price": 11035.2,
+    "chg": -27.229,
+    "chgPct": -0.25
+   },
+   {
+    "code": "sz399006",
+    "name": "创业板指",
+    "price": 2464.51,
+    "chg": -19.794,
+    "chgPct": -0.8
+   }
+  ],
+  "watch": [
+   {
+    "code": "sh518880",
+    "name": "黄金ETF华安",
+    "price": 7.499,
+    "prev": 7.348,
+    "chgPct": 2.05,
+    "amount": 5010470088.0
+   },
+   {
+    "code": "sh512400",
+    "name": "有色ETF南方",
+    "price": 1.342,
+    "prev": 1.333,
+    "chgPct": 0.68,
+    "amount": 398612915.0
+   },
+   {
+    "code": "sh512480",
+    "name": "半导体ETF国联安",
+    "price": 0.841,
+    "prev": 0.853,
+    "chgPct": -1.41,
+    "amount": 848316452.0
+   },
+   {
+    "code": "sh515790",
+    "name": "光伏ETF",
+    "price": 0.667,
+    "prev": 0.67,
+    "chgPct": -0.45,
+    "amount": 89391015.0
+   },
+   {
+    "code": "sh516010",
+    "name": "游戏动漫ETF",
+    "price": 0.917,
+    "prev": 0.918,
+    "chgPct": -0.11,
+    "amount": 45150632.0
+   }
+  ],
+  "fetchedAt": 1796281905783
+ },
+ "bonds": {
+  "asof": "2026-12-02",
+  "F2": {
+   "value": 1.5509,
+   "prev": 1.5626,
+   "spread": 0.3821,
+   "date": "2026-12-02"
+  },
+  "F3": {
+   "value": 5.42,
+   "prev": 5.41,
+   "us10y": 5.07,
+   "date": "2026-12-02"
+  },
+  "dates": {
+   "F2": "2026-12-02",
+   "F3": "2026-12-02",
+   "us10y": "2026-12-02",
+   "spread": "2026-12-02"
+  }
  },
  "commodity": {
   "OIL": {
-   "price": 94.774,
+   "price": 94.683,
    "prev": 95.33,
-   "chgPct": -0.58,
-   "time": "15:09:35"
+   "chgPct": -0.68,
+   "time": "15:11:49"
   },
   "CL": {
-   "price": 86.729,
+   "price": 86.639,
    "prev": 86.99,
-   "chgPct": -0.3,
-   "time": "15:09:37"
+   "chgPct": -0.4,
+   "time": "15:11:50"
   },
   "XAU": {
-   "price": 3671.99,
+   "price": 3670.47,
    "prev": 3660.58,
-   "chgPct": 0.31,
-   "time": "15:09:00"
+   "chgPct": 0.27,
+   "time": "15:11:00"
   }
  },
  "engine": {
@@ -813,7 +990,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-03T15:09:42.309354+08:00",
+   "checkedAt": "2026-12-03T15:11:55.325227+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -836,6 +1013,105 @@
    "message": "行情完整性通过"
   },
   "actionScope": "market-only"
+ },
+ "expanded": {
+  "items": [
+   {
+    "code": "^SOX",
+    "name": "费城半导体",
+    "kind": "idx",
+    "price": 9626.8,
+    "chgPct": -2.59,
+    "asof": "2026-12-02 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^N225",
+    "name": "日经225",
+    "kind": "idx",
+    "price": 61609.9,
+    "chgPct": 1.61,
+    "asof": "2026-12-03 06:45",
+    "src": "yahoo"
+   },
+   {
+    "code": "^HSI",
+    "name": "恒生指数",
+    "kind": "idx",
+    "price": 22539.13,
+    "chgPct": -0.55,
+    "asof": "2026-12-03 06:56",
+    "src": "yahoo"
+   },
+   {
+    "code": "^DJI",
+    "name": "道琼斯",
+    "kind": "idx",
+    "price": 51257.32,
+    "chgPct": 0.63,
+    "asof": "2026-12-02 21:30",
+    "src": "yahoo"
+   },
+   {
+    "code": "^KS11",
+    "name": "韩国KOSPI",
+    "kind": "idx",
+    "price": 5518.27,
+    "chgPct": 3.17,
+    "asof": "2026-12-03 06:30",
+    "src": "yahoo"
+   },
+   {
+    "code": "^IXIC",
+    "name": "纳斯达克",
+    "kind": "idx",
+    "price": 24689.01,
+    "chgPct": -0.45,
+    "asof": "2026-12-02 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^GSPC",
+    "name": "标普500",
+    "kind": "idx",
+    "price": 7401.26,
+    "chgPct": -0.04,
+    "asof": "2026-12-02 21:29",
+    "src": "yahoo"
+   },
+   {
+    "code": "nf_LC0",
+    "name": "碳酸锂主连",
+    "kind": "fut",
+    "price": 88520.0,
+    "prev": 86320.0,
+    "chgPct": 2.55,
+    "asof": "2026-12-03",
+    "src": "sina"
+   },
+   {
+    "code": "nf_FG0",
+    "name": "玻璃主连",
+    "kind": "fut",
+    "price": 886.0,
+    "prev": 877.0,
+    "chgPct": 1.03,
+    "asof": "2026-12-03",
+    "src": "sina"
+   },
+   {
+    "code": "nf_M0",
+    "name": "豆粕主连",
+    "kind": "fut",
+    "price": 3233.0,
+    "prev": 3225.0,
+    "chgPct": 0.25,
+    "asof": "2026-12-03",
+    "src": "sina"
+   }
+  ],
+  "errors": null,
+  "fetchedAt": 1796281910108
  },
  "causal": {
   "tier": "causal",
@@ -969,284 +1245,20 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-02",
-  "builtAt": "2026-12-03 15:09:44"
+  "builtAt": "2026-12-03 15:11:57"
  },
- "freshness": {
-  "builtAt": "2026-12-03 15:08:09",
-  "inSession": true,
-  "items": [
-   {
-    "key": "market",
-    "name": "A股四大指数",
-    "tier": "quote",
-    "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 0.5,
-    "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
-    "reason": null,
-    "hard": true
-   },
-   {
-    "key": "bonds",
-    "name": "中美国债收益率",
-    "tier": "daily",
-    "source": "东财 datacenter（收盘口径，唯一记录源）",
-    "asof": "2026-12-02 16:00",
-    "ageHours": 23.1,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
-    "reason": null,
-    "hard": true
-   },
-   {
-    "key": "commodity",
-    "name": "商品盘中观测",
-    "tier": "quote",
-    "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "超过 96 小时未更新",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "engine",
-    "name": "投资引擎裁决",
-    "tier": "daily",
-    "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "超过 40 小时未重跑（引擎按日线，盘中不重跑属正常）",
-    "reason": null,
-    "hard": true
-   },
-   {
-    "key": "expanded",
-    "name": "扩展指数/商品主力",
-    "tier": "quote",
-    "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "超过 96 小时未更新",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "overseas",
-    "name": "海外宏观（VIX/美元/金/美债）",
-    "tier": "quote",
-    "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "超过 96 小时未更新",
-    "reason": null,
-    "hard": true
-   },
-   {
-    "key": "causal",
-    "name": "因子推演（因果层 C1-C4）",
-    "tier": "daily",
-    "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "超过 40 小时未重建",
-    "reason": null,
-    "hard": true
-   },
-   {
-    "key": "news",
-    "name": "每日新闻详读",
-    "tier": "daily",
-    "source": "~/projects/daily-news/digest_*.md",
-    "asof": "2026-12-03 16:00",
-    "ageHours": -0.9,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "newsscore",
-    "name": "AI 新闻情绪分",
-    "tier": "daily",
-    "source": "DeepSeek 打分（按 digest 日期缓存）",
-    "asof": "2026-12-03 16:00",
-    "ageHours": -0.9,
-    "valid": true,
-    "limitHours": 40,
-    "invalidIf": "与 digest 不同日 / 打分报错",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "holdings",
-    "name": "持仓快照",
-    "tier": "manual",
-    "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
-    "asof": "2026-12-02 16:00",
-    "ageHours": 23.1,
-    "valid": true,
-    "limitHours": 168,
-    "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "alerts",
-    "name": "告警",
-    "tier": "quote",
-    "source": "finwatch alerts.json",
-    "asof": "2026-12-03 15:07",
-    "ageHours": 0.0,
-    "valid": true,
-    "limitHours": 168,
-    "invalidIf": "超过 7 天无数据",
-    "reason": null,
-    "hard": false
-   },
-   {
-    "key": "chain",
-    "name": "链式推演",
-    "tier": "daily",
-    "source": "E:/q4-2026/reports/chain-model.md + daily-log",
-    "asof": "2026-11-30 16:00",
-    "ageHours": 71.1,
-    "valid": true,
-    "limitHours": 96,
-    "invalidIf": "超过 96 小时未更新",
-    "reason": null,
-    "hard": false
-   }
-  ],
-  "gaps": [],
-  "counts": {
-   "total": 12,
-   "valid": 12,
-   "invalid": 0,
-   "hardInvalid": 0
-  },
-  "incomplete": false,
-  "confidenceAdjust": "正常"
+ "integrity": {
+  "ok": true,
+  "missing": [],
+  "errored": [],
+  "empty": [],
+  "softMissing": [],
+  "checkedAt": "2026-12-03 15:41:48"
  },
- "burst": {
-  "builtAt": "2026-12-03 15:08:09",
-  "poll": {
-   "ok": true,
-   "cached": false,
-   "newItems": 6,
-   "error": null
-  },
-  "cluster": {
-   "windowHours": 6,
-   "recent": 346,
-   "clusters": [
-    {
-     "keyword": "美元",
-     "n": 11,
-     "sample": [
-      "现货白银向上触及45美元/盎司 日内上涨1.69%",
-      "英镑兑美元跌破1.30美元 为2025年4月来首次",
-      "TD Cowen将梅西百货目标价从25美元下调至22美元"
-     ]
-    },
-    {
-     "keyword": "涨停",
-     "n": 10,
-     "sample": [
-      "可控核聚变概念异动拉升 兰石重装直线涨停",
-      "电池板块短线拉升 紫竹高科触及涨停",
-      "军工电子板块异动拉升 合众思壮直线涨停"
-     ]
-    },
-    {
-     "keyword": "台交所加权股",
-     "n": 4,
-     "sample": [
-      "台交所加权股价指数上涨1%至41,668.25点",
-      "台交所加权股价指数上涨2.1%至42,113.81点",
-      "台交所加权股价指数收涨1.92%"
-     ]
-    },
-    {
-     "keyword": "亿美元",
-     "n": 4,
-     "sample": [
-      "Salesforce第三季度营收116亿美元 同比增长13%",
-      "华通线缆：调整安哥拉项目投资方案引资近1亿美元",
-      "博雷顿：签订战略合作框架协议 合作项目投资总额上限8亿美元"
-     ]
-    },
-    {
-     "keyword": "拉升",
-     "n": 4,
-     "sample": [
-      "电池板块短线拉升 紫竹高科触及涨停",
-      "教育板块盘初拉升 学大教育、全通教育涨超5%",
-      "元件板块短线拉升 泰晶科技涨停"
-     ]
-    },
-    {
-     "keyword": "盎司",
-     "n": 4,
-     "sample": [
-      "现货白银向上触及45美元/盎司 日内上涨1.69%",
-      "现货铂金涨近3% 至1377.25美元/盎司",
-      "现货黄金突破3680美元/盎司"
-     ]
-    },
-    {
-     "keyword": "潘功胜",
-     "n": 4,
-     "sample": [
-      "潘功胜：中国经济展现出强劲韧性和活力",
-      "潘功胜：央行将坚持实施适度宽松的货币政策",
-      "潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系"
-     ]
-    },
-    {
-     "keyword": "轮融资",
-     "n": 4,
-     "sample": [
-      "宁德时代独家战略投资华天航空动力A轮融资",
-      "乐橘科技完成数亿元C轮融资 五粮液基金与德赛西威联合领投",
-      "隐功科技完成近2亿元A轮融资 IDG资本领投"
-     ]
-    }
-   ]
-  },
-  "cards": [],
-  "watchlist": [
-   {
-    "event": "异动行情",
-    "confidence": "mid",
-    "keywords": [
-     "跌停"
-    ],
-    "clusterDocs": 0,
-    "buckets": [
-     "权益"
-    ],
-    "type": "watch",
-    "note": "单关键词或密度不足，只进观察清单"
-   }
-  ],
-  "gaps": [],
-  "incomplete": false,
-  "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
- },
- "extrasAsOf": "2026-12-03 15:00:07"
+ "runtime": {
+  "source": "local",
+  "degraded": false,
+  "reason": null,
+  "observedAt": "2026-12-03 15:41:48"
+ }
 }
