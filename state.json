@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03 12:38:56",
- "ts": 1796272736446,
+ "generatedAt": "2026-12-03 12:41:09",
+ "ts": 1796272869482,
  "source": "vps",
  "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 22874475.0
    }
   ],
-  "fetchedAt": 1796272738285
+  "fetchedAt": 1796272870424
  },
  "bonds": {
   "asof": "2026-12-02",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1796272739060,
+  "fetchedAt": 1796272871702,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5509.7,
-     "chgPct": 3.01,
-     "asof": "2026-12-03 04:18"
+     "price": 5514.55,
+     "chgPct": 3.1,
+     "asof": "2026-12-03 04:21"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 61573.15,
-     "chgPct": 1.55,
-     "asof": "2026-12-03 04:23"
+     "price": 61582.29,
+     "chgPct": 1.57,
+     "asof": "2026-12-03 04:26"
     },
     {
      "code": "^HSI",
@@ -182,25 +182,25 @@
      "unit": "",
      "price": 105.06,
      "chgPct": 0.21,
-     "asof": "2026-12-03 04:28"
+     "asof": "2026-12-03 04:31"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3690.8,
-     "chgPct": 0.31,
-     "asof": "2026-12-03 04:28"
+     "price": 3690.3,
+     "chgPct": 0.29,
+     "asof": "2026-12-03 04:31"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 86.99,
-     "chgPct": 0.0,
-     "asof": "2026-12-03 04:27"
+     "price": 87.02,
+     "chgPct": 0.03,
+     "asof": "2026-12-03 04:31"
     },
     {
      "code": "HG=F",
@@ -209,7 +209,7 @@
      "unit": "usd",
      "price": 5.7,
      "chgPct": 0.45,
-     "asof": "2026-12-03 04:28"
+     "asof": "2026-12-03 04:31"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1796272740388
+   "fetchedAt": 1796272873108
   },
   "fred": {
    "items": [
@@ -599,9 +599,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 61573.15,
-    "chgPct": 1.55,
-    "asof": "2026-12-03 04:23",
+    "price": 61582.29,
+    "chgPct": 1.57,
+    "asof": "2026-12-03 04:26",
     "src": "yahoo"
    },
    {
@@ -626,9 +626,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5509.7,
-    "chgPct": 3.01,
-    "asof": "2026-12-03 04:18",
+    "price": 5514.55,
+    "chgPct": 3.1,
+    "asof": "2026-12-03 04:21",
     "src": "yahoo"
    },
    {
@@ -681,26 +681,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1796272741438
+  "fetchedAt": 1796272874655
  },
  "commodity": {
   "OIL": {
-   "price": 95.267,
+   "price": 95.306,
    "prev": 95.33,
-   "chgPct": -0.07,
-   "time": "12:38:54"
+   "chgPct": -0.03,
+   "time": "12:39:56"
   },
   "CL": {
-   "price": 86.956,
+   "price": 86.998,
    "prev": 86.99,
-   "chgPct": -0.04,
-   "time": "12:38:54"
+   "chgPct": 0.01,
+   "time": "12:40:58"
   },
   "XAU": {
-   "price": 3662.99,
+   "price": 3663.57,
    "prev": 3660.58,
-   "chgPct": 0.07,
-   "time": "12:38:00"
+   "chgPct": 0.08,
+   "time": "12:41:00"
   }
  },
  "engine": {
@@ -813,7 +813,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-03T12:39:06.555034+08:00",
+   "checkedAt": "2026-12-03T12:41:19.392826+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -905,7 +905,7 @@
    }
   ],
   "correlation": {
-   "score": 7.1,
+   "score": 7.2,
    "items": [
     {
      "name": "费城半导体",
@@ -914,7 +914,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": 1.55,
+     "chgPct": 1.57,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -929,7 +929,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 3.01,
+     "chgPct": 3.1,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -969,7 +969,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-02",
-  "builtAt": "2026-12-03 12:39:09"
+  "builtAt": "2026-12-03 12:41:21"
  },
  "freshness": {
   "builtAt": "2026-12-03 12:30:28",
