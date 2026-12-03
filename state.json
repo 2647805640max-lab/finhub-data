@@ -487,42 +487,24 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-03 23:04:25",
+  "builtAt": "2026-12-03 23:35:42",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 18,
+   "newItems": 10,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 225,
+   "recent": 201,
    "clusters": [
     {
      "keyword": "美元",
      "n": 14,
      "sample": [
       "比特币跌破55000美元 过去24小时大跌8%",
-      "比特币/美元跌破55300美元 日内跌超6.5%",
-      "比特币跌破53000美元 过去24小时跌幅扩大至11%"
-     ]
-    },
-    {
-     "keyword": "日从",
-     "n": 4,
-     "sample": [
-      "贝莱德在长飞光纤光缆H股的持股比例于11月30日从7.97%降至6.35%",
-      "花旗集团在康方生物H股的持股比例于11月27日从5.04%降至4.88%",
-      "FMR LLC在中金公司H股的持股比例于11月27日从4.79%升至5.02%"
-     ]
-    },
-    {
-     "keyword": "股的持股比例",
-     "n": 4,
-     "sample": [
-      "贝莱德在长飞光纤光缆H股的持股比例于11月30日从7.97%降至6.35%",
-      "花旗集团在康方生物H股的持股比例于11月27日从5.04%降至4.88%",
-      "FMR LLC在中金公司H股的持股比例于11月27日从4.79%升至5.02%"
+      "比特币跌破53000美元 过去24小时跌幅扩大至11%",
+      "花旗将0-3个月黄金目标价从之前的4500美元/盎司下调至3700美元/盎司"
      ]
     },
     {
@@ -553,21 +535,30 @@
      ]
     },
     {
-     "keyword": "升至",
+     "keyword": "目标价从",
      "n": 3,
      "sample": [
-      "FMR LLC在中金公司H股的持股比例于11月27日从4.79%升至5.02%",
-      "贝莱德在中际旭创H股的持股比例于11月30日从3.35%升至5.50%",
-      "美股恐慌指数VIX涨逾16%升至21.33点"
+      "花旗将Snowflake目标价从470美元上调至500美元",
+      "伯恩斯坦将Salesforce目标价从195美元下调至174美元",
+      "奥本海默将Salesforce目标价从275美元下调至225美元"
      ]
     },
     {
-     "keyword": "加密货币概念",
+     "keyword": "扩大至",
      "n": 3,
      "sample": [
-      "加密货币概念股美股盘前走低 Strategy大跌近10%",
-      "加密货币概念股盘前集体重挫 Strategy跌16%、Coinbase跌13%",
-      "美股纳指低开0.5% 加密货币概念股大幅下挫"
+      "标普500指数期货、纳指期货跌幅扩大至1%",
+      "WTI原油期货跌幅扩大至2%",
+      "标普500指数、纳斯达克100指数期货跌幅扩大至1.2%"
+     ]
+    },
+    {
+     "keyword": "美元下调至",
+     "n": 3,
+     "sample": [
+      "伯恩斯坦将Salesforce目标价从195美元下调至174美元",
+      "奥本海默将Salesforce目标价从275美元下调至225美元",
+      "麦格理将赛富时目标价从225美元下调至185美元"
      ]
     }
    ]
@@ -578,8 +569,7 @@
     "event": "美联储政策",
     "confidence": "high",
     "keywords": [
-     "美联储",
-     "加息"
+     "美联储"
     ],
     "clusterDocs": 0,
     "buckets": [
@@ -623,7 +613,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-03 23:04:25",
+  "builtAt": "2026-12-03 23:35:42",
   "inSession": false,
   "items": [
    {
@@ -631,7 +621,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-03 22:46",
+    "asof": "2026-12-03 23:16",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 26,
@@ -645,7 +635,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-03 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -657,7 +647,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-03 23:03",
+    "asof": "2026-12-03 23:34",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -670,7 +660,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-03 23:03",
+    "asof": "2026-12-03 23:34",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -683,7 +673,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-03 22:46",
+    "asof": "2026-12-03 23:16",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -696,7 +686,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-03 22:46",
+    "asof": "2026-12-03 23:16",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -709,7 +699,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-03 22:46",
+    "asof": "2026-12-03 23:16",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -723,7 +713,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-03 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -736,7 +726,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-03 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -749,7 +739,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-02 16:00",
-    "ageHours": 31.1,
+    "ageHours": 31.6,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -761,7 +751,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-03 23:03",
+    "asof": "2026-12-03 23:34",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -775,7 +765,7 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 79.1,
+    "ageHours": 79.6,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -1275,7 +1265,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-02",
-  "builtAt": "2026-12-03 23:16:38"
+  "builtAt": "2026-12-03 23:16:38",
+  "yields": {
+   "record": {
+    "value": 5.07,
+    "date": "2026-12-02",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.06,
+    "date": "2026-12-01",
+    "src": "FRED"
+   },
+   "deltaBp": 1.0,
+   "verdict": "日期不同（记录源 2026-12-02 / 校验源 2026-12-01），差值 +1bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1290,5 +1294,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-03 23:35:06"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 7.49,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.18,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-02",
+ "disciplineGeneratedAt": "2026-12-03T15:36:18.723Z"
 }
