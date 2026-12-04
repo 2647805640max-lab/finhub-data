@@ -487,24 +487,24 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-04 23:06:21",
+  "builtAt": "2026-12-04 23:37:10",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 15,
+   "newItems": 13,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 244,
+   "recent": 216,
    "clusters": [
     {
      "keyword": "股权",
-     "n": 10,
+     "n": 9,
      "sample": [
       "信濠光电：拟9.5亿元收购迪滴新能源100%股权",
-      "豪威集团：拟84.29亿元收购南京镭芯光电99.1671%股权",
-      "雄塑科技：拟6.08亿元收购芯源新材料76%股权"
+      "雄塑科技：拟6.08亿元收购芯源新材料76%股权",
+      "广汽集团：子公司拟21.93亿元转让物流公司51%股权"
      ]
     },
     {
@@ -526,33 +526,6 @@
      ]
     },
     {
-     "keyword": "股的持股比例",
-     "n": 4,
-     "sample": [
-      "，摩根大通在澜起科技H股的持股比例于11月30日从7.90%升至8.15%",
-      "贝莱德在宁德时代H股的持股比例于12月01日从6.59%升至7.02%",
-      "摩根士丹利在中际旭创H股的持股比例于12月01日从7.82%升至8.03%"
-     ]
-    },
-    {
-     "keyword": "升至",
-     "n": 4,
-     "sample": [
-      "，摩根大通在澜起科技H股的持股比例于11月30日从7.90%升至8.15%",
-      "贝莱德在宁德时代H股的持股比例于12月01日从6.59%升至7.02%",
-      "摩根士丹利在中际旭创H股的持股比例于12月01日从7.82%升至8.03%"
-     ]
-    },
-    {
-     "keyword": "日从",
-     "n": 4,
-     "sample": [
-      "，摩根大通在澜起科技H股的持股比例于11月30日从7.90%升至8.15%",
-      "贝莱德在宁德时代H股的持股比例于12月01日从6.59%升至7.02%",
-      "摩根士丹利在中际旭创H股的持股比例于12月01日从7.82%升至8.03%"
-     ]
-    },
-    {
      "keyword": "摩根士丹利将",
      "n": 4,
      "sample": [
@@ -562,12 +535,39 @@
      ]
     },
     {
-     "keyword": "预期",
+     "keyword": "亿美元",
      "n": 3,
      "sample": [
-      "印度央行上调2026-2027财年经济增长预期",
-      "欧元区10月零售销售同比增长0.1% 预期0.4%",
-      "OpenAI回应营收不及预期：产业经济潜力仍在早期"
+      "东山精密：子公司苏州维信及盐城维信合计增资1.3亿美元",
+      "加密货币交易平台Bullish：11月总交易量为531亿美元 同比下降34%",
+      "高盛：2028年晶圆制造设备支出或达2810亿美元 刻蚀和沉积设备有望领跑"
+     ]
+    },
+    {
+     "keyword": "高盛",
+     "n": 3,
+     "sample": [
+      "高盛：AI算力竞争格局生变 ASIC份额与CPU重要性有望提升",
+      "高盛：2028年全球AI基础设施资本支出或达2万亿美元",
+      "高盛：2028年晶圆制造设备支出或达2810亿美元 刻蚀和沉积设备有望领跑"
+     ]
+    },
+    {
+     "keyword": "收窄",
+     "n": 3,
+     "sample": [
+      "标普500指数期货跌幅收窄",
+      "国际金银跌幅收窄 现货黄金价格跌0.79%",
+      "美股期指短线走高 纳指期货跌幅收窄"
+     ]
+    },
+    {
+     "keyword": "美元下调至",
+     "n": 3,
+     "sample": [
+      "摩根士丹利将摩根大通目标价从377美元下调至367美元",
+      "摩根士丹利将高盛目标价从1145美元下调至966美元",
+      "高盛将Coinbase目标价从181美元下调至156美元"
      ]
     }
    ]
@@ -584,6 +584,19 @@
     "clusterDocs": 0,
     "buckets": [
      "黄金",
+     "权益"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
+   },
+   {
+    "event": "信用事件",
+    "confidence": "high",
+    "keywords": [
+     "违约"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
      "权益"
     ],
     "type": "watch",
@@ -608,17 +621,17 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 103 小时未更新（阈值 96h）",
+    "reason": "已 104 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 103.1
+    "ageHours": 103.6
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-04 23:06:21",
+  "builtAt": "2026-12-04 23:37:10",
   "inSession": false,
   "items": [
    {
@@ -626,8 +639,8 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-04 22:45",
-    "ageHours": 0.3,
+    "asof": "2026-12-04 23:15",
+    "ageHours": 0.4,
     "valid": true,
     "limitHours": 26,
     "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
@@ -640,7 +653,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-04 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -652,7 +665,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-04 23:05",
+    "asof": "2026-12-04 23:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -665,7 +678,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-04 23:05",
+    "asof": "2026-12-04 23:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -678,8 +691,8 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-04 22:45",
-    "ageHours": 0.3,
+    "asof": "2026-12-04 23:15",
+    "ageHours": 0.4,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -691,8 +704,8 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-04 22:45",
-    "ageHours": 0.3,
+    "asof": "2026-12-04 23:15",
+    "ageHours": 0.4,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -704,8 +717,8 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-04 22:45",
-    "ageHours": 0.3,
+    "asof": "2026-12-04 23:15",
+    "ageHours": 0.4,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 40 小时未重建",
@@ -718,7 +731,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-04 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -731,7 +744,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-04 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -744,7 +757,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-04 16:00",
-    "ageHours": 7.1,
+    "ageHours": 7.6,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -756,7 +769,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-04 23:05",
+    "asof": "2026-12-04 23:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -770,11 +783,11 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 103.1,
+    "ageHours": 103.6,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 103 小时未更新（阈值 96h）",
+    "reason": "已 104 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -782,10 +795,10 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 103 小时未更新（阈值 96h）",
+    "reason": "已 104 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 103.1
+    "ageHours": 103.6
    }
   ],
   "counts": {
@@ -1279,7 +1292,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-03",
-  "builtAt": "2026-12-04 23:15:48"
+  "builtAt": "2026-12-04 23:15:48",
+  "yields": {
+   "record": {
+    "value": 5.08,
+    "date": "2026-12-03",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.07,
+    "date": "2026-12-02",
+    "src": "FRED"
+   },
+   "deltaBp": 1.0,
+   "verdict": "日期不同（记录源 2026-12-03 / 校验源 2026-12-02），差值 +1bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1294,5 +1321,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-04 23:36:55"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 7.79,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 35.88,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-04",
+ "disciplineGeneratedAt": "2026-12-04T15:37:15.619Z"
 }
