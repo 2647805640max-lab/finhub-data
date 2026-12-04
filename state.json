@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04 10:51:21",
- "ts": 1796352681315,
+ "generatedAt": "2026-12-04 10:53:33",
+ "ts": 1796352813798,
  "source": "vps",
  "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
  "market": {
@@ -8,75 +8,75 @@
    {
     "code": "sh000001",
     "name": "上证指数",
-    "price": 3647.3632,
-    "chg": -16.6582,
-    "chgPct": -0.45
+    "price": 3644.0008,
+    "chg": -20.0206,
+    "chgPct": -0.55
    },
    {
     "code": "sh000300",
     "name": "沪深300",
-    "price": 4042.184,
-    "chg": -17.7483,
-    "chgPct": -0.44
+    "price": 4037.9706,
+    "chg": -21.9617,
+    "chgPct": -0.54
    },
    {
     "code": "sz399001",
     "name": "深证成指",
-    "price": 10964.58,
-    "chg": -70.626,
-    "chgPct": -0.64
+    "price": 10942.13,
+    "chg": -93.077,
+    "chgPct": -0.84
    },
    {
     "code": "sz399006",
     "name": "创业板指",
-    "price": 2444.88,
-    "chg": -19.627,
-    "chgPct": -0.8
+    "price": 2438.75,
+    "chg": -25.756,
+    "chgPct": -1.05
    }
   ],
   "watch": [
    {
     "code": "sh518880",
     "name": "黄金ETF华安",
-    "price": 7.543,
+    "price": 7.539,
     "prev": 7.499,
-    "chgPct": 0.59,
-    "amount": 1782737944.0
+    "chgPct": 0.53,
+    "amount": 1816627227.0
    },
    {
     "code": "sh512400",
     "name": "有色ETF南方",
-    "price": 1.313,
+    "price": 1.31,
     "prev": 1.342,
-    "chgPct": -2.16,
-    "amount": 236237655.0
+    "chgPct": -2.38,
+    "amount": 239919349.0
    },
    {
     "code": "sh512480",
     "name": "半导体ETF国联安",
-    "price": 0.846,
+    "price": 0.844,
     "prev": 0.841,
-    "chgPct": 0.59,
-    "amount": 692498532.0
+    "chgPct": 0.36,
+    "amount": 700275580.0
    },
    {
     "code": "sh515790",
     "name": "光伏ETF",
-    "price": 0.66,
+    "price": 0.659,
     "prev": 0.667,
-    "chgPct": -1.05,
-    "amount": 66854576.0
+    "chgPct": -1.2,
+    "amount": 67844975.0
    },
    {
     "code": "sh516010",
     "name": "游戏动漫ETF",
-    "price": 0.906,
+    "price": 0.904,
     "prev": 0.917,
-    "chgPct": -1.2,
-    "amount": 30357399.0
+    "chgPct": -1.42,
+    "amount": 30992657.0
    }
   ],
-  "fetchedAt": 1796352682133
+  "fetchedAt": 1796352814650
  },
  "bonds": {
   "asof": "2026-12-03",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1796352682876,
+  "fetchedAt": 1796352815796,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5559.75,
-     "chgPct": 0.75,
-     "asof": "2026-12-04 02:31"
+     "price": 5564.92,
+     "chgPct": 0.84,
+     "asof": "2026-12-04 02:33"
     },
     {
      "code": "^SOX",
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22477.01,
-     "chgPct": -0.27,
-     "asof": "2026-12-04 02:36"
+     "price": 22468.22,
+     "chgPct": -0.3,
+     "asof": "2026-12-04 02:38"
     },
     {
      "code": "^DJI",
@@ -181,26 +181,26 @@
      "kind": "idx",
      "unit": "",
      "price": 105.06,
-     "chgPct": 0.02,
-     "asof": "2026-12-04 02:41"
+     "chgPct": 0.03,
+     "asof": "2026-12-04 02:43"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3735.1,
-     "chgPct": -0.95,
-     "asof": "2026-12-04 02:41"
+     "price": 3732.7,
+     "chgPct": -1.01,
+     "asof": "2026-12-04 02:43"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 83.81,
-     "chgPct": -0.65,
-     "asof": "2026-12-04 02:41"
+     "price": 83.86,
+     "chgPct": -0.59,
+     "asof": "2026-12-04 02:43"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.62,
-     "chgPct": -1.25,
-     "asof": "2026-12-04 02:41"
+     "chgPct": -1.26,
+     "asof": "2026-12-04 02:43"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1796352684227
+   "fetchedAt": 1796352817326
   },
   "fred": {
    "items": [
@@ -608,9 +608,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22477.01,
-    "chgPct": -0.27,
-    "asof": "2026-12-04 02:36",
+    "price": 22468.22,
+    "chgPct": -0.3,
+    "asof": "2026-12-04 02:38",
     "src": "yahoo"
    },
    {
@@ -626,9 +626,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5559.75,
-    "chgPct": 0.75,
-    "asof": "2026-12-04 02:31",
+    "price": 5564.92,
+    "chgPct": 0.84,
+    "asof": "2026-12-04 02:33",
     "src": "yahoo"
    },
    {
@@ -653,9 +653,9 @@
     "code": "nf_LC0",
     "name": "碳酸锂主连",
     "kind": "fut",
-    "price": 85680.0,
+    "price": 85860.0,
     "prev": 88880.0,
-    "chgPct": -3.6,
+    "chgPct": -3.4,
     "asof": "2026-12-04",
     "src": "sina"
    },
@@ -663,9 +663,9 @@
     "code": "nf_FG0",
     "name": "玻璃主连",
     "kind": "fut",
-    "price": 879.0,
+    "price": 877.0,
     "prev": 887.0,
-    "chgPct": -0.9,
+    "chgPct": -1.13,
     "asof": "2026-12-04",
     "src": "sina"
    },
@@ -673,34 +673,34 @@
     "code": "nf_M0",
     "name": "豆粕主连",
     "kind": "fut",
-    "price": 3190.0,
+    "price": 3188.0,
     "prev": 3236.0,
-    "chgPct": -1.42,
+    "chgPct": -1.48,
     "asof": "2026-12-04",
     "src": "sina"
    }
   ],
   "errors": null,
-  "fetchedAt": 1796352685226
+  "fetchedAt": 1796352818637
  },
  "commodity": {
   "OIL": {
-   "price": 92.327,
+   "price": 92.238,
    "prev": 92.94,
-   "chgPct": -0.66,
-   "time": "10:51:23"
+   "chgPct": -0.76,
+   "time": "10:53:38"
   },
   "CL": {
-   "price": 83.786,
+   "price": 83.708,
    "prev": 84.36,
-   "chgPct": -0.68,
-   "time": "10:51:24"
+   "chgPct": -0.77,
+   "time": "10:53:37"
   },
   "XAU": {
-   "price": 3706.22,
+   "price": 3704.27,
    "prev": 3733.27,
-   "chgPct": -0.72,
-   "time": "10:51:00"
+   "chgPct": -0.78,
+   "time": "10:53:00"
   }
  },
  "engine": {
@@ -720,16 +720,16 @@
   "stageAgreement": 0.75,
   "advice": "市场信号不清晰或优势不足；维持观察并等待下一次复核。",
   "evidence": [
-   "[上证指数][机会10] 关口位置偏低：posInRange=22.2%（近B带）",
+   "[上证指数][机会10] 关口位置偏低：posInRange=21.8%（近B带）",
    "[沪深300][机会35] O4 磨底右侧：阶段=磨底且收复ma20",
-   "[沪深300][机会35] 关口位置偏低：posInRange=12.3%（近B带）",
-   "[沪深300][机会35] 250日回撤 -20.13%，深度区机会溢价",
+   "[沪深300][机会35] 关口位置偏低：posInRange=12.0%（近B带）",
+   "[沪深300][机会35] 250日回撤 -20.21%，深度区机会溢价",
    "[深证成指][机会35] O4 磨底右侧：阶段=磨底且收复ma20",
-   "[深证成指][机会35] 关口位置偏低：posInRange=13.9%（近B带）",
-   "[深证成指][机会35] 250日回撤 -33.07%，深度区机会溢价",
+   "[深证成指][机会35] 关口位置偏低：posInRange=13.7%（近B带）",
+   "[深证成指][机会35] 250日回撤 -33.16%，深度区机会溢价",
    "[创业板指][机会35] O4 磨底右侧：阶段=磨底且收复ma20",
-   "[创业板指][机会35] 关口位置偏低：posInRange=11.9%（近B带）",
-   "[创业板指][机会35] 250日回撤 -44.12%，深度区机会溢价"
+   "[创业板指][机会35] 关口位置偏低：posInRange=11.7%（近B带）",
+   "[创业板指][机会35] 250日回撤 -44.2%，深度区机会溢价"
   ],
   "perIndex": [
    {
@@ -743,8 +743,8 @@
     },
     "opp": 10.0,
     "risk": 0.0,
-    "dd60": -7.74,
-    "posInRangePct": 22.2
+    "dd60": -7.82,
+    "posInRangePct": 21.8
    },
    {
     "name": "沪深300",
@@ -757,8 +757,8 @@
     },
     "opp": 35.0,
     "risk": 0.0,
-    "dd60": -11.67,
-    "posInRangePct": 12.3
+    "dd60": -11.76,
+    "posInRangePct": 12.0
    },
    {
     "name": "深证成指",
@@ -771,8 +771,8 @@
     },
     "opp": 35.0,
     "risk": 0.0,
-    "dd60": -20.45,
-    "posInRangePct": 13.9
+    "dd60": -20.56,
+    "posInRangePct": 13.7
    },
    {
     "name": "创业板指",
@@ -785,8 +785,8 @@
     },
     "opp": 35.0,
     "risk": 0.0,
-    "dd60": -28.14,
-    "posInRangePct": 11.9
+    "dd60": -28.24,
+    "posInRangePct": 11.7
    }
   ],
   "policy": {
@@ -813,7 +813,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-04T10:51:31.563921+08:00",
+   "checkedAt": "2026-12-04T10:53:43.547271+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -917,7 +917,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": -0.27,
+     "chgPct": -0.3,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -927,7 +927,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 0.75,
+     "chgPct": 0.84,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -942,17 +942,17 @@
     },
     {
      "name": "碳酸锂主连",
-     "chgPct": -3.6,
+     "chgPct": -3.4,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
      "name": "玻璃主连",
-     "chgPct": -0.9,
+     "chgPct": -1.13,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
      "name": "豆粕主连",
-     "chgPct": -1.42,
+     "chgPct": -1.48,
      "note": "情绪/联动，无稳定传导机制"
     }
    ],
@@ -963,11 +963,11 @@
    "us10Chg": 13.0,
    "cn10Chg": -4.6,
    "goldMom20": -8.64,
-   "growthMom20": -0.9
+   "growthMom20": -0.97
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-03",
-  "builtAt": "2026-12-04 10:51:33"
+  "builtAt": "2026-12-04 10:53:46"
  },
  "freshness": {
   "builtAt": "2026-12-04 10:49:19",
@@ -1246,5 +1246,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-04 10:38:03"
+ "extrasAsOf": "2026-12-04 10:49:19"
 }
