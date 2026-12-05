@@ -5502,13 +5502,62 @@
                               "signature":  "adea9035d0a88935e8c376e3a313c2c6aaf3b45c81c4c3be2fc8ddd2ef06ca5a0179ddb334ce43d1e72701196cfee9f0cd5845717f63be7b7c817ed0e6ba1806"
                           },
     "decisionIntegrity":  {
-                              "status":  "PASS",
-                              "canRecommend":  true,
-                              "checkedAt":  "2026-12-05T21:01:33.269204+08:00",
-                              "message":  "决策完整性校验通过（持仓裁定 PASS 且政策无待裁定项）",
-                              "issues":  [
-
-                                         ],
-                              "source":  "investment-os/tools/export-board.ps1#decisionIntegrity（由 holdingsIntegrity + IPS 状态投影；canonical 裁决 = finhub-data/tools/board_integrity.py）"
-                          }
+        "schema": "decision-integrity/v1",
+        "source": "finhub-data/tools/board_integrity.py",
+        "status": "PASS",
+        "canRecommend": true,
+        "checkedAt": "2026-12-05T21:03:00.378688+08:00",
+        "policy": {
+            "maxHoldingsAgeHours": 36.0,
+            "maxMarketAgeDays": 4.0,
+            "maxBoardAgeHours": 24.0,
+            "requiredIndexCodes": [
+                "sh000001",
+                "sh000300",
+                "sz399001",
+                "sz399006"
+            ],
+            "unresolvedPolicyItemsBlock": true,
+            "requiresHoldingsVerdict": true,
+            "holdingsVerdictMaxAgeHours": 24.0,
+            "requiresHoldingsVerdictSignature": true,
+            "thresholdSource": "contracts/thresholds.json",
+            "thresholdDigest": "2388dbea35bff856eca566bd579a9f304c8ed4304dc7c3bbeb53bea6aa3063d1"
+        },
+        "checks": [
+            {
+                "id": "board",
+                "maxAgeHours": 24.0
+            },
+            {
+                "id": "holdings",
+                "ageHours": 31.2,
+                "maxAgeHours": 36.0
+            },
+            {
+                "id": "holdingsVerdict",
+                "status": "PASS",
+                "maxAgeHours": 24.0,
+                "engineStatus": "PASS",
+                "engineIssues": [],
+                "canRecommend": true,
+                "checkedAt": "2026-12-05T21:01:33.269204+08:00",
+                "schemaVersion": "1.0",
+                "signatureVerified": true
+            },
+            {
+                "id": "market",
+                "indices": 4,
+                "expectedIndices": 4,
+                "maxAgeDays": 4.0
+            },
+            {
+                "id": "policy",
+                "unresolvedItems": 0,
+                "status": "PASS"
+            }
+        ],
+        "issues": [],
+        "message": "输入与政策完整性通过"
+    }
 }
