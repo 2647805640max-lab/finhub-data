@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07 12:17:51",
- "ts": 1796617071733,
+ "generatedAt": "2026-12-07 12:20:04",
+ "ts": 1796617204484,
  "source": "vps",
  "tunnelUrl": "https://towns-karma-eval-apr.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 33736715.0
    }
   ],
-  "fetchedAt": 1796617072649
+  "fetchedAt": 1796617205304
  },
  "bonds": {
   "asof": "2026-12-04",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1796617073561,
+  "fetchedAt": 1796617206233,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5276.35,
-     "chgPct": 0.66,
-     "asof": "2026-12-07 03:57"
+     "price": 5270.56,
+     "chgPct": 0.55,
+     "asof": "2026-12-07 04:00"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 59822.98,
-     "chgPct": -0.2,
-     "asof": "2026-12-07 04:02"
+     "price": 59816.52,
+     "chgPct": -0.21,
+     "asof": "2026-12-07 04:05"
     },
     {
      "code": "^HSI",
@@ -137,7 +137,7 @@
      "unit": "",
      "price": 22266.78,
      "chgPct": -0.03,
-     "asof": "2026-12-07 04:02"
+     "asof": "2026-12-07 04:05"
     },
     {
      "code": "^DJI",
@@ -180,27 +180,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 104.98,
-     "chgPct": 0.08,
-     "asof": "2026-12-07 04:07"
+     "price": 104.99,
+     "chgPct": 0.09,
+     "asof": "2026-12-07 04:10"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3796.6,
-     "chgPct": 0.35,
-     "asof": "2026-12-07 04:07"
+     "price": 3795.9,
+     "chgPct": 0.33,
+     "asof": "2026-12-07 04:10"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 84.38,
-     "chgPct": 1.48,
-     "asof": "2026-12-07 04:07"
+     "price": 84.4,
+     "chgPct": 1.5,
+     "asof": "2026-12-07 04:10"
     },
     {
      "code": "HG=F",
@@ -209,7 +209,7 @@
      "unit": "usd",
      "price": 5.6,
      "chgPct": -1.02,
-     "asof": "2026-12-07 04:07"
+     "asof": "2026-12-07 04:09"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1796617074888
+   "fetchedAt": 1796617207583
   },
   "fred": {
    "items": [
@@ -599,9 +599,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 59822.98,
-    "chgPct": -0.2,
-    "asof": "2026-12-07 04:02",
+    "price": 59816.52,
+    "chgPct": -0.21,
+    "asof": "2026-12-07 04:05",
     "src": "yahoo"
    },
    {
@@ -610,7 +610,7 @@
     "kind": "idx",
     "price": 22266.78,
     "chgPct": -0.03,
-    "asof": "2026-12-07 04:02",
+    "asof": "2026-12-07 04:05",
     "src": "yahoo"
    },
    {
@@ -626,9 +626,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5276.35,
-    "chgPct": 0.66,
-    "asof": "2026-12-07 03:57",
+    "price": 5270.56,
+    "chgPct": 0.55,
+    "asof": "2026-12-07 04:00",
     "src": "yahoo"
    },
    {
@@ -681,26 +681,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1796617076880
+  "fetchedAt": 1796617209113
  },
  "commodity": {
   "OIL": {
-   "price": 92.977,
+   "price": 92.959,
    "prev": 91.63,
-   "chgPct": 1.47,
-   "time": "12:17:49"
+   "chgPct": 1.45,
+   "time": "12:20:07"
   },
   "CL": {
-   "price": 84.392,
+   "price": 84.383,
    "prev": 83.15,
-   "chgPct": 1.49,
-   "time": "12:17:48"
+   "chgPct": 1.48,
+   "time": "12:20:09"
   },
   "XAU": {
-   "price": 3770.53,
+   "price": 3769.19,
    "prev": 3794.92,
-   "chgPct": -0.64,
-   "time": "12:17:00"
+   "chgPct": -0.68,
+   "time": "12:20:00"
   }
  },
  "engine": {
@@ -818,7 +818,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-07T12:18:01.737104+08:00",
+   "checkedAt": "2026-12-07T12:20:14.103137+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -908,7 +908,7 @@
    }
   ],
   "correlation": {
-   "score": -15.3,
+   "score": -15.4,
    "items": [
     {
      "name": "费城半导体",
@@ -917,7 +917,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.2,
+     "chgPct": -0.21,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -932,7 +932,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 0.66,
+     "chgPct": 0.55,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -972,7 +972,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-04",
-  "builtAt": "2026-12-07 12:18:04"
+  "builtAt": "2026-12-07 12:20:16"
  },
  "freshness": {
   "builtAt": "2026-12-07 12:11:21",
