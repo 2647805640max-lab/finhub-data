@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07 09:36:08",
- "ts": 1796607368755,
+ "generatedAt": "2026-12-07 09:40:16",
+ "ts": 1796607616879,
  "overseas": {
   "fetchedAt": 1796605908641,
   "quotes": {
@@ -639,7 +639,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-07 09:33:34",
+  "builtAt": "2026-12-07 09:37:38",
   "inSession": true,
   "items": [
    {
@@ -673,7 +673,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-07 09:32",
+    "asof": "2026-12-07 09:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -686,7 +686,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-07 09:32",
+    "asof": "2026-12-07 09:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -738,8 +738,8 @@
     "name": "每日新闻详读",
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
-    "asof": "2026-12-06 16:00",
-    "ageHours": 17.6,
+    "asof": "2026-12-07 16:00",
+    "ageHours": -6.4,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -751,8 +751,8 @@
     "name": "AI 新闻情绪分",
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
-    "asof": "2026-12-06 16:00",
-    "ageHours": 17.6,
+    "asof": "2026-12-07 16:00",
+    "ageHours": -6.4,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -777,7 +777,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-07 09:32",
+    "asof": "2026-12-07 09:36",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1316,12 +1316,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-07 09:36:50"
+  "checkedAt": "2026-12-07 09:41:07"
  },
  "runtime": {
   "source": "local-fallback",
   "degraded": true,
   "reason": "vps_unavailable",
-  "observedAt": "2026-12-07 09:36:50"
+  "observedAt": "2026-12-07 09:41:07"
  }
 }
