@@ -972,10 +972,24 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-04",
-  "builtAt": "2026-12-07 12:56:00"
+  "builtAt": "2026-12-07 12:56:00",
+  "yields": {
+   "record": {
+    "value": 5.01,
+    "date": "2026-12-04",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.08,
+    "date": "2026-12-03",
+    "src": "FRED"
+   },
+   "deltaBp": -7.0,
+   "verdict": "日期不同（记录源 2026-12-04 / 校验源 2026-12-03），差值 -7bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "freshness": {
-  "builtAt": "2026-12-07 12:47:36",
+  "builtAt": "2026-12-07 12:57:26",
   "inSession": true,
   "items": [
    {
@@ -983,7 +997,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 0.5,
@@ -997,7 +1011,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-04 16:00",
-    "ageHours": 68.8,
+    "ageHours": 69.0,
     "valid": false,
     "limitHours": 40,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -1009,7 +1023,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1022,7 +1036,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1035,7 +1049,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1048,7 +1062,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1061,7 +1075,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:56",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1075,7 +1089,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-07 16:00",
-    "ageHours": -3.2,
+    "ageHours": -3.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -1088,7 +1102,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-07 16:00",
-    "ageHours": -3.2,
+    "ageHours": -3.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -1101,7 +1115,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-04 16:00",
-    "ageHours": 68.8,
+    "ageHours": 69.0,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -1113,7 +1127,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-07 12:47",
+    "asof": "2026-12-07 12:55",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1127,7 +1141,7 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 164.8,
+    "ageHours": 165.0,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -1142,7 +1156,7 @@
     "reason": "已 69 小时未更新（阈值 40h）",
     "hard": true,
     "asof": "2026-12-04 16:00",
-    "ageHours": 68.8
+    "ageHours": 69.0
    },
    {
     "key": "chain",
@@ -1150,7 +1164,7 @@
     "reason": "已 165 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 164.8
+    "ageHours": 165.0
    }
   ],
   "counts": {
@@ -1163,16 +1177,16 @@
   "confidenceAdjust": "下调一档"
  },
  "burst": {
-  "builtAt": "2026-12-07 12:45:05",
+  "builtAt": "2026-12-07 12:57:26",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 8,
+   "newItems": 4,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 301,
+   "recent": 303,
    "clusters": [
     {
      "keyword": "美元",
@@ -1211,15 +1225,6 @@
      ]
     },
     {
-     "keyword": "亿美元",
-     "n": 4,
-     "sample": [
-      "美国现货比特币ETF上周净流出约18亿美元 三只香港上市比特币现货ETF周跌约18%",
-      "日本11月外汇储备11685亿美元 前值11791亿美元",
-      "印尼11月底外汇储备报1479亿美元"
-     ]
-    },
-    {
      "keyword": "涨停",
      "n": 4,
      "sample": [
@@ -1245,6 +1250,15 @@
       "中信建投：国内储能边际改善 2027年新增装机有望看250-300GWh",
       "中信建投：通用模型切入决策层 机器人迈入系统智能时代"
      ]
+    },
+    {
+     "keyword": "日经",
+     "n": 3,
+     "sample": [
+      "日经225指数期货早盘上涨0.3%",
+      "韩国KOSPI指数开盘上涨1.9% 日经225指数高开0.77%",
+      "日经225指数转跌"
+     ]
     }
    ]
   },
@@ -1266,28 +1280,12 @@
   ],
   "gaps": [
    {
-    "key": "market",
-    "name": "A股四大指数",
-    "reason": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-    "hard": true,
-    "asof": null,
-    "ageHours": null
-   },
-   {
     "key": "bonds",
     "name": "中美国债收益率",
     "reason": "已 69 小时未更新（阈值 40h）",
     "hard": true,
     "asof": "2026-12-04 16:00",
-    "ageHours": 68.8
-   },
-   {
-    "key": "commodity",
-    "name": "商品盘中观测",
-    "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "hard": false,
-    "asof": null,
-    "ageHours": null
+    "ageHours": 69.0
    },
    {
     "key": "chain",
@@ -1295,11 +1293,33 @@
     "reason": "已 165 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 164.8
+    "ageHours": 165.0
    }
   ],
   "incomplete": true,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-07 12:47:36"
+ "extrasAsOf": "2026-12-07 12:47:36",
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 7.79,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 35.88,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-04",
+ "disciplineGeneratedAt": "2026-12-07T04:57:31.376Z"
 }
