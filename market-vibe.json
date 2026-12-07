@@ -1,11 +1,33 @@
 {
   "schema": "market-vibe/v1",
-  "generatedAt": "2026-12-07 08:45:48",
+  "generatedAt": "2026-12-07 09:17:01",
   "producer": "tools/export-market-vibe.py",
   "source": "新浪日 K（CN_MarketData.getKLineData, scale=240, 140 根）；指数不复权",
   "caliber": "收盘口径；非交易时段最后一条 K 线即最近交易日",
   "asOf": "2026-12-04",
   "indices": [
+    {
+      "code": "sh000300",
+      "name": "沪深300",
+      "asOf": "2026-12-04",
+      "close": 4005.79,
+      "prevClose": 4059.93,
+      "chgPct": -1.33,
+      "ret5Pct": -1.41,
+      "ret20Pct": -1.2,
+      "ret60Pct": -12.01,
+      "dd60Pct": -12.44,
+      "high60": 4575.02,
+      "distFromHigh60Pct": -12.44,
+      "ma20": 4012.65,
+      "ma60": 4198.55,
+      "aboveMa20": false,
+      "aboveMa60": false,
+      "state": "中期空头排列",
+      "hint": "中期空头排列，60 日回撤 -12.4%",
+      "volRatio20": 1.09,
+      "bars": 140
+    },
     {
       "code": "sh000001",
       "name": "上证指数",
@@ -73,18 +95,12 @@
       "bars": 140
     }
   ],
-  "missing": [
-    {
-      "code": "sh000300",
-      "name": "沪深300",
-      "error": "TimeoutError: timed out"
-    }
-  ],
+  "missing": [],
   "overall": {
     "state": "全线下跌",
     "asOf": "2026-12-04",
     "upCount": 0,
-    "downCount": 3,
+    "downCount": 4,
     "violent": [
       "深证成指",
       "创业板指"
@@ -93,7 +109,7 @@
       "深证成指",
       "创业板指"
     ],
-    "hint": "全线下跌（0/3 上涨）；剧烈波动：深证成指、创业板指；仍处深跌区间：深证成指、创业板指。"
+    "hint": "全线下跌（0/4 上涨）；剧烈波动：深证成指、创业板指；仍处深跌区间：深证成指、创业板指。"
   },
   "rules": [
     "R1 |单日涨跌| ≥ 3% → 当日剧烈",
