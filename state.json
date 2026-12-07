@@ -971,10 +971,24 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-04",
-  "builtAt": "2026-12-07 09:44:26"
+  "builtAt": "2026-12-07 09:44:26",
+  "yields": {
+   "record": {
+    "value": 5.01,
+    "date": "2026-12-04",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.08,
+    "date": "2026-12-03",
+    "src": "FRED"
+   },
+   "deltaBp": -7.0,
+   "verdict": "日期不同（记录源 2026-12-04 / 校验源 2026-12-03），差值 -7bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "freshness": {
-  "builtAt": "2026-12-07 09:41:49",
+  "builtAt": "2026-12-07 09:44:54",
   "inSession": true,
   "items": [
    {
@@ -982,12 +996,12 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-07 09:11",
-    "ageHours": 0.5,
-    "valid": false,
+    "asof": "2026-12-07 09:44",
+    "ageHours": 0.0,
+    "valid": true,
     "limitHours": 0.5,
     "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
-    "reason": "已 1 小时未更新（阈值 0.5h）",
+    "reason": null,
     "hard": true
    },
    {
@@ -1008,7 +1022,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-07 09:40",
+    "asof": "2026-12-07 09:44",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1021,7 +1035,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-07 09:40",
+    "asof": "2026-12-07 09:44",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1034,8 +1048,8 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-07 09:11",
-    "ageHours": 0.5,
+    "asof": "2026-12-07 09:44",
+    "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 96 小时未更新",
@@ -1047,8 +1061,8 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-07 09:11",
-    "ageHours": 0.5,
+    "asof": "2026-12-07 09:44",
+    "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 96 小时未更新",
@@ -1060,8 +1074,8 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-07 09:12",
-    "ageHours": 0.5,
+    "asof": "2026-12-07 09:44",
+    "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 40 小时未重建",
@@ -1112,7 +1126,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-07 09:40",
+    "asof": "2026-12-07 09:44",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1136,14 +1150,6 @@
   ],
   "gaps": [
    {
-    "key": "market",
-    "name": "A股四大指数",
-    "reason": "已 1 小时未更新（阈值 0.5h）",
-    "hard": true,
-    "asof": "2026-12-07 09:11",
-    "ageHours": 0.5
-   },
-   {
     "key": "bonds",
     "name": "中美国债收益率",
     "reason": "已 66 小时未更新（阈值 40h）",
@@ -1162,28 +1168,28 @@
   ],
   "counts": {
    "total": 12,
-   "valid": 9,
-   "invalid": 3,
-   "hardInvalid": 2
+   "valid": 10,
+   "invalid": 2,
+   "hardInvalid": 1
   },
   "incomplete": true,
   "confidenceAdjust": "下调一档"
  },
  "burst": {
-  "builtAt": "2026-12-07 09:33:34",
+  "builtAt": "2026-12-07 09:44:54",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 34,
+   "newItems": 23,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 162,
+   "recent": 184,
    "clusters": [
     {
      "keyword": "美元",
-     "n": 5,
+     "n": 6,
      "sample": [
       "现货白银日内涨幅扩大至1% 报46.81美元/盎司",
       "现货黄金向上触及3800美元 日内上涨0.14%",
@@ -1245,12 +1251,12 @@
      ]
     },
     {
-     "keyword": "台交所加权股",
+     "keyword": "涨超",
      "n": 3,
      "sample": [
-      "台交所加权股价指数跌5%",
-      "台交所加权股价指数下跌4%至39315.85点",
-      "台交所加权股价指数下跌1.2%至40,456.67点"
+      "部分港股人工智能股走强 MINIMAX涨超5%",
+      "MINIMAX-W涨超8%",
+      "港股黄金股走强 赤峰黄金、潼关黄金双双涨超7%"
      ]
     }
    ]
@@ -1261,8 +1267,7 @@
     "event": "美联储政策",
     "confidence": "high",
     "keywords": [
-     "美联储",
-     "加息"
+     "美联储"
     ],
     "clusterDocs": 0,
     "buckets": [
@@ -1286,15 +1291,14 @@
     "note": "单关键词或密度不足，只进观察清单"
    },
    {
-    "event": "经济数据",
+    "event": "异动行情",
     "confidence": "mid",
     "keywords": [
-     "非农"
+     "跌停"
     ],
     "clusterDocs": 0,
     "buckets": [
-     "权益",
-     "债券"
+     "权益"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
@@ -1307,7 +1311,7 @@
     "reason": "已 66 小时未更新（阈值 40h）",
     "hard": true,
     "asof": "2026-12-04 16:00",
-    "ageHours": 65.6
+    "ageHours": 65.7
    },
    {
     "key": "chain",
@@ -1315,11 +1319,33 @@
     "reason": "已 162 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 161.6
+    "ageHours": 161.7
    }
   ],
   "incomplete": true,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-07 09:37:38"
+ "extrasAsOf": "2026-12-07 09:37:38",
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 7.79,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 35.88,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-04",
+ "disciplineGeneratedAt": "2026-12-07T01:45:01.325Z"
 }
