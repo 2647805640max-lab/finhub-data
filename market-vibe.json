@@ -1,6 +1,6 @@
 {
   "schema": "market-vibe/v1",
-  "generatedAt": "2026-12-08 14:35:10",
+  "generatedAt": "2026-12-08 15:02:10",
   "producer": "tools/export-market-vibe.py",
   "source": "新浪日 K（CN_MarketData.getKLineData, scale=240, 140 根）；指数不复权",
   "caliber": "收盘口径；非交易时段最后一条 K 线即最近交易日",
@@ -71,42 +71,25 @@
       "hint": "深跌未修复，60 日回撤 -23.1%",
       "volRatio20": 0.98,
       "bars": 140
-    },
+    }
+  ],
+  "missing": [
     {
       "code": "sz399006",
       "name": "创业板指",
-      "asOf": "2026-12-07",
-      "close": 2301.07,
-      "prevClose": 2354.09,
-      "chgPct": -2.25,
-      "ret5Pct": -9.48,
-      "ret20Pct": -6.41,
-      "ret60Pct": -29.99,
-      "dd60Pct": -32.32,
-      "high60": 3399.93,
-      "distFromHigh60Pct": -32.32,
-      "ma20": 2371.16,
-      "ma60": 2751.71,
-      "aboveMa20": false,
-      "aboveMa60": false,
-      "state": "深跌未修复",
-      "hint": "深跌未修复，60 日回撤 -32.3%",
-      "volRatio20": 0.89,
-      "bars": 140
+      "error": "RuntimeError: 空响应"
     }
   ],
-  "missing": [],
   "overall": {
     "state": "全线下跌",
     "asOf": "2026-12-07",
     "upCount": 0,
-    "downCount": 4,
+    "downCount": 3,
     "violent": [],
     "deepDrawdown": [
-      "深证成指",
-      "创业板指"
+      "深证成指"
     ],
-    "hint": "全线下跌（0/4 上涨）；仍处深跌区间：深证成指、创业板指。"
+    "hint": "全线下跌（0/3 上涨）；仍处深跌区间：深证成指。"
   },
   "rules": [
     "R1 |单日涨跌| ≥ 3% → 当日剧烈",
