@@ -5510,16 +5510,85 @@
                               "signature":  "402c3c35900ad0718d507f43b2703cc995df2dec79aecedfb1e2a7ee8f65310edcb33fc86cbc9c9adaa8c7a501a21d0057c9a5be0df1054dddf1d6b9b8688501"
                           },
     "decisionIntegrity":  {
-                              "status":  "BLOCK",
-                              "canRecommend":  false,
-                              "checkedAt":  "2026-12-09T04:01:30.762844+08:00",
-                              "message":  "决策已阻断：持仓快照超过允许时效",
-                              "issues":  [
-                                             {
-                                                 "code":  "HOLDINGS_STALE",
-                                                 "message":  "持仓快照超过允许时效"
-                                             }
-                                         ],
-                              "source":  "investment-os/tools/export-board.ps1#decisionIntegrity（由 holdingsIntegrity + IPS 状态投影；canonical 裁决 = finhub-data/tools/board_integrity.py）"
-                          }
+        "schema": "decision-integrity/v1",
+        "source": "finhub-data/tools/board_integrity.py",
+        "status": "BLOCK",
+        "canRecommend": false,
+        "checkedAt": "2026-12-09T04:01:51.820517+08:00",
+        "policy": {
+            "maxHoldingsAgeHours": 36.0,
+            "maxMarketAgeDays": 4.0,
+            "maxBoardAgeHours": 24.0,
+            "requiredIndexCodes": [
+                "sh000001",
+                "sh000300",
+                "sz399001",
+                "sz399006"
+            ],
+            "unresolvedPolicyItemsBlock": true,
+            "requiresHoldingsVerdict": true,
+            "holdingsVerdictMaxAgeHours": 24.0,
+            "requiresHoldingsVerdictSignature": true,
+            "thresholdSource": "contracts/thresholds.json",
+            "thresholdDigest": "2388dbea35bff856eca566bd579a9f304c8ed4304dc7c3bbeb53bea6aa3063d1"
+        },
+        "checks": [
+            {
+                "id": "board",
+                "maxAgeHours": 24.0
+            },
+            {
+                "id": "holdings",
+                "ageHours": 14.4,
+                "maxAgeHours": 36.0
+            },
+            {
+                "id": "holdingsVerdict",
+                "status": "BLOCK",
+                "maxAgeHours": 24.0,
+                "engineStatus": "BLOCK",
+                "engineIssues": [
+                    "HOLDINGS_STALE"
+                ],
+                "canRecommend": false,
+                "checkedAt": "2026-12-09T04:01:30.762844+08:00",
+                "schemaVersion": "1.0",
+                "signatureVerified": true
+            },
+            {
+                "id": "market",
+                "indices": 4,
+                "expectedIndices": 4,
+                "maxAgeDays": 4.0
+            },
+            {
+                "id": "policy",
+                "unresolvedItems": 0,
+                "status": "PASS"
+            }
+        ],
+        "issues": [
+            {
+                "code": "HOLDINGS_VERDICT_BLOCK",
+                "message": "引擎闸门 A 判定持仓输入不可用于决策，数据仓必须一并阻断",
+                "actual": [
+                    "HOLDINGS_STALE"
+                ],
+                "engineStatus": "BLOCK"
+            },
+            {
+                "code": "HOLDINGS_VERDICT_FIELD_MISMATCH",
+                "message": "裁定的持仓年龄与 position 自述的年龄对不上（容差 2.0 小时）—— 两处必有一处被单独改过",
+                "actual": {
+                    "verdictAgeHours": 111.62,
+                    "positionAgeHours": 14.4
+                }
+            },
+            {
+                "code": "DRAWDOWN_UNOBSERVABLE",
+                "message": "组合回撤当前不可观测，不能把缺失解释为无风险"
+            }
+        ],
+        "message": "决策已阻断：输入时效、行情完整性或政策口径尚未通过审计"
+    }
 }
