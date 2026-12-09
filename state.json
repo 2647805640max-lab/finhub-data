@@ -487,16 +487,16 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-09 09:19:34",
+  "builtAt": "2026-12-09 09:31:22",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 50,
+   "newItems": 15,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 78,
+   "recent": 92,
    "clusters": [
     {
      "keyword": "美元",
@@ -530,15 +530,13 @@
   "cards": [],
   "watchlist": [
    {
-    "event": "美联储政策",
+    "event": "国内流动性",
     "confidence": "high",
     "keywords": [
-     "美联储",
-     "加息"
+     "逆回购"
     ],
     "clusterDocs": 0,
     "buckets": [
-     "黄金",
      "权益"
     ],
     "type": "watch",
@@ -549,17 +547,17 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 209 小时未更新（阈值 96h）",
+    "reason": "已 210 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 209.3
+    "ageHours": 209.5
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-09 09:27:13",
+  "builtAt": "2026-12-09 09:31:22",
   "inSession": true,
   "items": [
    {
@@ -567,7 +565,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 0.5,
@@ -593,7 +591,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -606,7 +604,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -619,7 +617,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -633,7 +631,7 @@
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
     "asof": "2026-12-09 09:25",
-    "ageHours": 0.0,
+    "ageHours": 0.1,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 96 小时未更新",
@@ -645,7 +643,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -697,7 +695,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-09 09:25",
+    "asof": "2026-12-09 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -715,7 +713,7 @@
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 209 小时未更新（阈值 96h）",
+    "reason": "已 210 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -723,7 +721,7 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 209 小时未更新（阈值 96h）",
+    "reason": "已 210 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
     "ageHours": 209.5
@@ -1153,5 +1151,27 @@
   "degraded": true,
   "reason": "vps_unavailable",
   "observedAt": "2026-12-09 09:30:40"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 11.07,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.28,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-07",
+ "disciplineGeneratedAt": "2026-12-09T01:31:27.506Z"
 }
