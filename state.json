@@ -492,20 +492,20 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-10 16:12:45",
+  "builtAt": "2026-12-10 16:43:51",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 30,
+   "newItems": 28,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 299,
+   "recent": 295,
    "clusters": [
     {
      "keyword": "美元",
-     "n": 10,
+     "n": 11,
      "sample": [
       "Piper Sandler将Adobe目标价从250美元下调至230美元",
       "杰富瑞将博通(AVGO.O)目标价从550美元下调至500美元",
@@ -514,38 +514,20 @@
     },
     {
      "keyword": "科创",
-     "n": 9,
-     "sample": [
-      "机器人、无人机、算力硬件产业进展不断，提振板块行情，科创50ETF鹏华、科创50增强ETF鹏华涨超2%",
-      "科创50指数涨幅扩大至2%",
-      "国产算力催化密集落地，科创50ETF华泰柏瑞涨超2.42%"
-     ]
-    },
-    {
-     "keyword": "博通",
      "n": 7,
      "sample": [
-      "博通：至2027年末 董事会授权最高200亿美元股票回购",
-      "博通CEO陈福阳：AI算力需求持续强劲 前沿大模型厂商自研定制芯片已是长期趋势",
-      "博通CEO陈福阳：2027财年全年各个LPS机房建设正稳步推进 可以匹配我们的业绩预期"
+      "国产算力催化密集落地，科创50ETF华泰柏瑞涨超2.42%",
+      "科创50指数涨超4%",
+      "科创50指数上涨4.15% 全市场超5100股飘红 半导体产业链领涨"
      ]
     },
     {
      "keyword": "业务",
-     "n": 7,
-     "sample": [
-      "原尚股份：积极开拓能源保供、跨境电商等新业务",
-      "汉邦高科成立科技子公司 含多项AI业务",
-      "皖通科技等成立新能源科技公司 含云计算相关业务"
-     ]
-    },
-    {
-     "keyword": "鹏华涨超",
      "n": 6,
      "sample": [
-      "五部门发文提出2030年奶源自给率稳定在70%以上，食品ETF鹏华涨超2%",
-      "全球半导体产业连续20个月扩张，科创半导体设备ETF鹏华涨超3%",
-      "机器人、无人机、算力硬件产业进展不断，提振板块行情，科创50ETF鹏华、科创50增强ETF鹏华涨超2%"
+      "汉邦高科成立科技子公司 含多项AI业务",
+      "皖通科技等成立新能源科技公司 含云计算相关业务",
+      "美的集团子公司新增AI及民用航空器业务"
      ]
     },
     {
@@ -567,6 +549,15 @@
      ]
     },
     {
+     "keyword": "博通",
+     "n": 5,
+     "sample": [
+      "博通CEO陈福阳：2027财年全年各个LPS机房建设正稳步推进 可以匹配我们的业绩预期",
+      "博通CEO陈福阳：XPU正在快速抢占商用GPU的市场份额",
+      "博通CFO：公司审慎地向两家客户提供供应商融资 实际需兜底的金额微乎其微"
+     ]
+    },
+    {
      "keyword": "目标价从",
      "n": 5,
      "sample": [
@@ -574,36 +565,43 @@
       "杰富瑞将博通(AVGO.O)目标价从550美元下调至500美元",
       "摩根大通将Adobe目标价从270美元下调至250美元"
      ]
+    },
+    {
+     "keyword": "广发",
+     "n": 5,
+     "sample": [
+      "美联储加息落地，国产链情绪再度升温，叠加2027年晶圆代工价格有望再次调涨，科创50ETF广发（588060）标的指数大",
+      "SEMI预计半导体制造设备销售额较上一年历史纪录同比增长35.1%！或将持续增长至2028年，半导体设备ETF广发（56",
+      "国产算力芯片正进入密集交付期，科创芯片ETF广发（589160）、芯片ETF广发（159801）标的指数盘中涨超5%"
+     ]
     }
    ]
   },
   "cards": [],
   "watchlist": [
    {
-    "event": "美联储政策",
-    "confidence": "high",
+    "event": "地缘冲突",
+    "confidence": "mid",
     "keywords": [
-     "美联储",
-     "加息"
+     "战争"
     ],
     "clusterDocs": 0,
     "buckets": [
      "黄金",
-     "权益"
+     "原油"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
    },
    {
-    "event": "贸易管制",
+    "event": "信用事件",
     "confidence": "high",
     "keywords": [
-     "关税"
+     "调查"
     ],
     "clusterDocs": 0,
     "buckets": [
-     "权益",
-     "半导体"
+     "权益"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
@@ -612,7 +610,8 @@
     "event": "经济数据",
     "confidence": "mid",
     "keywords": [
-     "cpi"
+     "cpi",
+     "gdp"
     ],
     "clusterDocs": 0,
     "buckets": [
@@ -627,17 +626,17 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 240 小时未更新（阈值 96h）",
+    "reason": "已 241 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 240.2
+    "ageHours": 240.7
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-10 16:12:45",
+  "builtAt": "2026-12-10 16:43:51",
   "inSession": false,
   "items": [
    {
@@ -645,7 +644,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:42",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 26,
@@ -659,7 +658,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-09 16:00",
-    "ageHours": 24.2,
+    "ageHours": 24.7,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -671,7 +670,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:43",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -684,7 +683,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:43",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -697,7 +696,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:42",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -710,7 +709,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:42",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -723,7 +722,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:42",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -737,7 +736,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-10 16:00",
-    "ageHours": 0.2,
+    "ageHours": 0.7,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -750,7 +749,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-10 16:00",
-    "ageHours": 0.2,
+    "ageHours": 0.7,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -763,7 +762,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-07 16:00",
-    "ageHours": 72.2,
+    "ageHours": 72.7,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -775,7 +774,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-10 16:12",
+    "asof": "2026-12-10 16:43",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -789,11 +788,11 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 240.2,
+    "ageHours": 240.7,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 240 小时未更新（阈值 96h）",
+    "reason": "已 241 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -801,10 +800,10 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 240 小时未更新（阈值 96h）",
+    "reason": "已 241 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 240.2
+    "ageHours": 240.7
    }
   ],
   "counts": {
@@ -1299,7 +1298,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-09",
-  "builtAt": "2026-12-10 16:42:35"
+  "builtAt": "2026-12-10 16:42:35",
+  "yields": {
+   "record": {
+    "value": 4.92,
+    "date": "2026-12-09",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.01,
+    "date": "2026-12-08",
+    "src": "FRED"
+   },
+   "deltaBp": -9.0,
+   "verdict": "日期不同（记录源 2026-12-09 / 校验源 2026-12-08），差值 -9bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1314,5 +1327,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-10 16:43:28"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 11.07,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.28,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-07",
+ "disciplineGeneratedAt": "2026-12-10T08:43:54.977Z"
 }
