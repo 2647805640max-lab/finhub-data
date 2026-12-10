@@ -492,26 +492,17 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-10 23:58:59",
+  "builtAt": "2026-12-11 00:30:08",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 16,
+   "newItems": 6,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 199,
+   "recent": 186,
    "clusters": [
-    {
-     "keyword": "中央经济工作",
-     "n": 13,
-     "sample": [
-      "中央经济工作会议：提高劳动报酬和居民收入“两个比重” 适当提高城乡居民基础养老金和退休人员基本养老金",
-      "中央经济工作会议：推动经济转型发展 深入推进“人工智能+”行动",
-      "中央经济工作会议：要实施适度宽松的货币政策 综合运用降准降息等多种货币政策工具 保持流动性充裕"
-     ]
-    },
     {
      "keyword": "美元",
      "n": 9,
@@ -541,11 +532,11 @@
     },
     {
      "keyword": "普京",
-     "n": 5,
+     "n": 4,
      "sample": [
-      "普京：俄经济形势稳定 2026年国内生产总值预计将增长1%",
       "普京：发展对华关系是俄罗斯外交优先方向",
-      "普京：俄罗斯将加强炼油厂的防空能力"
+      "普京：俄罗斯将加强炼油厂的防空能力",
+      "普京：美方需决定是否愿同俄罗斯发展正常关系"
      ]
     },
     {
@@ -573,6 +564,15 @@
       "纳斯达克100指数期货跌幅收窄至0.5%",
       "美股期指短线回落 纳斯达克100指数期货跌1.29%",
       "纳斯达克100指数期货跌幅扩大至1.53%"
+     ]
+    },
+    {
+     "keyword": "小米",
+     "n": 3,
+     "sample": [
+      "小米AI眼镜Pro正式发布",
+      "小米18发布 搭载骁龙8E 6芯片 定价5499元起",
+      "2026年最后一款旗舰：小米18迎来标准版史上最大升级"
      ]
     }
    ]
@@ -612,6 +612,7 @@
     "event": "经济数据",
     "confidence": "mid",
     "keywords": [
+     "cpi",
      "gdp"
     ],
     "clusterDocs": 0,
@@ -627,17 +628,17 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 248 小时未更新（阈值 96h）",
+    "reason": "已 249 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 248.0
+    "ageHours": 248.5
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-10 23:58:59",
+  "builtAt": "2026-12-11 00:30:08",
   "inSession": false,
   "items": [
    {
@@ -645,7 +646,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-10 23:45",
+    "asof": "2026-12-11 00:15",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 26,
@@ -659,7 +660,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-10 16:00",
-    "ageHours": 8.0,
+    "ageHours": 8.5,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -671,7 +672,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-10 23:58",
+    "asof": "2026-12-11 00:29",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -684,7 +685,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-10 23:58",
+    "asof": "2026-12-11 00:29",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -697,7 +698,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-10 23:45",
+    "asof": "2026-12-11 00:15",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -710,7 +711,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-10 23:45",
+    "asof": "2026-12-11 00:15",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -723,7 +724,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-10 23:45",
+    "asof": "2026-12-11 00:15",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -737,7 +738,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-10 16:00",
-    "ageHours": 8.0,
+    "ageHours": 8.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -750,7 +751,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-10 16:00",
-    "ageHours": 8.0,
+    "ageHours": 8.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -763,7 +764,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-07 16:00",
-    "ageHours": 80.0,
+    "ageHours": 80.5,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -775,7 +776,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-10 23:58",
+    "asof": "2026-12-11 00:29",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -789,11 +790,11 @@
     "tier": "daily",
     "source": "E:/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 248.0,
+    "ageHours": 248.5,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 248 小时未更新（阈值 96h）",
+    "reason": "已 249 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -801,10 +802,10 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 248 小时未更新（阈值 96h）",
+    "reason": "已 249 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 248.0
+    "ageHours": 248.5
    }
   ],
   "counts": {
@@ -1299,7 +1300,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-09",
-  "builtAt": "2026-12-11 00:15:48"
+  "builtAt": "2026-12-11 00:15:48",
+  "yields": {
+   "record": {
+    "value": 4.92,
+    "date": "2026-12-09",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.01,
+    "date": "2026-12-08",
+    "src": "FRED"
+   },
+   "deltaBp": -9.0,
+   "verdict": "日期不同（记录源 2026-12-09 / 校验源 2026-12-08），差值 -9bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1314,5 +1329,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-11 00:29:49"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 11.07,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.28,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-07",
+ "disciplineGeneratedAt": "2026-12-10T16:30:15.735Z"
 }
