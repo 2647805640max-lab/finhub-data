@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12 13:21:56",
- "ts": 1797052916248,
+ "generatedAt": "2026-12-12 13:53:03",
+ "ts": 1797054783234,
  "overseas": {
-  "fetchedAt": 1797052596473,
+  "fetchedAt": 1797054441037,
   "quotes": {
    "items": [
     {
@@ -91,8 +91,8 @@
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3753.4,
-     "chgPct": 0.2,
+     "price": 3743.7,
+     "chgPct": -0.06,
      "asof": "2026-12-11 21:59"
     },
     {
@@ -100,8 +100,8 @@
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 76.95,
-     "chgPct": -6.05,
+     "price": 77.2,
+     "chgPct": -5.75,
      "asof": "2026-12-11 21:59"
     },
     {
@@ -109,8 +109,8 @@
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.49,
-     "chgPct": -1.14,
+     "price": 5.46,
+     "chgPct": -1.58,
      "asof": "2026-12-11 21:59"
     },
     {
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797052597831
+   "fetchedAt": 1797054442302
   },
   "fred": {
    "items": [
@@ -816,7 +816,7 @@
     "amount": 76905096.0
    }
   ],
-  "fetchedAt": 1797052595149
+  "fetchedAt": 1797054440244
  },
  "bonds": {
   "asof": "2026-12-11",
@@ -970,7 +970,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-12T13:17:17.503693+08:00",
+   "checkedAt": "2026-12-12T13:48:08.001968+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1091,7 +1091,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797052632378
+  "fetchedAt": 1797054482728
  },
  "causal": {
   "tier": "causal",
@@ -1226,21 +1226,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-11",
-  "builtAt": "2026-12-12 13:17:19",
-  "yields": {
-   "record": {
-    "value": 4.88,
-    "date": "2026-12-11",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.93,
-    "date": "2026-12-10",
-    "src": "FRED"
-   },
-   "deltaBp": -5.0,
-   "verdict": "日期不同（记录源 2026-12-11 / 校验源 2026-12-10），差值 -5bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-12 13:48:10"
  },
  "integrity": {
   "ok": true,
@@ -1248,34 +1234,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-12 13:22:25"
+  "checkedAt": "2026-12-12 13:53:32"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-12 13:22:25"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-12T05:22:48.904Z"
+  "observedAt": "2026-12-12 13:53:32"
+ }
 }
