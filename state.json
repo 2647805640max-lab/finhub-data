@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12 18:02:15",
- "ts": 1797069735161,
+ "generatedAt": "2026-12-12 18:33:23",
+ "ts": 1797071603091,
  "overseas": {
-  "fetchedAt": 1797069231141,
+  "fetchedAt": 1797071081362,
   "quotes": {
    "items": [
     {
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797069232429
+   "fetchedAt": 1797071082674
   },
   "fred": {
    "items": [
@@ -802,7 +802,7 @@
     "amount": 76905096.0
    }
   ],
-  "fetchedAt": 1797069230245
+  "fetchedAt": 1797071080329
  },
  "bonds": {
   "asof": "2026-12-11",
@@ -956,7 +956,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-12T17:54:36.507454+08:00",
+   "checkedAt": "2026-12-12T18:25:24.947415+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1077,7 +1077,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797069271514
+  "fetchedAt": 1797071120335
  },
  "causal": {
   "tier": "causal",
@@ -1212,21 +1212,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-11",
-  "builtAt": "2026-12-12 17:54:39",
-  "yields": {
-   "record": {
-    "value": 4.88,
-    "date": "2026-12-11",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.93,
-    "date": "2026-12-10",
-    "src": "FRED"
-   },
-   "deltaBp": -5.0,
-   "verdict": "日期不同（记录源 2026-12-11 / 校验源 2026-12-10），差值 -5bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-12 18:25:31"
  },
  "integrity": {
   "ok": true,
@@ -1234,34 +1220,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-12 18:02:43"
+  "checkedAt": "2026-12-12 18:33:46"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-12 18:02:43"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-12T10:03:07.682Z"
+  "observedAt": "2026-12-12 18:33:46"
+ }
 }
