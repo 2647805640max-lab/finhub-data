@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14 15:03:10",
- "ts": 1797231790041,
+ "generatedAt": "2026-12-14 15:05:57",
+ "ts": 1797231957729,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 127895540.0
    }
   ],
-  "fetchedAt": 1797231790836
+  "fetchedAt": 1797231958583
  },
  "bonds": {
   "asof": "2026-12-11",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1797231791632,
+  "fetchedAt": 1797231959631,
   "quotes": {
    "items": [
     {
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22362.83,
-     "chgPct": 0.61,
-     "asof": "2026-12-14 06:48"
+     "price": 22351.99,
+     "chgPct": 0.56,
+     "asof": "2026-12-14 06:50"
     },
     {
      "code": "^DJI",
@@ -182,34 +182,34 @@
      "unit": "",
      "price": 105.54,
      "chgPct": 0.03,
-     "asof": "2026-12-14 06:53"
+     "asof": "2026-12-14 06:55"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3732.1,
-     "chgPct": -0.31,
-     "asof": "2026-12-14 06:53"
+     "price": 3733.3,
+     "chgPct": -0.28,
+     "asof": "2026-12-14 06:55"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 78.06,
-     "chgPct": 1.11,
-     "asof": "2026-12-14 06:53"
+     "price": 78.01,
+     "chgPct": 1.05,
+     "asof": "2026-12-14 06:55"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.41,
-     "chgPct": -0.94,
-     "asof": "2026-12-14 06:53"
+     "price": 5.42,
+     "chgPct": -0.89,
+     "asof": "2026-12-14 06:55"
     },
     {
      "code": "^TNX",
@@ -217,7 +217,7 @@
      "kind": "yld",
      "unit": "%",
      "price": 4.88,
-     "chgPct": -50.23,
+     "chgPct": -0.93,
      "asof": "2026-12-11 19:59"
     },
     {
@@ -226,12 +226,12 @@
      "kind": "yld",
      "unit": "%",
      "price": 5.27,
-     "chgPct": -50.17,
+     "chgPct": -0.68,
      "asof": "2026-12-11 19:59"
     }
    ],
    "errors": null,
-   "fetchedAt": 1797231795195
+   "fetchedAt": 1797231961013
   },
   "fred": {
    "items": [
@@ -613,9 +613,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22362.83,
-    "chgPct": 0.61,
-    "asof": "2026-12-14 06:48",
+    "price": 22351.99,
+    "chgPct": 0.56,
+    "asof": "2026-12-14 06:50",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797231831073
+  "fetchedAt": 1797231996231
  },
  "commodity": {
   "OIL": {
-   "price": 85.642,
+   "price": 85.591,
    "prev": 84.77,
-   "chgPct": 1.03,
-   "time": "15:03:35"
+   "chgPct": 0.97,
+   "time": "15:06:35"
   },
   "CL": {
-   "price": 77.861,
+   "price": 77.822,
    "prev": 77.2,
-   "chgPct": 0.86,
-   "time": "15:03:48"
+   "chgPct": 0.81,
+   "time": "15:06:35"
   },
   "XAU": {
-   "price": 3714.81,
+   "price": 3714.68,
    "prev": 3729.7,
    "chgPct": -0.4,
-   "time": "15:03:00"
+   "time": "15:06:00"
   }
  },
  "engine": {
@@ -818,7 +818,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-14T15:03:55.870017+08:00",
+   "checkedAt": "2026-12-14T15:06:41.073068+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -911,7 +911,7 @@
    }
   ],
   "correlation": {
-   "score": 11.2,
+   "score": 11.1,
    "items": [
     {
      "name": "费城半导体",
@@ -925,7 +925,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": 0.61,
+     "chgPct": 0.56,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -975,7 +975,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-11",
-  "builtAt": "2026-12-14 15:03:57"
+  "builtAt": "2026-12-14 15:06:43"
  },
  "freshness": {
   "builtAt": "2026-12-14 15:00:31",
