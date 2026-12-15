@@ -1,7 +1,7 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-12-16 03:06:03",
-  "ts": 1797361563093,
+  "generatedAt": "2026-12-16 03:32:25",
+  "ts": 1797363145049,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
@@ -9,12 +9,12 @@
     "degradedWhy": "本机契约缺 overseas/burst/causal/expanded/tunnelUrl 等字段源，与 VPS 链路状态无关",
     "linkState": "vps-ok",
     "linkProbe": [
-      "代理出网 HTTP 200 出口 104.223.115.5 (685ms)",
-      "SSH 104.223.115.5:22 可达 (200ms)"
+      "代理出网 HTTP 200 出口 104.223.115.5 (628ms)",
+      "SSH 104.223.115.5:22 可达 (188ms)"
     ],
-    "linkProbedAt": "2026-12-16 03:06:03",
+    "linkProbedAt": "2026-12-16 03:32:25",
     "reason": "VPS 链路实测可达（代理出网 + SSH 均通）；但该 state.json 仍由本机脚本产出，请确认 VPS 侧 run.py 是否已接管同一路径",
-    "observedAt": "2026-12-16 03:06:03",
+    "observedAt": "2026-12-16 03:32:25",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -29,7 +29,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-12-16 03:00:48"
+      "asOf": "2026-12-16 03:30:47"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -37,15 +37,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-12-16 03:00:48"
+      "asOf": "2026-12-16 03:30:47"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-12-16 03:01:51"
+      "asOf": "2026-12-16 03:31:50"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-12-16 03:01:51"
+      "asOf": "2026-12-16 03:31:50"
     }
   },
   "market": {
@@ -87,7 +87,7 @@
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2026-12-16 03:00:48"
+    "asOf": "2026-12-16 03:30:47"
   },
   "bonds": {
     "F2": {
@@ -108,29 +108,29 @@
   },
   "commodity": {
     "OIL": {
-      "price": 83.028,
+      "price": 83.177,
       "prev": null,
       "chgPct": null,
-      "time": "03:00:45",
-      "asOf": "2026-12-16 03:00:45",
+      "time": "03:30:45",
+      "asOf": "2026-12-16 03:30:45",
       "label": "布伦特原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "CL": {
-      "price": 75.883,
+      "price": 76.077,
       "prev": null,
       "chgPct": null,
-      "time": "03:00:44",
-      "asOf": "2026-12-16 03:00:44",
+      "time": "03:30:46",
+      "asOf": "2026-12-16 03:30:46",
       "label": "纽约原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "XAU": {
-      "price": 3739.184,
+      "price": 3736.452,
       "prev": null,
       "chgPct": null,
-      "time": "03:00:44",
-      "asOf": "2026-12-16 03:00:44",
+      "time": "03:30:46",
+      "asOf": "2026-12-16 03:30:46",
       "label": "纽约黄金",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     }
@@ -199,14 +199,14 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-12-16 03:06:03",
+    "builtAt": "2026-12-16 03:32:25",
     "worst": "critical",
     "staleCount": 1,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2026-12-16 03:00:48",
+        "asOf": "2026-12-16 03:30:47",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -215,14 +215,14 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-12-15 08:30:05",
-        "ageDays": 0.77,
+        "ageDays": 0.79,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-12-16 03:01:51",
+        "asOf": "2026-12-16 03:31:50",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -231,7 +231,7 @@
         "id": "holdings.json",
         "label": "持仓快照",
         "asOf": "2026-12-08 12:55:12",
-        "ageDays": 7.59,
+        "ageDays": 7.61,
         "maxAgeDays": 1.5,
         "stale": true
       }
