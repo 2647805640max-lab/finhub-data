@@ -1,7 +1,7 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2026-12-16 01:11:23",
-  "ts": 1797354683059,
+  "generatedAt": "2026-12-16 01:34:03",
+  "ts": 1797356043218,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
@@ -9,12 +9,12 @@
     "degradedWhy": "本机契约缺 overseas/burst/causal/expanded/tunnelUrl 等字段源，与 VPS 链路状态无关",
     "linkState": "vps-ok",
     "linkProbe": [
-      "代理出网 HTTP 200 出口 104.223.115.5 (635ms)",
-      "SSH 104.223.115.5:22 可达 (199ms)"
+      "代理出网 HTTP 200 出口 104.223.115.5 (647ms)",
+      "SSH 104.223.115.5:22 可达 (214ms)"
     ],
-    "linkProbedAt": "2026-12-16 01:11:23",
+    "linkProbedAt": "2026-12-16 01:34:03",
     "reason": "VPS 链路实测可达（代理出网 + SSH 均通）；但该 state.json 仍由本机脚本产出，请确认 VPS 侧 run.py 是否已接管同一路径",
-    "observedAt": "2026-12-16 01:11:23",
+    "observedAt": "2026-12-16 01:34:03",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -29,7 +29,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-12-16 01:00:48"
+      "asOf": "2026-12-16 01:30:47"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -37,15 +37,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2026-12-16 01:00:48"
+      "asOf": "2026-12-16 01:30:47"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2026-12-16 01:01:53"
+      "asOf": "2026-12-16 01:31:48"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2026-12-16 01:01:53"
+      "asOf": "2026-12-16 01:31:48"
     }
   },
   "market": {
@@ -87,7 +87,7 @@
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2026-12-16 01:00:48"
+    "asOf": "2026-12-16 01:30:47"
   },
   "bonds": {
     "F2": {
@@ -108,29 +108,29 @@
   },
   "commodity": {
     "OIL": {
-      "price": 82.898,
+      "price": 82.868,
       "prev": null,
       "chgPct": null,
-      "time": "01:00:45",
-      "asOf": "2026-12-16 01:00:45",
+      "time": "01:30:43",
+      "asOf": "2026-12-16 01:30:43",
       "label": "布伦特原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "CL": {
-      "price": 75.847,
+      "price": 75.793,
       "prev": null,
       "chgPct": null,
-      "time": "01:00:44",
-      "asOf": "2026-12-16 01:00:44",
+      "time": "01:30:39",
+      "asOf": "2026-12-16 01:30:39",
       "label": "纽约原油",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     },
     "XAU": {
-      "price": 3724.621,
+      "price": 3726.037,
       "prev": null,
       "chgPct": null,
-      "time": "01:00:47",
-      "asOf": "2026-12-16 01:00:47",
+      "time": "01:30:41",
+      "asOf": "2026-12-16 01:30:41",
       "label": "纽约黄金",
       "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
     }
@@ -199,15 +199,15 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2026-12-16 01:11:23",
+    "builtAt": "2026-12-16 01:34:03",
     "worst": "critical",
     "staleCount": 1,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2026-12-16 01:00:48",
-        "ageDays": 0.01,
+        "asOf": "2026-12-16 01:30:47",
+        "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
       },
@@ -215,15 +215,15 @@
         "id": "factors-live.json",
         "label": "三因子",
         "asOf": "2026-12-15 08:30:05",
-        "ageDays": 0.7,
+        "ageDays": 0.71,
         "maxAgeDays": 2.0,
         "stale": false
       },
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2026-12-16 01:01:53",
-        "ageDays": 0.01,
+        "asOf": "2026-12-16 01:31:48",
+        "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
       },
@@ -231,7 +231,7 @@
         "id": "holdings.json",
         "label": "持仓快照",
         "asOf": "2026-12-08 12:55:12",
-        "ageDays": 7.51,
+        "ageDays": 7.53,
         "maxAgeDays": 1.5,
         "stale": true
       }
