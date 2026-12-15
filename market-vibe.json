@@ -1,10 +1,10 @@
 {
   "schema": "market-vibe/v1",
-  "generatedAt": "2026-12-15 15:05:37",
+  "generatedAt": "2026-12-15 15:36:00",
   "producer": "tools/export-market-vibe.py",
   "source": "新浪日 K（CN_MarketData.getKLineData, scale=240, 140 根）；指数不复权",
   "caliber": "收盘口径；非交易时段最后一条 K 线即最近交易日",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "indices": [
     {
       "code": "sh000300",
@@ -31,23 +31,23 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "asOf": "2026-12-14",
-      "close": 3632.59,
-      "prevClose": 3629.1,
-      "chgPct": 0.1,
-      "ret5Pct": 0.89,
-      "ret20Pct": 0.83,
-      "ret60Pct": -6.57,
-      "dd60Pct": -8.09,
+      "asOf": "2026-12-15",
+      "close": 3627.56,
+      "prevClose": 3632.59,
+      "chgPct": -0.14,
+      "ret5Pct": -0.33,
+      "ret20Pct": 1.2,
+      "ret60Pct": -6.63,
+      "dd60Pct": -8.21,
       "high60": 3952.13,
-      "distFromHigh60Pct": -8.09,
-      "ma20": 3599.94,
-      "ma60": 3700.67,
+      "distFromHigh60Pct": -8.21,
+      "ma20": 3602.09,
+      "ma60": 3696.38,
       "aboveMa20": true,
       "aboveMa60": false,
       "state": "震荡",
-      "hint": "震荡，60 日回撤 -8.1%",
-      "volRatio20": 1.05,
+      "hint": "震荡，60 日回撤 -8.2%",
+      "volRatio20": 0.89,
       "bars": 140
     },
     {
@@ -97,16 +97,16 @@
   ],
   "missing": [],
   "overall": {
-    "state": "全线上涨",
-    "asOf": "2026-12-14",
-    "upCount": 4,
-    "downCount": 0,
+    "state": "涨跌分化",
+    "asOf": "2026-12-15",
+    "upCount": 3,
+    "downCount": 1,
     "violent": [],
     "deepDrawdown": [
       "深证成指",
       "创业板指"
     ],
-    "hint": "全线上涨（4/4 上涨）；仍处深跌区间：深证成指、创业板指。"
+    "hint": "涨跌分化（3/4 上涨）；仍处深跌区间：深证成指、创业板指。"
   },
   "rules": [
     "R1 |单日涨跌| ≥ 3% → 当日剧烈",
