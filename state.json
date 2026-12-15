@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15 11:33:10",
- "ts": 1797305590207,
+ "generatedAt": "2026-12-15 11:35:58",
+ "ts": 1797305758073,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 36177373.0
    }
   ],
-  "fetchedAt": 1797305591103
+  "fetchedAt": 1797305758879
  },
  "bonds": {
   "asof": "2026-12-14",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1797305591843,
+  "fetchedAt": 1797305759698,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 4952.51,
-     "chgPct": -3.48,
-     "asof": "2026-12-15 03:13"
+     "price": 4948.84,
+     "chgPct": -3.56,
+     "asof": "2026-12-15 03:15"
     },
     {
      "code": "^SOX",
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22060.02,
-     "chgPct": -1.22,
-     "asof": "2026-12-15 03:18"
+     "price": 22072.82,
+     "chgPct": -1.16,
+     "asof": "2026-12-15 03:20"
     },
     {
      "code": "^DJI",
@@ -181,26 +181,26 @@
      "kind": "idx",
      "unit": "",
      "price": 105.94,
-     "chgPct": 0.02,
-     "asof": "2026-12-15 03:23"
+     "chgPct": 0.01,
+     "asof": "2026-12-15 03:25"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3719.0,
-     "chgPct": 0.8,
-     "asof": "2026-12-15 03:23"
+     "price": 3717.8,
+     "chgPct": 0.76,
+     "asof": "2026-12-15 03:25"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 77.45,
-     "chgPct": -0.09,
-     "asof": "2026-12-15 03:23"
+     "price": 77.42,
+     "chgPct": -0.13,
+     "asof": "2026-12-15 03:25"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.29,
-     "chgPct": -0.31,
-     "asof": "2026-12-15 03:23"
+     "chgPct": -0.36,
+     "asof": "2026-12-15 03:25"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797305593554
+   "fetchedAt": 1797305761116
   },
   "fred": {
    "items": [
@@ -613,9 +613,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22060.02,
-    "chgPct": -1.22,
-    "asof": "2026-12-15 03:18",
+    "price": 22072.82,
+    "chgPct": -1.16,
+    "asof": "2026-12-15 03:20",
     "src": "yahoo"
    },
    {
@@ -631,9 +631,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 4952.51,
-    "chgPct": -3.48,
-    "asof": "2026-12-15 03:13",
+    "price": 4948.84,
+    "chgPct": -3.56,
+    "asof": "2026-12-15 03:15",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797305630841
+  "fetchedAt": 1797305798280
  },
  "commodity": {
   "OIL": {
-   "price": 84.502,
+   "price": 84.408,
    "prev": 84.78,
-   "chgPct": -0.33,
-   "time": "11:33:46"
+   "chgPct": -0.44,
+   "time": "11:36:25"
   },
   "CL": {
-   "price": 77.385,
+   "price": 77.372,
    "prev": 77.52,
-   "chgPct": -0.17,
-   "time": "11:33:46"
+   "chgPct": -0.19,
+   "time": "11:36:27"
   },
   "XAU": {
-   "price": 3694.53,
+   "price": 3695.1,
    "prev": 3665.67,
-   "chgPct": 0.79,
-   "time": "11:33:00"
+   "chgPct": 0.8,
+   "time": "11:36:00"
   }
  },
  "engine": {
@@ -819,7 +819,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-15T11:33:55.718869+08:00",
+   "checkedAt": "2026-12-15T11:36:43.974323+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -926,7 +926,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": -1.22,
+     "chgPct": -1.16,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -936,7 +936,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": -3.48,
+     "chgPct": -3.56,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -976,7 +976,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-14",
-  "builtAt": "2026-12-15 11:33:58"
+  "builtAt": "2026-12-15 11:36:46"
  },
  "freshness": {
   "builtAt": "2026-12-15 11:33:46",
@@ -1289,5 +1289,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-15 11:21:25"
+ "extrasAsOf": "2026-12-15 11:33:46"
 }
