@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17 09:30:56",
- "ts": 1797471056058,
+ "generatedAt": "2026-12-17 09:33:48",
+ "ts": 1797471228546,
  "overseas": {
   "fetchedAt": 1797469489258,
   "quotes": {
@@ -581,7 +581,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-17 09:28:45",
+  "builtAt": "2026-12-17 09:31:38",
   "inSession": true,
   "items": [
    {
@@ -615,7 +615,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-17 09:28",
+    "asof": "2026-12-17 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -628,7 +628,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-17 09:28",
+    "asof": "2026-12-17 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -711,7 +711,7 @@
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
-    "reason": "已 233 小时未更新（阈值 168h）",
+    "reason": "已 234 小时未更新（阈值 168h）",
     "hard": false
    },
    {
@@ -719,7 +719,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-17 09:28",
+    "asof": "2026-12-17 09:30",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -737,7 +737,7 @@
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 401 小时未更新（阈值 96h）",
+    "reason": "已 402 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -745,7 +745,7 @@
    {
     "key": "holdings",
     "name": "持仓快照",
-    "reason": "已 233 小时未更新（阈值 168h）",
+    "reason": "已 234 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-07 16:00",
     "ageHours": 233.5
@@ -753,7 +753,7 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 401 小时未更新（阈值 96h）",
+    "reason": "已 402 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
     "ageHours": 401.5
@@ -1260,12 +1260,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-17 09:31:25"
+  "checkedAt": "2026-12-17 09:34:18"
  },
  "runtime": {
   "source": "local-fallback",
   "degraded": true,
   "reason": "vps_unavailable",
-  "observedAt": "2026-12-17 09:31:25"
+  "observedAt": "2026-12-17 09:34:18"
  }
 }
