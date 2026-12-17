@@ -492,26 +492,17 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-17 17:33:47",
+  "builtAt": "2026-12-17 18:04:52",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 33,
+   "newItems": 42,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 266,
+   "recent": 298,
    "clusters": [
-    {
-     "keyword": "美元",
-     "n": 6,
-     "sample": [
-      "布伦特原油突破88美元/桶",
-      "SpaceX披露得州Starbase数据中心薪资方案：时薪25至38美元 年薪9万至15万美元",
-      "加拿大皇家银行将Cloudflare的目标价从371美元上调至400美元"
-     ]
-    },
     {
      "keyword": "上海",
      "n": 6,
@@ -531,6 +522,33 @@
      ]
     },
     {
+     "keyword": "美元",
+     "n": 5,
+     "sample": [
+      "SpaceX披露得州Starbase数据中心薪资方案：时薪25至38美元 年薪9万至15万美元",
+      "加拿大皇家银行将Cloudflare的目标价从371美元上调至400美元",
+      "日本能源企业Eneos购入1月装船美国原油 较迪拜基准溢价每桶15至16美元"
+     ]
+    },
+    {
+     "keyword": "日从",
+     "n": 5,
+     "sample": [
+      "瑞银集团在澜起科技H股的持股比例于12月11日从8.28%降至7.55%",
+      "贝莱德在中金公司H股的持股比例于12月14日从6.23%降至5.71%",
+      "瑞银集团在名创优品H股的持股比例于12月11日从7.97%升至8.14%"
+     ]
+    },
+    {
+     "keyword": "股的持股比例",
+     "n": 5,
+     "sample": [
+      "瑞银集团在澜起科技H股的持股比例于12月11日从8.28%降至7.55%",
+      "贝莱德在中金公司H股的持股比例于12月14日从6.23%降至5.71%",
+      "瑞银集团在名创优品H股的持股比例于12月11日从7.97%升至8.14%"
+     ]
+    },
+    {
      "keyword": "业务",
      "n": 4,
      "sample": [
@@ -540,21 +558,21 @@
      ]
     },
     {
-     "keyword": "台交所加权股",
-     "n": 3,
+     "keyword": "万股",
+     "n": 4,
      "sample": [
-      "台交所加权股价指数上涨4%至38,341.95点",
-      "台交所加权股价指数上涨4%",
-      "台交所加权股价指数收涨3.80%"
+      "圣元环保：12月16日首次回购4.8万股",
+      "晨化股份：12月17日首次回购公司股份57.03万股",
+      "钛能化学：12月17日首次回购600万股"
      ]
     },
     {
-     "keyword": "商务部",
-     "n": 3,
+     "keyword": "降至",
+     "n": 4,
      "sample": [
-      "商务部：对3家欧盟企业在华实体开展外国补贴影响初步调查",
-      "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-      "商务部：将持续完善对外投资管理 防范化解海外投资风险"
+      "瑞银集团在澜起科技H股的持股比例于12月11日从8.28%降至7.55%",
+      "贝莱德在中金公司H股的持股比例于12月14日从6.23%降至5.71%",
+      "摩根大通在英矽智能H股的持股比例于12月14日从5.25%降至4.76%"
      ]
     }
    ]
@@ -562,28 +580,29 @@
   "cards": [],
   "watchlist": [
    {
-    "event": "信用事件",
+    "event": "贸易管制",
     "confidence": "high",
     "keywords": [
-     "调查"
+     "关税"
     ],
     "clusterDocs": 0,
     "buckets": [
-     "权益"
+     "权益",
+     "半导体"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
    },
    {
-    "event": "经济数据",
-    "confidence": "mid",
+    "event": "信用事件",
+    "confidence": "high",
     "keywords": [
-     "gdp"
+     "立案",
+     "调查"
     ],
     "clusterDocs": 0,
     "buckets": [
-     "权益",
-     "债券"
+     "权益"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
@@ -596,7 +615,7 @@
     "reason": "已 242 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-07 16:00",
-    "ageHours": 241.6
+    "ageHours": 242.1
    },
    {
     "key": "chain",
@@ -604,14 +623,14 @@
     "reason": "已 410 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 409.6
+    "ageHours": 410.1
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-17 17:33:47",
+  "builtAt": "2026-12-17 18:04:52",
   "inSession": false,
   "items": [
    {
@@ -619,7 +638,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-17 17:14",
+    "asof": "2026-12-17 17:45",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 26,
@@ -633,7 +652,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-16 16:00",
-    "ageHours": 25.6,
+    "ageHours": 26.1,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -645,7 +664,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-17 17:33",
+    "asof": "2026-12-17 18:04",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -658,7 +677,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-17 17:33",
+    "asof": "2026-12-17 18:04",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -671,7 +690,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-17 17:15",
+    "asof": "2026-12-17 17:46",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -684,7 +703,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-17 17:14",
+    "asof": "2026-12-17 17:45",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -697,7 +716,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-17 17:15",
+    "asof": "2026-12-17 17:46",
     "ageHours": 0.3,
     "valid": true,
     "limitHours": 96,
@@ -711,7 +730,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-17 16:00",
-    "ageHours": 1.6,
+    "ageHours": 2.1,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -724,7 +743,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-17 16:00",
-    "ageHours": 1.6,
+    "ageHours": 2.1,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -737,7 +756,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-07 16:00",
-    "ageHours": 241.6,
+    "ageHours": 242.1,
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -749,7 +768,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-17 17:33",
+    "asof": "2026-12-17 18:04",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -763,7 +782,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 409.6,
+    "ageHours": 410.1,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -778,7 +797,7 @@
     "reason": "已 242 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-07 16:00",
-    "ageHours": 241.6
+    "ageHours": 242.1
    },
    {
     "key": "chain",
@@ -786,7 +805,7 @@
     "reason": "已 410 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 409.6
+    "ageHours": 410.1
    }
   ],
   "counts": {
@@ -1282,7 +1301,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-16",
-  "builtAt": "2026-12-17 17:46:22"
+  "builtAt": "2026-12-17 17:46:22",
+  "yields": {
+   "record": {
+    "value": 4.9,
+    "date": "2026-12-16",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 4.84,
+    "date": "2026-12-15",
+    "src": "FRED"
+   },
+   "deltaBp": 6.0,
+   "verdict": "日期不同（记录源 2026-12-16 / 校验源 2026-12-15），差值 +6bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1297,5 +1330,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-17 18:04:30"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 11.07,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.28,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-07",
+ "disciplineGeneratedAt": "2026-12-17T10:05:14.403Z"
 }
