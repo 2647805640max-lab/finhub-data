@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 07:51:56",
- "ts": 1797465116288,
+ "generatedAt": "2026-12-17 08:22:57",
+ "ts": 1797466977895,
  "overseas": {
-  "fetchedAt": 1797463943129,
+  "fetchedAt": 1797465796011,
   "quotes": {
    "items": [
     {
@@ -91,18 +91,18 @@
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3690.8,
-     "chgPct": 1.43,
-     "asof": "2026-12-16 23:22"
+     "price": 3680.5,
+     "chgPct": 1.15,
+     "asof": "2026-12-16 23:53"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 78.76,
-     "chgPct": 0.54,
-     "asof": "2026-12-16 23:21"
+     "price": 78.8,
+     "chgPct": 0.59,
+     "asof": "2026-12-16 23:53"
     },
     {
      "code": "HG=F",
@@ -110,8 +110,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.35,
-     "chgPct": 1.01,
-     "asof": "2026-12-16 23:22"
+     "chgPct": 1.03,
+     "asof": "2026-12-16 23:51"
     },
     {
      "code": "^TNX",
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797463945460
+   "fetchedAt": 1797465797517
   },
   "fred": {
    "items": [
@@ -854,7 +854,7 @@
     "amount": 59111300.0
    }
   ],
-  "fetchedAt": 1797463942299
+  "fetchedAt": 1797465794759
  },
  "bonds": {
   "asof": "2026-12-16",
@@ -885,16 +885,16 @@
    "time": "06:51:45"
   },
   "CL": {
-   "price": 78.329,
+   "price": 78.367,
    "prev": 77.94,
-   "chgPct": 0.5,
-   "time": "07:33:04"
+   "chgPct": 0.55,
+   "time": "08:03:49"
   },
   "XAU": {
-   "price": 3672.4,
+   "price": 3659.63,
    "prev": 3658.0,
-   "chgPct": 0.39,
-   "time": "07:32:00"
+   "chgPct": 0.04,
+   "time": "08:03:00"
   }
  },
  "engine": {
@@ -1007,7 +1007,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-17T07:33:11.454047+08:00",
+   "checkedAt": "2026-12-17T08:03:59.542049+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1128,7 +1128,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797463986462
+  "fetchedAt": 1797465833785
  },
  "causal": {
   "tier": "causal",
@@ -1264,21 +1264,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-15",
-  "builtAt": "2026-12-17 07:33:13",
-  "yields": {
-   "record": {
-    "value": 4.84,
-    "date": "2026-12-15",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.84,
-    "date": "2026-12-15",
-    "src": "FRED"
-   },
-   "deltaBp": 0.0,
-   "verdict": "两源一致（差 +0bp）"
-  }
+  "builtAt": "2026-12-17 08:04:01"
  },
  "integrity": {
   "ok": true,
@@ -1286,34 +1272,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-17 07:52:25"
+  "checkedAt": "2026-12-17 08:23:21"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-17 07:52:25"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-16T23:52:48.334Z"
+  "observedAt": "2026-12-17 08:23:21"
+ }
 }
