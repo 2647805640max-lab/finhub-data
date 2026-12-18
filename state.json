@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18 11:36:15",
- "ts": 1797564975867,
+ "generatedAt": "2026-12-18 11:39:05",
+ "ts": 1797565145191,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 25689166.0
    }
   ],
-  "fetchedAt": 1797564976674
+  "fetchedAt": 1797565146159
  },
  "bonds": {
   "asof": "2026-12-17",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1797564977888,
+  "fetchedAt": 1797565147048,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5175.5,
+     "price": 5175.35,
      "chgPct": 0.42,
-     "asof": "2026-12-18 03:16"
+     "asof": "2026-12-18 03:19"
     },
     {
      "code": "^SOX",
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22097.42,
-     "chgPct": 1.03,
-     "asof": "2026-12-18 03:21"
+     "price": 22086.67,
+     "chgPct": 0.98,
+     "asof": "2026-12-18 03:24"
     },
     {
      "code": "^DJI",
@@ -180,27 +180,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 105.97,
-     "chgPct": -0.07,
-     "asof": "2026-12-18 03:26"
+     "price": 105.96,
+     "chgPct": -0.08,
+     "asof": "2026-12-18 03:29"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3697.1,
-     "chgPct": -1.0,
-     "asof": "2026-12-18 03:25"
+     "price": 3696.1,
+     "chgPct": -1.03,
+     "asof": "2026-12-18 03:29"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.69,
-     "chgPct": -0.27,
-     "asof": "2026-12-18 03:26"
+     "price": 80.68,
+     "chgPct": -0.28,
+     "asof": "2026-12-18 03:29"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.46,
-     "chgPct": -0.34,
-     "asof": "2026-12-18 03:26"
+     "chgPct": -0.32,
+     "asof": "2026-12-18 03:28"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797564979203
+   "fetchedAt": 1797565148718
   },
   "fred": {
    "items": [
@@ -613,9 +613,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22097.42,
-    "chgPct": 1.03,
-    "asof": "2026-12-18 03:21",
+    "price": 22086.67,
+    "chgPct": 0.98,
+    "asof": "2026-12-18 03:24",
     "src": "yahoo"
    },
    {
@@ -631,9 +631,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5175.5,
+    "price": 5175.35,
     "chgPct": 0.42,
-    "asof": "2026-12-18 03:16",
+    "asof": "2026-12-18 03:19",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797565017705
+  "fetchedAt": 1797565184831
  },
  "commodity": {
   "OIL": {
-   "price": 87.561,
+   "price": 87.492,
    "prev": 87.71,
-   "chgPct": -0.17,
-   "time": "11:36:11"
+   "chgPct": -0.25,
+   "time": "11:39:29"
   },
   "CL": {
-   "price": 80.691,
+   "price": 80.636,
    "prev": 80.91,
-   "chgPct": -0.27,
-   "time": "11:36:57"
+   "chgPct": -0.34,
+   "time": "11:39:36"
   },
   "XAU": {
-   "price": 3677.7,
+   "price": 3677.37,
    "prev": 3694.65,
-   "chgPct": -0.46,
-   "time": "11:36:00"
+   "chgPct": -0.47,
+   "time": "11:39:00"
   }
  },
  "engine": {
@@ -818,7 +818,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-18T11:37:02.241108+08:00",
+   "checkedAt": "2026-12-18T11:39:49.473314+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -924,7 +924,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": 1.03,
+     "chgPct": 0.98,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -974,7 +974,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-17",
-  "builtAt": "2026-12-18 11:37:05"
+  "builtAt": "2026-12-18 11:39:52"
  },
  "freshness": {
   "builtAt": "2026-12-18 11:34:48",
