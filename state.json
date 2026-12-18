@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 08:03:27",
- "ts": 1797552207685,
+ "generatedAt": "2026-12-18 08:34:30",
+ "ts": 1797554070959,
  "overseas": {
-  "fetchedAt": 1797550649142,
+  "fetchedAt": 1797552497010,
   "quotes": {
    "items": [
     {
@@ -83,7 +83,7 @@
      "kind": "idx",
      "unit": "",
      "price": 106.03,
-     "chgPct": -0.55,
+     "chgPct": -0.01,
      "asof": "2026-12-17 23:04"
     },
     {
@@ -91,18 +91,18 @@
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3709.1,
-     "chgPct": -0.68,
-     "asof": "2026-12-17 23:27"
+     "price": 3709.5,
+     "chgPct": -0.67,
+     "asof": "2026-12-17 23:58"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.37,
-     "chgPct": -0.67,
-     "asof": "2026-12-17 23:27"
+     "price": 80.44,
+     "chgPct": -0.58,
+     "asof": "2026-12-17 23:58"
     },
     {
      "code": "HG=F",
@@ -110,8 +110,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.48,
-     "chgPct": -0.06,
-     "asof": "2026-12-17 23:27"
+     "chgPct": -0.1,
+     "asof": "2026-12-17 23:57"
     },
     {
      "code": "^TNX",
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797550650487
+   "fetchedAt": 1797552498438
   },
   "fred": {
    "items": [
@@ -836,7 +836,7 @@
     "amount": 64205995.0
    }
   ],
-  "fetchedAt": 1797550648150
+  "fetchedAt": 1797552495835
  },
  "bonds": {
   "asof": "2026-12-17",
@@ -847,15 +847,15 @@
    "date": "2026-12-17"
   },
   "F3": {
-   "value": 5.3,
-   "prev": 5.24,
-   "us10y": 4.9,
-   "date": "2026-12-16"
+   "value": 5.38,
+   "prev": 5.3,
+   "us10y": 4.99,
+   "date": "2026-12-17"
   },
   "dates": {
    "F2": "2026-12-17",
-   "F3": "2026-12-16",
-   "us10y": "2026-12-16",
+   "F3": "2026-12-17",
+   "us10y": "2026-12-17",
    "spread": "2026-12-17"
   }
  },
@@ -867,16 +867,16 @@
    "time": "06:58:32"
   },
   "CL": {
-   "price": 80.421,
+   "price": 80.532,
    "prev": 80.91,
-   "chgPct": -0.6,
-   "time": "07:38:03"
+   "chgPct": -0.47,
+   "time": "08:08:49"
   },
   "XAU": {
-   "price": 3691.38,
+   "price": 3691.89,
    "prev": 3694.65,
-   "chgPct": -0.09,
-   "time": "07:37:00"
+   "chgPct": -0.07,
+   "time": "08:08:00"
   }
  },
  "engine": {
@@ -989,7 +989,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-18T07:38:12.607548+08:00",
+   "checkedAt": "2026-12-18T08:09:02.959455+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1110,7 +1110,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797550687893
+  "fetchedAt": 1797552537804
  },
  "causal": {
   "tier": "causal",
@@ -1119,10 +1119,8 @@
   "confidence": "—",
   "changed": false,
   "growthVotes": 1,
-  "goldVote": 1,
+  "goldVote": 0,
   "triggered": [
-   "C2",
-   "C3",
    "C4"
   ],
   "notes": [],
@@ -1142,25 +1140,25 @@
    {
     "id": "C2",
     "name": "全球贴现率（美债10Y）",
-    "read": "-20bp / 20交易日",
-    "asof": "2026-12-16",
+    "read": "-8bp / 20交易日",
+    "asof": "2026-12-17",
     "mechanism": "美债长端是全球风险资产的定价锚：上行直接抬高长久期资产（半导体/成长）的折现率",
     "target": "半导体 / 成长（对A股大盘无稳定方向，故不作用于指数）",
     "evidence": "历史上美10Y 20日上行>15bp 共 533 次，其后20交易日半导体平均 -2.04%、胜率 50.3%",
     "evidenceKey": "美10Y↑>15bp → 半导体",
-    "vote": 1,
+    "vote": 0,
     "tier": "causal"
    },
    {
     "id": "C3",
     "name": "黄金持有成本（实际利率）",
-    "read": "美10Y -20bp，金价20日 -0.7%",
-    "asof": "2026-12-16",
+    "read": "美10Y -8bp，金价20日 -0.7%",
+    "asof": "2026-12-17",
     "mechanism": "黄金不生息，持有它的代价就是实际利率；利率下行 = 持有成本下降（不是「降息就一定涨」，看的是利率方向与幅度）",
     "target": "黄金ETF",
     "evidence": "美10Y 20日下行>15bp 共 565 次，其后20交易日黄金平均 1.38%、胜率 65.7%；月频相关 -0.236（利率降月黄金均涨 2.04%）",
     "evidenceKey": "美10Y↓>15bp → 黄金",
-    "vote": 1,
+    "vote": 0,
     "tier": "causal",
     "divergence": null
    },
@@ -1239,28 +1237,14 @@
    "note": "等权平均涨跌幅×10，压到±100；只用于描述风险偏好，不参与 ADD/TRIM/EXIT 判定"
   },
   "context": {
-   "us10Chg": -20.0,
+   "us10Chg": -8.0,
    "cn10Chg": -8.5,
    "goldMom20": -0.72,
    "growthMom20": 3.19
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
-  "asof": "2026-12-16",
-  "builtAt": "2026-12-18 07:38:14",
-  "yields": {
-   "record": {
-    "value": 4.9,
-    "date": "2026-12-16",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.9,
-    "date": "2026-12-16",
-    "src": "FRED"
-   },
-   "deltaBp": 0.0,
-   "verdict": "两源一致（差 +0bp）"
-  }
+  "asof": "2026-12-17",
+  "builtAt": "2026-12-18 08:09:05"
  },
  "integrity": {
   "ok": true,
@@ -1268,34 +1252,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-18 08:03:56"
+  "checkedAt": "2026-12-18 08:34:59"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-18 08:03:56"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-18T00:04:21.100Z"
+  "observedAt": "2026-12-18 08:34:59"
+ }
 }
