@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 16:43:28",
- "ts": 1797583408759,
+ "generatedAt": "2026-12-18 17:14:18",
+ "ts": 1797585258607,
  "overseas": {
-  "fetchedAt": 1797581640812,
+  "fetchedAt": 1797583488943,
   "quotes": {
    "items": [
     {
@@ -37,9 +37,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 21973.06,
-     "chgPct": 0.46,
-     "asof": "2026-12-18 07:58"
+     "price": 22006.64,
+     "chgPct": 0.61,
+     "asof": "2026-12-18 08:09"
     },
     {
      "code": "^DJI",
@@ -66,43 +66,43 @@
      "unit": "",
      "price": 7196.6,
      "chgPct": 3.19,
-     "asof": "2026-12-17 21:00"
+     "asof": "2026-12-17 22:04"
     },
     {
      "code": "^VIX",
      "name": "VIX恐慌指数",
      "kind": "idx",
      "unit": "",
-     "price": 20.38,
-     "chgPct": -14.26,
-     "asof": "2026-12-17 21:15"
+     "price": 21.11,
+     "chgPct": 3.58,
+     "asof": "2026-12-18 08:29"
     },
     {
      "code": "DX-Y.NYB",
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.09,
-     "chgPct": 0.04,
-     "asof": "2026-12-18 08:03"
+     "price": 106.07,
+     "chgPct": 0.02,
+     "asof": "2026-12-18 08:34"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3691.7,
-     "chgPct": -1.15,
-     "asof": "2026-12-18 08:03"
+     "price": 3685.8,
+     "chgPct": -1.31,
+     "asof": "2026-12-18 08:34"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.52,
-     "chgPct": -0.48,
-     "asof": "2026-12-18 08:03"
+     "price": 80.4,
+     "chgPct": -0.63,
+     "asof": "2026-12-18 08:34"
     },
     {
      "code": "HG=F",
@@ -110,8 +110,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.46,
-     "chgPct": -0.38,
-     "asof": "2026-12-18 08:04"
+     "chgPct": -0.42,
+     "asof": "2026-12-18 08:34"
     },
     {
      "code": "^TNX",
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797581642143
+   "fetchedAt": 1797583490303
   },
   "fred": {
    "items": [
@@ -862,7 +862,7 @@
     "amount": 94033293.0
    }
   ],
-  "fetchedAt": 1797581640059
+  "fetchedAt": 1797583486986
  },
  "bonds": {
   "asof": "2026-12-17",
@@ -887,22 +887,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 87.208,
+   "price": 87.017,
    "prev": 87.71,
-   "chgPct": -0.57,
-   "time": "16:14:37"
+   "chgPct": -0.79,
+   "time": "16:45:28"
   },
   "CL": {
-   "price": 80.488,
+   "price": 80.28,
    "prev": 80.91,
-   "chgPct": -0.52,
-   "time": "16:14:36"
+   "chgPct": -0.78,
+   "time": "16:45:26"
   },
   "XAU": {
-   "price": 3670.91,
+   "price": 3668.79,
    "prev": 3694.65,
-   "chgPct": -0.64,
-   "time": "16:14:00"
+   "chgPct": -0.7,
+   "time": "16:45:00"
   }
  },
  "engine": {
@@ -1015,7 +1015,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-18T16:14:43.334441+08:00",
+   "checkedAt": "2026-12-18T16:45:32.988427+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1063,9 +1063,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 21973.06,
-    "chgPct": 0.46,
-    "asof": "2026-12-18 07:58",
+    "price": 22006.64,
+    "chgPct": 0.61,
+    "asof": "2026-12-18 08:09",
     "src": "yahoo"
    },
    {
@@ -1101,7 +1101,7 @@
     "kind": "idx",
     "price": 7196.6,
     "chgPct": 3.19,
-    "asof": "2026-12-17 21:00",
+    "asof": "2026-12-17 22:04",
     "src": "yahoo"
    },
    {
@@ -1136,7 +1136,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797581678871
+  "fetchedAt": 1797583528023
  },
  "causal": {
   "tier": "causal",
@@ -1206,7 +1206,7 @@
    }
   ],
   "correlation": {
-   "score": 23.1,
+   "score": 23.2,
    "items": [
     {
      "name": "费城半导体",
@@ -1220,7 +1220,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": 0.46,
+     "chgPct": 0.61,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -1270,21 +1270,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-17",
-  "builtAt": "2026-12-18 16:14:45",
-  "yields": {
-   "record": {
-    "value": 4.99,
-    "date": "2026-12-17",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.9,
-    "date": "2026-12-16",
-    "src": "FRED"
-   },
-   "deltaBp": 9.0,
-   "verdict": "日期不同（记录源 2026-12-17 / 校验源 2026-12-16），差值 +9bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-18 16:45:35"
  },
  "integrity": {
   "ok": true,
@@ -1292,34 +1278,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-18 16:43:54"
+  "checkedAt": "2026-12-18 17:14:44"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-18 16:43:54"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-18T08:44:12.626Z"
+  "observedAt": "2026-12-18 17:14:44"
+ }
 }
