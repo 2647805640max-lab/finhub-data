@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-19 18:30:36",
- "ts": 1797676236106,
+ "generatedAt": "2026-12-19 19:01:32",
+ "ts": 1797678092047,
  "overseas": {
-  "fetchedAt": 1797675961653,
+  "fetchedAt": 1797677808229,
   "quotes": {
    "items": [
     {
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797675962931
+   "fetchedAt": 1797677809530
   },
   "fred": {
    "items": [],
@@ -828,7 +828,7 @@
     "amount": 94033293.0
    }
   ],
-  "fetchedAt": 1797675960646
+  "fetchedAt": 1797677807216
  },
  "bonds": {
   "asof": "2026-12-18",
@@ -981,7 +981,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-19T18:26:43.250796+08:00",
+   "checkedAt": "2026-12-19T18:57:32.094122+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1102,7 +1102,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797675999169
+  "fetchedAt": 1797677847791
  },
  "causal": {
   "tier": "causal",
@@ -1236,17 +1236,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-18",
-  "builtAt": "2026-12-19 18:26:46",
-  "yields": {
-   "record": {
-    "value": 4.98,
-    "date": "2026-12-18",
-    "src": "东财 datacenter"
-   },
-   "check": null,
-   "deltaBp": null,
-   "verdict": null
-  }
+  "builtAt": "2026-12-19 18:57:34"
  },
  "integrity": {
   "ok": true,
@@ -1254,34 +1244,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-19 18:31:05"
+  "checkedAt": "2026-12-19 19:02:03"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-19 18:31:05"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-19T10:31:25.340Z"
+  "observedAt": "2026-12-19 19:02:03"
+ }
 }
