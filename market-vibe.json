@@ -1,6 +1,6 @@
 {
   "schema": "market-vibe/v1",
-  "generatedAt": "2026-12-19 22:06:24",
+  "generatedAt": "2026-12-19 22:38:19",
   "producer": "tools/export-market-vibe.py",
   "source": "新浪日 K（CN_MarketData.getKLineData, scale=240, 140 根）；指数不复权",
   "caliber": "收盘口径；非交易时段最后一条 K 线即最近交易日",
@@ -26,28 +26,6 @@
       "state": "中期空头排列",
       "hint": "中期空头排列，60 日回撤 -12.2%",
       "volRatio20": 0.74,
-      "bars": 140
-    },
-    {
-      "code": "sh000001",
-      "name": "上证指数",
-      "asOf": "2026-12-18",
-      "close": 3619.74,
-      "prevClose": 3616.04,
-      "chgPct": 0.1,
-      "ret5Pct": -0.26,
-      "ret20Pct": 2.43,
-      "ret60Pct": -6.6,
-      "dd60Pct": -8.41,
-      "high60": 3952.13,
-      "distFromHigh60Pct": -8.41,
-      "ma20": 3610.02,
-      "ma60": 3683.48,
-      "aboveMa20": true,
-      "aboveMa60": false,
-      "state": "震荡",
-      "hint": "震荡，60 日回撤 -8.4%",
-      "volRatio20": 0.86,
       "bars": 140
     },
     {
@@ -95,18 +73,24 @@
       "bars": 140
     }
   ],
-  "missing": [],
+  "missing": [
+    {
+      "code": "sh000001",
+      "name": "上证指数",
+      "error": "TimeoutError: timed out"
+    }
+  ],
   "overall": {
-    "state": "涨跌分化",
+    "state": "全线下跌",
     "asOf": "2026-12-18",
-    "upCount": 1,
+    "upCount": 0,
     "downCount": 3,
     "violent": [],
     "deepDrawdown": [
       "深证成指",
       "创业板指"
     ],
-    "hint": "涨跌分化（1/4 上涨）；仍处深跌区间：深证成指、创业板指。"
+    "hint": "全线下跌（0/3 上涨）；仍处深跌区间：深证成指、创业板指。"
   },
   "rules": [
     "R1 |单日涨跌| ≥ 3% → 当日剧烈",
