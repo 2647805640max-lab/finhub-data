@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 19:49:47",
- "ts": 1797853787622,
+ "generatedAt": "2026-12-21 20:20:45",
+ "ts": 1797855645585,
  "overseas": {
-  "fetchedAt": 1797853658126,
+  "fetchedAt": 1797855509876,
   "quotes": {
    "items": [
     {
@@ -73,45 +73,45 @@
      "name": "VIX恐慌指数",
      "kind": "idx",
      "unit": "",
-     "price": 17.72,
-     "chgPct": 1.9,
-     "asof": "2026-12-21 11:32"
+     "price": 17.5,
+     "chgPct": 0.63,
+     "asof": "2026-12-21 12:03"
     },
     {
      "code": "DX-Y.NYB",
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.14,
+     "price": 106.15,
      "chgPct": -0.14,
-     "asof": "2026-12-21 11:37"
+     "asof": "2026-12-21 12:08"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3663.4,
-     "chgPct": -0.39,
-     "asof": "2026-12-21 11:37"
+     "price": 3657.2,
+     "chgPct": -0.56,
+     "asof": "2026-12-21 12:08"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 81.03,
-     "chgPct": 0.42,
-     "asof": "2026-12-21 11:37"
+     "price": 80.99,
+     "chgPct": 0.37,
+     "asof": "2026-12-21 12:08"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.51,
-     "chgPct": 1.04,
-     "asof": "2026-12-21 11:37"
+     "price": 5.5,
+     "chgPct": 0.86,
+     "asof": "2026-12-21 12:08"
     },
     {
      "code": "^TNX",
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797853661904
+   "fetchedAt": 1797855511265
   },
   "fred": {
    "items": [],
@@ -862,7 +862,7 @@
     "amount": 91687537.0
    }
   ],
-  "fetchedAt": 1797853647301
+  "fetchedAt": 1797855508985
  },
  "bonds": {
   "asof": "2026-12-21",
@@ -887,22 +887,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 88.122,
+   "price": 88.169,
    "prev": 87.8,
-   "chgPct": 0.37,
-   "time": "19:48:11"
+   "chgPct": 0.42,
+   "time": "20:19:11"
   },
   "CL": {
-   "price": 81.028,
+   "price": 81.157,
    "prev": 80.69,
-   "chgPct": 0.42,
-   "time": "19:47:53"
+   "chgPct": 0.58,
+   "time": "20:19:11"
   },
   "XAU": {
-   "price": 3641.76,
+   "price": 3641.23,
    "prev": 3658.02,
-   "chgPct": -0.44,
-   "time": "19:48:00"
+   "chgPct": -0.46,
+   "time": "20:19:00"
   }
  },
  "engine": {
@@ -1015,7 +1015,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-21T19:48:24.339097+08:00",
+   "checkedAt": "2026-12-21T20:19:17.381107+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1136,7 +1136,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797853699967
+  "fetchedAt": 1797855552570
  },
  "causal": {
   "tier": "causal",
@@ -1270,17 +1270,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-18",
-  "builtAt": "2026-12-21 19:48:28",
-  "yields": {
-   "record": {
-    "value": 4.98,
-    "date": "2026-12-18",
-    "src": "东财 datacenter"
-   },
-   "check": null,
-   "deltaBp": null,
-   "verdict": null
-  }
+  "builtAt": "2026-12-21 20:19:19"
  },
  "integrity": {
   "ok": true,
@@ -1288,34 +1278,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-21 19:50:19"
+  "checkedAt": "2026-12-21 20:21:14"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-21 19:50:19"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.07,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.28,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-07",
- "disciplineGeneratedAt": "2026-12-21T11:50:38.450Z"
+  "observedAt": "2026-12-21 20:21:14"
+ }
 }
