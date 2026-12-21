@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21 15:01:54",
- "ts": 1797836514184,
+ "generatedAt": "2026-12-21 15:04:42",
+ "ts": 1797836682751,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 91687537.0
    }
   ],
-  "fetchedAt": 1797836515074
+  "fetchedAt": 1797836683621
  },
  "bonds": {
   "asof": "2026-12-18",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1797836516181,
+  "fetchedAt": 1797836684532,
   "quotes": {
    "items": [
     {
@@ -135,9 +135,9 @@
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22202.48,
-     "chgPct": 0.89,
-     "asof": "2026-12-21 06:46"
+     "price": 22206.63,
+     "chgPct": 0.91,
+     "asof": "2026-12-21 06:49"
     },
     {
      "code": "^DJI",
@@ -180,36 +180,36 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.31,
-     "chgPct": 0.02,
-     "asof": "2026-12-21 06:51"
+     "price": 106.3,
+     "chgPct": 0.01,
+     "asof": "2026-12-21 06:54"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3670.2,
-     "chgPct": -0.21,
-     "asof": "2026-12-21 06:51"
+     "price": 3669.5,
+     "chgPct": -0.23,
+     "asof": "2026-12-21 06:54"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.77,
-     "chgPct": 0.1,
-     "asof": "2026-12-21 06:51"
+     "price": 80.72,
+     "chgPct": 0.04,
+     "asof": "2026-12-21 06:54"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.51,
-     "chgPct": 1.17,
-     "asof": "2026-12-21 06:51"
+     "price": 5.52,
+     "chgPct": 1.2,
+     "asof": "2026-12-21 06:54"
     },
     {
      "code": "^TNX",
@@ -217,7 +217,7 @@
      "kind": "yld",
      "unit": "%",
      "price": 4.98,
-     "chgPct": -49.96,
+     "chgPct": 0.16,
      "asof": "2026-12-18 19:59"
     },
     {
@@ -226,12 +226,12 @@
      "kind": "yld",
      "unit": "%",
      "price": 5.37,
-     "chgPct": -49.96,
+     "chgPct": 0.15,
      "asof": "2026-12-18 19:59"
     }
    ],
    "errors": null,
-   "fetchedAt": 1797836517530
+   "fetchedAt": 1797836685818
   },
   "fred": {
    "items": [],
@@ -585,9 +585,9 @@
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22202.48,
-    "chgPct": 0.89,
-    "asof": "2026-12-21 06:46",
+    "price": 22206.63,
+    "chgPct": 0.91,
+    "asof": "2026-12-21 06:49",
     "src": "yahoo"
    },
    {
@@ -658,26 +658,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1797836555827
+  "fetchedAt": 1797836724032
  },
  "commodity": {
   "OIL": {
-   "price": 87.439,
+   "price": 87.479,
    "prev": 87.8,
-   "chgPct": -0.41,
-   "time": "15:02:33"
+   "chgPct": -0.37,
+   "time": "15:05:24"
   },
   "CL": {
-   "price": 80.37,
+   "price": 80.416,
    "prev": 80.69,
-   "chgPct": -0.4,
-   "time": "15:02:30"
+   "chgPct": -0.34,
+   "time": "15:05:21"
   },
   "XAU": {
-   "price": 3654.64,
+   "price": 3650.17,
    "prev": 3658.02,
-   "chgPct": -0.09,
-   "time": "15:02:00"
+   "chgPct": -0.21,
+   "time": "15:05:00"
   }
  },
  "engine": {
@@ -790,7 +790,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-21T15:02:40.347721+08:00",
+   "checkedAt": "2026-12-21T15:05:28.791713+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -896,7 +896,7 @@
     },
     {
      "name": "恒生指数",
-     "chgPct": 0.89,
+     "chgPct": 0.91,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -946,7 +946,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-18",
-  "builtAt": "2026-12-21 15:02:42"
+  "builtAt": "2026-12-21 15:05:31"
  },
  "freshness": {
   "builtAt": "2026-12-21 15:02:40",
@@ -1303,5 +1303,5 @@
   "incomplete": true,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-21 14:50:59"
+ "extrasAsOf": "2026-12-21 15:02:40"
 }
