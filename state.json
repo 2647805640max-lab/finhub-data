@@ -566,7 +566,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-21 09:25:57",
+  "builtAt": "2026-12-21 09:28:49",
   "inSession": true,
   "items": [
    {
@@ -576,10 +576,10 @@
     "source": "新浪实时（本机）/ VPS",
     "asof": "2026-12-21 08:57",
     "ageHours": 0.5,
-    "valid": true,
+    "valid": false,
     "limitHours": 0.5,
     "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
-    "reason": null,
+    "reason": "已 1 小时未更新（阈值 0.5h）",
     "hard": true
    },
    {
@@ -588,7 +588,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-18 16:00",
-    "ageHours": 65.4,
+    "ageHours": 65.5,
     "valid": false,
     "limitHours": 40,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -600,7 +600,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-21 09:25",
+    "asof": "2026-12-21 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -613,7 +613,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-21 09:25",
+    "asof": "2026-12-21 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -666,7 +666,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-20 16:00",
-    "ageHours": 17.4,
+    "ageHours": 17.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -679,7 +679,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-20 16:00",
-    "ageHours": 17.4,
+    "ageHours": 17.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -692,7 +692,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-07 16:00",
-    "ageHours": 329.4,
+    "ageHours": 329.5,
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -704,7 +704,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-21 09:25",
+    "asof": "2026-12-21 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -718,7 +718,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 497.4,
+    "ageHours": 497.5,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -728,12 +728,20 @@
   ],
   "gaps": [
    {
+    "key": "market",
+    "name": "A股四大指数",
+    "reason": "已 1 小时未更新（阈值 0.5h）",
+    "hard": true,
+    "asof": "2026-12-21 08:57",
+    "ageHours": 0.5
+   },
+   {
     "key": "bonds",
     "name": "中美国债收益率",
     "reason": "已 65 小时未更新（阈值 40h）",
     "hard": true,
     "asof": "2026-12-18 16:00",
-    "ageHours": 65.4
+    "ageHours": 65.5
    },
    {
     "key": "holdings",
@@ -741,7 +749,7 @@
     "reason": "已 329 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-07 16:00",
-    "ageHours": 329.4
+    "ageHours": 329.5
    },
    {
     "key": "chain",
@@ -749,14 +757,14 @@
     "reason": "已 497 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 497.4
+    "ageHours": 497.5
    }
   ],
   "counts": {
    "total": 12,
-   "valid": 9,
-   "invalid": 3,
-   "hardInvalid": 1
+   "valid": 8,
+   "invalid": 4,
+   "hardInvalid": 2
   },
   "incomplete": true,
   "confidenceAdjust": "下调一档"
@@ -1243,7 +1251,17 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-18",
-  "builtAt": "2026-12-21 08:57:53"
+  "builtAt": "2026-12-21 08:57:53",
+  "yields": {
+   "record": {
+    "value": 4.98,
+    "date": "2026-12-18",
+    "src": "东财 datacenter"
+   },
+   "check": null,
+   "deltaBp": null,
+   "verdict": null
+  }
  },
  "integrity": {
   "ok": true,
@@ -1258,5 +1276,27 @@
   "degraded": true,
   "reason": "vps_unavailable",
   "observedAt": "2026-12-21 09:28:36"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 11.07,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 40.28,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-07",
+ "disciplineGeneratedAt": "2026-12-21T01:28:54.383Z"
 }
