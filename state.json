@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21 09:25:15",
- "ts": 1797816315770,
+ "generatedAt": "2026-12-21 09:28:07",
+ "ts": 1797816487330,
  "overseas": {
   "fetchedAt": 1797814626646,
   "quotes": {
@@ -566,7 +566,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-21 09:23:06",
+  "builtAt": "2026-12-21 09:25:57",
   "inSession": true,
   "items": [
    {
@@ -575,7 +575,7 @@
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
     "asof": "2026-12-21 08:57",
-    "ageHours": 0.4,
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 0.5,
     "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
@@ -600,7 +600,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-21 09:22",
+    "asof": "2026-12-21 09:25",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -613,7 +613,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-21 09:22",
+    "asof": "2026-12-21 09:25",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -627,7 +627,7 @@
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
     "asof": "2026-12-21 08:57",
-    "ageHours": 0.4,
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 96 小时未更新",
@@ -640,7 +640,7 @@
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
     "asof": "2026-12-21 08:57",
-    "ageHours": 0.4,
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 96 小时未更新",
@@ -653,7 +653,7 @@
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
     "asof": "2026-12-21 08:57",
-    "ageHours": 0.4,
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "超过 40 小时未重建",
@@ -704,7 +704,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-21 09:22",
+    "asof": "2026-12-21 09:25",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1251,12 +1251,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-21 09:25:44"
+  "checkedAt": "2026-12-21 09:28:36"
  },
  "runtime": {
   "source": "local-fallback",
   "degraded": true,
   "reason": "vps_unavailable",
-  "observedAt": "2026-12-21 09:25:44"
+  "observedAt": "2026-12-21 09:28:36"
  }
 }
