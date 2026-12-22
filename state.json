@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22 09:28:49",
- "ts": 1797902929596,
+ "generatedAt": "2026-12-22 09:31:41",
+ "ts": 1797903101453,
  "overseas": {
   "fetchedAt": 1797901416543,
   "quotes": {
@@ -616,7 +616,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-22 09:26:33",
+  "builtAt": "2026-12-22 09:29:31",
   "inSession": true,
   "items": [
    {
@@ -638,7 +638,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-21 16:00",
-    "ageHours": 17.4,
+    "ageHours": 17.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -650,7 +650,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-22 09:25",
+    "asof": "2026-12-22 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -663,7 +663,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-22 09:25",
+    "asof": "2026-12-22 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -716,7 +716,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-21 16:00",
-    "ageHours": 17.4,
+    "ageHours": 17.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -729,7 +729,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-21 16:00",
-    "ageHours": 17.4,
+    "ageHours": 17.5,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -742,7 +742,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-07 16:00",
-    "ageHours": 353.4,
+    "ageHours": 353.5,
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -754,7 +754,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-22 09:25",
+    "asof": "2026-12-22 09:28",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -768,7 +768,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 521.4,
+    "ageHours": 521.5,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -783,7 +783,7 @@
     "reason": "已 353 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-07 16:00",
-    "ageHours": 353.4
+    "ageHours": 353.5
    },
    {
     "key": "chain",
@@ -791,7 +791,7 @@
     "reason": "已 521 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 521.4
+    "ageHours": 521.5
    }
   ],
   "counts": {
@@ -1293,12 +1293,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-22 09:29:18"
+  "checkedAt": "2026-12-22 09:32:11"
  },
  "runtime": {
   "source": "local-fallback",
   "degraded": true,
   "reason": "vps_unavailable",
-  "observedAt": "2026-12-22 09:29:18"
+  "observedAt": "2026-12-22 09:32:11"
  }
 }
