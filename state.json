@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 21:52:10",
- "ts": 1797947530873,
+ "generatedAt": "2026-12-22 22:23:03",
+ "ts": 1797949383587,
  "overseas": {
-  "fetchedAt": 1797947134199,
+  "fetchedAt": 1797948946268,
   "quotes": {
    "items": [
     {
@@ -73,36 +73,36 @@
      "name": "VIX恐慌指数",
      "kind": "idx",
      "unit": "",
-     "price": 18.02,
-     "chgPct": 6.0,
-     "asof": "2026-12-22 13:30"
+     "price": 17.78,
+     "chgPct": 4.59,
+     "asof": "2026-12-22 14:00"
     },
     {
      "code": "DX-Y.NYB",
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.11,
-     "chgPct": -0.04,
-     "asof": "2026-12-22 13:35"
+     "price": 106.14,
+     "chgPct": -0.01,
+     "asof": "2026-12-22 14:05"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3594.5,
-     "chgPct": -1.14,
-     "asof": "2026-12-22 13:35"
+     "price": 3603.5,
+     "chgPct": -0.89,
+     "asof": "2026-12-22 14:05"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 84.48,
-     "chgPct": 3.44,
-     "asof": "2026-12-22 13:35"
+     "price": 84.54,
+     "chgPct": 3.51,
+     "asof": "2026-12-22 14:05"
     },
     {
      "code": "HG=F",
@@ -110,30 +110,30 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.43,
-     "chgPct": -0.99,
-     "asof": "2026-12-22 13:35"
+     "chgPct": -0.89,
+     "asof": "2026-12-22 14:05"
     },
     {
      "code": "^TNX",
      "name": "美10Y收益率",
      "kind": "yld",
      "unit": "%",
-     "price": 5.02,
-     "chgPct": 0.12,
-     "asof": "2026-12-22 13:30"
+     "price": 5.03,
+     "chgPct": 0.32,
+     "asof": "2026-12-22 14:00"
     },
     {
      "code": "^TYX",
      "name": "美30Y收益率",
      "kind": "yld",
      "unit": "%",
-     "price": 5.41,
-     "chgPct": 0.11,
-     "asof": "2026-12-22 13:30"
+     "price": 5.42,
+     "chgPct": 0.3,
+     "asof": "2026-12-22 14:00"
     }
    ],
    "errors": null,
-   "fetchedAt": 1797947135534
+   "fetchedAt": 1797948951281
   },
   "fred": {
    "items": [
@@ -874,7 +874,7 @@
     "amount": 68907038.0
    }
   ],
-  "fetchedAt": 1797947133391
+  "fetchedAt": 1797948944471
  },
  "bonds": {
   "asof": "2026-12-22",
@@ -899,22 +899,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 91.548,
+   "price": 91.441,
    "prev": 88.59,
-   "chgPct": 3.34,
-   "time": "21:45:37"
+   "chgPct": 3.22,
+   "time": "22:15:52"
   },
   "CL": {
-   "price": 84.648,
+   "price": 84.51,
    "prev": 81.67,
-   "chgPct": 3.65,
-   "time": "21:45:35"
+   "chgPct": 3.48,
+   "time": "22:15:47"
   },
   "XAU": {
-   "price": 3580.77,
+   "price": 3594.82,
    "prev": 3618.68,
-   "chgPct": -1.05,
-   "time": "21:45:00"
+   "chgPct": -0.66,
+   "time": "22:15:00"
   }
  },
  "engine": {
@@ -1032,7 +1032,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-22T21:45:41.658670+08:00",
+   "checkedAt": "2026-12-22T22:15:57.533432+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1145,15 +1145,15 @@
     "code": "nf_M0",
     "name": "豆粕主连",
     "kind": "fut",
-    "price": 2960.0,
+    "price": 2962.0,
     "prev": 2972.0,
-    "chgPct": -0.4,
+    "chgPct": -0.34,
     "asof": "2026-12-22",
     "src": "sina"
    }
   ],
   "errors": null,
-  "fetchedAt": 1797947136683
+  "fetchedAt": 1797948952360
  },
  "causal": {
   "tier": "causal",
@@ -1272,7 +1272,7 @@
     },
     {
      "name": "豆粕主连",
-     "chgPct": -0.4,
+     "chgPct": -0.34,
      "note": "情绪/联动，无稳定传导机制"
     }
    ],
@@ -1287,21 +1287,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-21",
-  "builtAt": "2026-12-22 21:45:43",
-  "yields": {
-   "record": {
-    "value": 5.02,
-    "date": "2026-12-21",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.98,
-    "date": "2026-12-18",
-    "src": "FRED"
-   },
-   "deltaBp": 4.0,
-   "verdict": "日期不同（记录源 2026-12-21 / 校验源 2026-12-18），差值 +4bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-22 22:15:59"
  },
  "integrity": {
   "ok": true,
@@ -1309,34 +1295,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-22 21:52:36"
+  "checkedAt": "2026-12-22 22:23:32"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-22 21:52:36"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 13.69,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 45.11,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-22T13:52:56.893Z"
+  "observedAt": "2026-12-22 22:23:32"
+ }
 }
