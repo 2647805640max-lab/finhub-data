@@ -1,8 +1,106 @@
 {
- "generatedAt": "2026-12-22 12:07:25",
- "ts": 1797912445452,
+ "generatedAt": "2026-12-22 12:09:40",
+ "ts": 1797912580959,
+ "source": "vps",
+ "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
+ "market": {
+  "indices": [
+   {
+    "code": "sh000001",
+    "name": "上证指数",
+    "price": 3607.2055,
+    "chg": -17.0558,
+    "chgPct": -0.47
+   },
+   {
+    "code": "sh000300",
+    "name": "沪深300",
+    "price": 3968.2341,
+    "chg": -19.2222,
+    "chgPct": -0.48
+   },
+   {
+    "code": "sz399001",
+    "name": "深证成指",
+    "price": 10702.73,
+    "chg": -130.301,
+    "chgPct": -1.2
+   },
+   {
+    "code": "sz399006",
+    "name": "创业板指",
+    "price": 2320.79,
+    "chg": -44.527,
+    "chgPct": -1.88
+   }
+  ],
+  "watch": [
+   {
+    "code": "sh518880",
+    "name": "黄金ETF华安",
+    "price": 7.438,
+    "prev": 7.493,
+    "chgPct": -0.73,
+    "amount": 1554773379.0
+   },
+   {
+    "code": "sh512400",
+    "name": "有色ETF南方",
+    "price": 1.326,
+    "prev": 1.327,
+    "chgPct": -0.08,
+    "amount": 119583471.0
+   },
+   {
+    "code": "sh512480",
+    "name": "半导体ETF国联安",
+    "price": 0.783,
+    "prev": 0.802,
+    "chgPct": -2.37,
+    "amount": 551117634.0
+   },
+   {
+    "code": "sh515790",
+    "name": "光伏ETF",
+    "price": 0.641,
+    "prev": 0.653,
+    "chgPct": -1.84,
+    "amount": 89691059.0
+   },
+   {
+    "code": "sh516010",
+    "name": "游戏动漫ETF",
+    "price": 0.923,
+    "prev": 0.921,
+    "chgPct": 0.22,
+    "amount": 35688254.0
+   }
+  ],
+  "fetchedAt": 1797912581854
+ },
+ "bonds": {
+  "asof": "2026-12-21",
+  "F2": {
+   "value": 1.515,
+   "prev": 1.5054,
+   "spread": 0.4188,
+   "date": "2026-12-21"
+  },
+  "F3": {
+   "value": 5.41,
+   "prev": 5.37,
+   "us10y": 5.02,
+   "date": "2026-12-21"
+  },
+  "dates": {
+   "F2": "2026-12-21",
+   "F3": "2026-12-21",
+   "us10y": "2026-12-21",
+   "spread": "2026-12-21"
+  }
+ },
  "overseas": {
-  "fetchedAt": 1797912451156,
+  "fetchedAt": 1797912582687,
   "quotes": {
    "items": [
     {
@@ -10,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5196.72,
-     "chgPct": -1.77,
-     "asof": "2026-12-22 03:47"
+     "price": 5194.03,
+     "chgPct": -1.82,
+     "asof": "2026-12-22 03:49"
     },
     {
      "code": "^SOX",
@@ -28,18 +126,18 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 61344.91,
-     "chgPct": -0.15,
-     "asof": "2026-12-22 03:52"
+     "price": 61278.79,
+     "chgPct": -0.26,
+     "asof": "2026-12-22 03:54"
     },
     {
      "code": "^HSI",
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22266.19,
-     "chgPct": 0.23,
-     "asof": "2026-12-22 03:52"
+     "price": 22253.85,
+     "chgPct": 0.18,
+     "asof": "2026-12-22 03:54"
     },
     {
      "code": "^DJI",
@@ -82,27 +180,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.26,
-     "chgPct": 0.1,
-     "asof": "2026-12-22 03:57"
+     "price": 106.25,
+     "chgPct": 0.09,
+     "asof": "2026-12-22 03:59"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3627.8,
-     "chgPct": -0.22,
-     "asof": "2026-12-22 03:57"
+     "price": 3628.3,
+     "chgPct": -0.21,
+     "asof": "2026-12-22 03:59"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 81.23,
-     "chgPct": -0.54,
-     "asof": "2026-12-22 03:57"
+     "price": 81.25,
+     "chgPct": -0.51,
+     "asof": "2026-12-22 03:59"
     },
     {
      "code": "HG=F",
@@ -110,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.48,
-     "chgPct": -0.04,
-     "asof": "2026-12-22 03:57"
+     "chgPct": -0.05,
+     "asof": "2026-12-22 03:58"
     },
     {
      "code": "^TNX",
@@ -133,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1797912452560
+   "fetchedAt": 1797912584078
   },
   "fred": {
    "items": [
@@ -491,102 +589,393 @@
   },
   "errors": null
  },
- "burst": {
-  "builtAt": "2026-12-22 12:08:08",
-  "poll": {
-   "ok": true,
-   "cached": false,
-   "newItems": 9,
-   "error": null
+ "expanded": {
+  "items": [
+   {
+    "code": "^SOX",
+    "name": "费城半导体",
+    "kind": "idx",
+    "price": 10125.62,
+    "chgPct": -0.68,
+    "asof": "2026-12-21 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^N225",
+    "name": "日经225",
+    "kind": "idx",
+    "price": 61278.79,
+    "chgPct": -0.26,
+    "asof": "2026-12-22 03:54",
+    "src": "yahoo"
+   },
+   {
+    "code": "^HSI",
+    "name": "恒生指数",
+    "kind": "idx",
+    "price": 22253.85,
+    "chgPct": 0.18,
+    "asof": "2026-12-22 03:54",
+    "src": "yahoo"
+   },
+   {
+    "code": "^DJI",
+    "name": "道琼斯",
+    "kind": "idx",
+    "price": 49799.83,
+    "chgPct": 0.45,
+    "asof": "2026-12-21 21:43",
+    "src": "yahoo"
+   },
+   {
+    "code": "^KS11",
+    "name": "韩国KOSPI",
+    "kind": "idx",
+    "price": 5194.03,
+    "chgPct": -1.82,
+    "asof": "2026-12-22 03:49",
+    "src": "yahoo"
+   },
+   {
+    "code": "^IXIC",
+    "name": "纳斯达克",
+    "kind": "idx",
+    "price": 25017.28,
+    "chgPct": 0.52,
+    "asof": "2026-12-21 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^GSPC",
+    "name": "标普500",
+    "kind": "idx",
+    "price": 7349.16,
+    "chgPct": 0.66,
+    "asof": "2026-12-21 21:43",
+    "src": "yahoo"
+   },
+   {
+    "code": "nf_LC0",
+    "name": "碳酸锂主连",
+    "kind": "fut",
+    "price": 91160.0,
+    "prev": 90120.0,
+    "chgPct": 1.15,
+    "asof": "2026-12-22",
+    "src": "sina"
+   },
+   {
+    "code": "nf_FG0",
+    "name": "玻璃主连",
+    "kind": "fut",
+    "price": 920.0,
+    "prev": 908.0,
+    "chgPct": 1.32,
+    "asof": "2026-12-22",
+    "src": "sina"
+   },
+   {
+    "code": "nf_M0",
+    "name": "豆粕主连",
+    "kind": "fut",
+    "price": 2981.0,
+    "prev": 2936.0,
+    "chgPct": 1.53,
+    "asof": "2026-12-22",
+    "src": "sina"
+   }
+  ],
+  "errors": null,
+  "fetchedAt": 1797912585476
+ },
+ "commodity": {
+  "OIL": {
+   "price": 88.267,
+   "prev": 88.59,
+   "chgPct": -0.36,
+   "time": "12:09:32"
   },
-  "cluster": {
-   "windowHours": 6,
-   "recent": 279,
-   "clusters": [
-    {
-     "keyword": "中信建投",
-     "n": 4,
-     "sample": [
-      "中信建投：医疗器械板块拐点来临，业绩改善个股存在业绩估值修复机会",
-      "中信建投：持续看好国产算力、高速光模块及光器件",
-      "中信建投：重构消费投资范式，以大盘红利底仓承接确定性"
-     ]
+  "CL": {
+   "price": 81.326,
+   "prev": 81.67,
+   "chgPct": -0.42,
+   "time": "12:09:32"
+  },
+  "XAU": {
+   "price": 3607.52,
+   "prev": 3618.68,
+   "chgPct": -0.31,
+   "time": "12:09:00"
+  }
+ },
+ "engine": {
+  "action": "WAIT",
+  "confidence": "—",
+  "scores": {
+   "opportunity": 13.8,
+   "risk": 40.0,
+   "diff": -26.2
+  },
+  "votes": {
+   "add": 0,
+   "run": 0,
+   "n": 4
+  },
+  "mainStage": "磨底",
+  "stageAgreement": 0.75,
+  "advice": "市场信号不清晰或优势不足；维持观察并等待下一次复核。",
+  "evidence": [
+   "[上证指数][机会10] 关口位置偏低：posInRange=17.1%（近B带）",
+   "[沪深300][机会15] 关口位置偏低：posInRange=6.0%（近B带）",
+   "[沪深300][机会15] 250日回撤 -21.57%，深度区机会溢价",
+   "[深证成指][机会15] 关口位置偏低：posInRange=9.8%（近B带）",
+   "[深证成指][机会15] 250日回撤 -34.63%，深度区机会溢价",
+   "[创业板指][机会15] 关口位置偏低：posInRange=6.3%（近B带）",
+   "[创业板指][机会15] 250日回撤 -46.92%，深度区机会溢价",
+   "[上证指数][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
+   "[沪深300][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
+   "[深证成指][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
+   "[创业板指][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low"
+  ],
+  "perIndex": [
+   {
+    "name": "上证指数",
+    "stage": "过渡/震荡",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    {
-     "keyword": "中金",
-     "n": 3,
-     "sample": [
-      "中金：预计美联储将维持鹰派指引，同时保持政策灵活性",
-      "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
-      "中金：看好头部银行基本面稳定、资金持续流入"
-     ]
+    "opp": 10.0,
+    "risk": 40.0,
+    "dd60": -8.73,
+    "posInRangePct": 17.1
+   },
+   {
+    "name": "沪深300",
+    "stage": "磨底",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    {
-     "keyword": "涨停",
-     "n": 3,
-     "sample": [
-      "半导体材料板块异动拉升 中晶科技直线涨停",
-      "人形机器人概念反复走强 秦川机床直线涨停",
-      "可控核聚变概念短线拉升 融发核电直线涨停"
-     ]
+    "opp": 15.0,
+    "risk": 40.0,
+    "dd60": -12.68,
+    "posInRangePct": 6.0
+   },
+   {
+    "name": "深证成指",
+    "stage": "磨底",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    {
-     "keyword": "股走强",
-     "n": 3,
-     "sample": [
-      "港股物理AI股走强 海清智元涨超10%",
-      "港股生物医药股走强 润迈德涨超5%",
-      "港股重型机械股走强 中国重汽涨超5%"
-     ]
+    "opp": 15.0,
+    "risk": 40.0,
+    "dd60": -22.01,
+    "posInRangePct": 9.8
+   },
+   {
+    "name": "创业板指",
+    "stage": "磨底",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
+    "opp": 15.0,
+    "risk": 40.0,
+    "dd60": -31.74,
+    "posInRangePct": 6.3
+   }
+  ],
+  "policy": {
+   "version": "personal_policy_v1",
+   "stable_target_total": 0.8,
+   "risk_target_total": 0.15,
+   "risk_max_total": 0.15,
+   "living_reserve_target_total": 0.05,
+   "drawdown_target": 0.05,
+   "drawdown_caution": 0.03,
+   "drawdown_high": 0.04,
+   "leverage_allowed": false,
+   "auto_live_trading": false,
+   "stocks_mode": "research_only"
+  },
+  "personalRiskCheck": {
+   "evaluated": false,
+   "status": "not_evaluated",
+   "note": "未提供 portfolio.json；当前仅为市场层信号。"
+  },
+  "marketAction": "WAIT",
+  "finalSuggestedAction": "WAIT",
+  "marketIntegrity": {
+   "schemaVersion": "1.0",
+   "status": "PASS",
+   "canRecommend": true,
+   "checkedAt": "2026-12-22T12:09:50.002247+08:00",
+   "policy": {
+    "maxMarketAgeDays": 4.0,
+    "requiredIndices": [
+     "sh000001",
+     "sh000300",
+     "sz399001",
+     "sz399006"
+    ]
+   },
+   "checks": [
     {
-     "keyword": "江苏",
-     "n": 3,
-     "sample": [
-      "江苏：1—11月全省社会消费品零售总额42881.8亿元，同比增长0.7%",
-      "江苏：1—11月全省固定资产投资同比下降16.9%",
-      "江苏：1—11月全省规模以上工业增加值同比增长6.7%"
-     ]
-    },
-    {
-     "keyword": "机构",
-     "n": 3,
-     "sample": [
-      "岁末年初资金入市意愿有望增强，港股红利ETF博时跟踪指数涨超1%，机构：港股高股息资产配置价值突出",
-      "机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin",
-      "机构：下调2027年DRAM及NAND Flash位元需求预期 预计DRAM市场或由供不应求转为小幅供过于求"
-     ]
+     "id": "market",
+     "indices": 4,
+     "expectedIndices": 4,
+     "newestBar": "2026-12-22",
+     "maxAgeDays": 4.0
     }
-   ]
+   ],
+   "issues": [],
+   "message": "行情完整性通过"
   },
-  "cards": [],
-  "watchlist": [
+  "actionScope": "market-only"
+ },
+ "causal": {
+  "tier": "causal",
+  "baseAction": "WAIT",
+  "finalAction": "WAIT",
+  "confidence": "—",
+  "changed": false,
+  "growthVotes": 1,
+  "goldVote": 0,
+  "triggered": [
+   "C4"
+  ],
+  "notes": [],
+  "factors": [
    {
-    "event": "异动行情",
-    "confidence": "mid",
-    "keywords": [
-     "暴跌"
-    ],
-    "clusterDocs": 0,
-    "buckets": [
-     "权益"
-    ],
-    "type": "watch",
-    "note": "单关键词或密度不足，只进观察清单"
+    "id": "C1",
+    "name": "国内流动性闸门（中国10Y）",
+    "read": "-7bp / 20交易日",
+    "asof": "2026-12-21",
+    "mechanism": "国债利率上行 = 银行间资金变贵、信用扩张受限 → 成长股贴现率抬升与新增资金同时收缩",
+    "target": "创业板 / 半导体 / 高估值成长",
+    "evidence": "历史上中国10Y 20日上行>15bp 共 198 次，其后20交易日创业板平均 -2.91%、胜率 37.9%",
+    "evidenceKey": "中10Y↑>15bp → 创业板",
+    "vote": 0,
+    "tier": "causal"
+   },
+   {
+    "id": "C2",
+    "name": "全球贴现率（美债10Y）",
+    "read": "+10bp / 20交易日",
+    "asof": "2026-12-21",
+    "mechanism": "美债长端是全球风险资产的定价锚：上行直接抬高长久期资产（半导体/成长）的折现率",
+    "target": "半导体 / 成长（对A股大盘无稳定方向，故不作用于指数）",
+    "evidence": "历史上美10Y 20日上行>15bp 共 533 次，其后20交易日半导体平均 -2.04%、胜率 50.3%",
+    "evidenceKey": "美10Y↑>15bp → 半导体",
+    "vote": 0,
+    "tier": "causal"
+   },
+   {
+    "id": "C3",
+    "name": "黄金持有成本（实际利率）",
+    "read": "美10Y +10bp，金价20日 +0.7%",
+    "asof": "2026-12-21",
+    "mechanism": "黄金不生息，持有它的代价就是实际利率；利率下行 = 持有成本下降（不是「降息就一定涨」，看的是利率方向与幅度）",
+    "target": "黄金ETF",
+    "evidence": "美10Y 20日下行>15bp 共 565 次，其后20交易日黄金平均 1.38%、胜率 65.7%；月频相关 -0.236（利率降月黄金均涨 2.04%）",
+    "evidenceKey": "美10Y↓>15bp → 黄金",
+    "vote": 0,
+    "tier": "causal",
+    "divergence": null
+   },
+   {
+    "id": "C4",
+    "name": "美联储议息事件",
+    "read": "最近决议 2026-12-09 +25bp，距今 13 天（窗口内）",
+    "asof": "2026-12-09",
+    "mechanism": "决议改变的是政策利率路径预期 → 美元与美债曲线 → 全球风险偏好与无息资产持有成本",
+    "target": "创业板（加息压制）/ 黄金（降息利多）",
+    "evidence": "2015-2025 加息 20 次后20交易日创业板平均 -2.44%、胜率 30.0%；降息 10 次后黄金平均 4.68%、胜率 80.0%",
+    "evidenceKey": "FOMC 加息 → 创业板 / 降息 → 黄金",
+    "vote": -1,
+    "tier": "causal",
+    "inWindow": true,
+    "src": "内置+Fed官网(30条新)",
+    "stale": false,
+    "staleNote": null
    }
   ],
-  "gaps": [
-   {
-    "key": "chain",
-    "name": "链式推演",
-    "reason": "已 524 小时未更新（阈值 96h）",
-    "hard": false,
-    "asof": "2026-11-30 16:00",
-    "ageHours": 524.1
-   }
-  ],
-  "incomplete": false,
-  "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
+  "correlation": {
+   "score": 3.1,
+   "items": [
+    {
+     "name": "费城半导体",
+     "chgPct": -0.68,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "日经225",
+     "chgPct": -0.26,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "恒生指数",
+     "chgPct": 0.18,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "道琼斯",
+     "chgPct": 0.45,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "韩国KOSPI",
+     "chgPct": -1.82,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "纳斯达克",
+     "chgPct": 0.52,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "标普500",
+     "chgPct": 0.66,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "碳酸锂主连",
+     "chgPct": 1.15,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "玻璃主连",
+     "chgPct": 1.32,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "豆粕主连",
+     "chgPct": 1.53,
+     "note": "情绪/联动，无稳定传导机制"
+    }
+   ],
+   "tier": "correlation",
+   "note": "等权平均涨跌幅×10，压到±100；只用于描述风险偏好，不参与 ADD/TRIM/EXIT 判定"
+  },
+  "context": {
+   "us10Chg": 10.0,
+   "cn10Chg": -7.1,
+   "goldMom20": 0.66,
+   "growthMom20": 1.83
+  },
+  "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
+  "asof": "2026-12-21",
+  "builtAt": "2026-12-22 12:09:52"
  },
  "freshness": {
   "builtAt": "2026-12-22 12:08:08",
@@ -768,539 +1157,102 @@
   "incomplete": false,
   "confidenceAdjust": "提示"
  },
- "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
- "market": {
-  "indices": [
-   {
-    "code": "sh000001",
-    "name": "上证指数",
-    "price": 3607.2055,
-    "chg": -17.0558,
-    "chgPct": -0.47
-   },
-   {
-    "code": "sh000300",
-    "name": "沪深300",
-    "price": 3968.2341,
-    "chg": -19.2222,
-    "chgPct": -0.48
-   },
-   {
-    "code": "sz399001",
-    "name": "深证成指",
-    "price": 10702.73,
-    "chg": -130.301,
-    "chgPct": -1.2
-   },
-   {
-    "code": "sz399006",
-    "name": "创业板指",
-    "price": 2320.79,
-    "chg": -44.527,
-    "chgPct": -1.88
-   }
-  ],
-  "watch": [
-   {
-    "code": "sh518880",
-    "name": "黄金ETF华安",
-    "price": 7.438,
-    "prev": 7.493,
-    "chgPct": -0.73,
-    "amount": 1554773379.0
-   },
-   {
-    "code": "sh512400",
-    "name": "有色ETF南方",
-    "price": 1.326,
-    "prev": 1.327,
-    "chgPct": -0.08,
-    "amount": 119583471.0
-   },
-   {
-    "code": "sh512480",
-    "name": "半导体ETF国联安",
-    "price": 0.783,
-    "prev": 0.802,
-    "chgPct": -2.37,
-    "amount": 551117634.0
-   },
-   {
-    "code": "sh515790",
-    "name": "光伏ETF",
-    "price": 0.641,
-    "prev": 0.653,
-    "chgPct": -1.84,
-    "amount": 89691059.0
-   },
-   {
-    "code": "sh516010",
-    "name": "游戏动漫ETF",
-    "price": 0.923,
-    "prev": 0.921,
-    "chgPct": 0.22,
-    "amount": 35688254.0
-   }
-  ],
-  "fetchedAt": 1797912450158
- },
- "bonds": {
-  "asof": "2026-12-21",
-  "F2": {
-   "value": 1.515,
-   "prev": 1.5054,
-   "spread": 0.4188,
-   "date": "2026-12-21"
+ "burst": {
+  "builtAt": "2026-12-22 12:08:08",
+  "poll": {
+   "ok": true,
+   "cached": false,
+   "newItems": 9,
+   "error": null
   },
-  "F3": {
-   "value": 5.41,
-   "prev": 5.37,
-   "us10y": 5.02,
-   "date": "2026-12-21"
-  },
-  "dates": {
-   "F2": "2026-12-21",
-   "F3": "2026-12-21",
-   "us10y": "2026-12-21",
-   "spread": "2026-12-21"
-  }
- },
- "commodity": {
-  "OIL": {
-   "price": 88.185,
-   "prev": 88.59,
-   "chgPct": -0.46,
-   "time": "12:07:07"
-  },
-  "CL": {
-   "price": 81.244,
-   "prev": 81.67,
-   "chgPct": -0.52,
-   "time": "12:07:19"
-  },
-  "XAU": {
-   "price": 3610.01,
-   "prev": 3618.68,
-   "chgPct": -0.24,
-   "time": "12:07:00"
-  }
- },
- "engine": {
-  "action": "WAIT",
-  "confidence": "—",
-  "scores": {
-   "opportunity": 13.8,
-   "risk": 40.0,
-   "diff": -26.2
-  },
-  "votes": {
-   "add": 0,
-   "run": 0,
-   "n": 4
-  },
-  "mainStage": "磨底",
-  "stageAgreement": 0.75,
-  "advice": "市场信号不清晰或优势不足；维持观察并等待下一次复核。",
-  "evidence": [
-   "[上证指数][机会10] 关口位置偏低：posInRange=17.1%（近B带）",
-   "[沪深300][机会15] 关口位置偏低：posInRange=6.0%（近B带）",
-   "[沪深300][机会15] 250日回撤 -21.57%，深度区机会溢价",
-   "[深证成指][机会15] 关口位置偏低：posInRange=9.8%（近B带）",
-   "[深证成指][机会15] 250日回撤 -34.63%，深度区机会溢价",
-   "[创业板指][机会15] 关口位置偏低：posInRange=6.3%（近B带）",
-   "[创业板指][机会15] 250日回撤 -46.92%，深度区机会溢价",
-   "[上证指数][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
-   "[沪深300][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
-   "[深证成指][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
-   "[创业板指][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low"
-  ],
-  "perIndex": [
-   {
-    "name": "上证指数",
-    "stage": "过渡/震荡",
-    "beat": "中性",
-    "energy": {
-     "D": "low",
-     "W": "low",
-     "M": "low"
-    },
-    "opp": 10.0,
-    "risk": 40.0,
-    "dd60": -8.73,
-    "posInRangePct": 17.1
-   },
-   {
-    "name": "沪深300",
-    "stage": "磨底",
-    "beat": "中性",
-    "energy": {
-     "D": "low",
-     "W": "low",
-     "M": "low"
-    },
-    "opp": 15.0,
-    "risk": 40.0,
-    "dd60": -12.68,
-    "posInRangePct": 6.0
-   },
-   {
-    "name": "深证成指",
-    "stage": "磨底",
-    "beat": "中性",
-    "energy": {
-     "D": "low",
-     "W": "low",
-     "M": "low"
-    },
-    "opp": 15.0,
-    "risk": 40.0,
-    "dd60": -22.01,
-    "posInRangePct": 9.8
-   },
-   {
-    "name": "创业板指",
-    "stage": "磨底",
-    "beat": "中性",
-    "energy": {
-     "D": "low",
-     "W": "low",
-     "M": "low"
-    },
-    "opp": 15.0,
-    "risk": 40.0,
-    "dd60": -31.74,
-    "posInRangePct": 6.3
-   }
-  ],
-  "policy": {
-   "version": "personal_policy_v1",
-   "stable_target_total": 0.8,
-   "risk_target_total": 0.15,
-   "risk_max_total": 0.15,
-   "living_reserve_target_total": 0.05,
-   "drawdown_target": 0.05,
-   "drawdown_caution": 0.03,
-   "drawdown_high": 0.04,
-   "leverage_allowed": false,
-   "auto_live_trading": false,
-   "stocks_mode": "research_only"
-  },
-  "personalRiskCheck": {
-   "evaluated": false,
-   "status": "not_evaluated",
-   "note": "未提供 portfolio.json；当前仅为市场层信号。"
-  },
-  "marketAction": "WAIT",
-  "finalSuggestedAction": "WAIT",
-  "marketIntegrity": {
-   "schemaVersion": "1.0",
-   "status": "PASS",
-   "canRecommend": true,
-   "checkedAt": "2026-12-22T12:07:38.424284+08:00",
-   "policy": {
-    "maxMarketAgeDays": 4.0,
-    "requiredIndices": [
-     "sh000001",
-     "sh000300",
-     "sz399001",
-     "sz399006"
-    ]
-   },
-   "checks": [
+  "cluster": {
+   "windowHours": 6,
+   "recent": 279,
+   "clusters": [
     {
-     "id": "market",
-     "indices": 4,
-     "expectedIndices": 4,
-     "newestBar": "2026-12-22",
-     "maxAgeDays": 4.0
+     "keyword": "中信建投",
+     "n": 4,
+     "sample": [
+      "中信建投：医疗器械板块拐点来临，业绩改善个股存在业绩估值修复机会",
+      "中信建投：持续看好国产算力、高速光模块及光器件",
+      "中信建投：重构消费投资范式，以大盘红利底仓承接确定性"
+     ]
+    },
+    {
+     "keyword": "中金",
+     "n": 3,
+     "sample": [
+      "中金：预计美联储将维持鹰派指引，同时保持政策灵活性",
+      "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
+      "中金：看好头部银行基本面稳定、资金持续流入"
+     ]
+    },
+    {
+     "keyword": "涨停",
+     "n": 3,
+     "sample": [
+      "半导体材料板块异动拉升 中晶科技直线涨停",
+      "人形机器人概念反复走强 秦川机床直线涨停",
+      "可控核聚变概念短线拉升 融发核电直线涨停"
+     ]
+    },
+    {
+     "keyword": "股走强",
+     "n": 3,
+     "sample": [
+      "港股物理AI股走强 海清智元涨超10%",
+      "港股生物医药股走强 润迈德涨超5%",
+      "港股重型机械股走强 中国重汽涨超5%"
+     ]
+    },
+    {
+     "keyword": "江苏",
+     "n": 3,
+     "sample": [
+      "江苏：1—11月全省社会消费品零售总额42881.8亿元，同比增长0.7%",
+      "江苏：1—11月全省固定资产投资同比下降16.9%",
+      "江苏：1—11月全省规模以上工业增加值同比增长6.7%"
+     ]
+    },
+    {
+     "keyword": "机构",
+     "n": 3,
+     "sample": [
+      "岁末年初资金入市意愿有望增强，港股红利ETF博时跟踪指数涨超1%，机构：港股高股息资产配置价值突出",
+      "机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin",
+      "机构：下调2027年DRAM及NAND Flash位元需求预期 预计DRAM市场或由供不应求转为小幅供过于求"
+     ]
     }
-   ],
-   "issues": [],
-   "message": "行情完整性通过"
+   ]
   },
-  "actionScope": "market-only"
- },
- "expanded": {
-  "items": [
+  "cards": [],
+  "watchlist": [
    {
-    "code": "^SOX",
-    "name": "费城半导体",
-    "kind": "idx",
-    "price": 10125.62,
-    "chgPct": -0.68,
-    "asof": "2026-12-21 22:15",
-    "src": "yahoo"
-   },
-   {
-    "code": "^N225",
-    "name": "日经225",
-    "kind": "idx",
-    "price": 61344.91,
-    "chgPct": -0.15,
-    "asof": "2026-12-22 03:52",
-    "src": "yahoo"
-   },
-   {
-    "code": "^HSI",
-    "name": "恒生指数",
-    "kind": "idx",
-    "price": 22266.19,
-    "chgPct": 0.23,
-    "asof": "2026-12-22 03:52",
-    "src": "yahoo"
-   },
-   {
-    "code": "^DJI",
-    "name": "道琼斯",
-    "kind": "idx",
-    "price": 49799.83,
-    "chgPct": 0.45,
-    "asof": "2026-12-21 21:43",
-    "src": "yahoo"
-   },
-   {
-    "code": "^KS11",
-    "name": "韩国KOSPI",
-    "kind": "idx",
-    "price": 5196.72,
-    "chgPct": -1.77,
-    "asof": "2026-12-22 03:47",
-    "src": "yahoo"
-   },
-   {
-    "code": "^IXIC",
-    "name": "纳斯达克",
-    "kind": "idx",
-    "price": 25017.28,
-    "chgPct": 0.52,
-    "asof": "2026-12-21 22:15",
-    "src": "yahoo"
-   },
-   {
-    "code": "^GSPC",
-    "name": "标普500",
-    "kind": "idx",
-    "price": 7349.16,
-    "chgPct": 0.66,
-    "asof": "2026-12-21 21:43",
-    "src": "yahoo"
-   },
-   {
-    "code": "nf_LC0",
-    "name": "碳酸锂主连",
-    "kind": "fut",
-    "price": 91160.0,
-    "prev": 90120.0,
-    "chgPct": 1.15,
-    "asof": "2026-12-22",
-    "src": "sina"
-   },
-   {
-    "code": "nf_FG0",
-    "name": "玻璃主连",
-    "kind": "fut",
-    "price": 920.0,
-    "prev": 908.0,
-    "chgPct": 1.32,
-    "asof": "2026-12-22",
-    "src": "sina"
-   },
-   {
-    "code": "nf_M0",
-    "name": "豆粕主连",
-    "kind": "fut",
-    "price": 2981.0,
-    "prev": 2936.0,
-    "chgPct": 1.53,
-    "asof": "2026-12-22",
-    "src": "sina"
+    "event": "异动行情",
+    "confidence": "mid",
+    "keywords": [
+     "暴跌"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
+     "权益"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
    }
   ],
-  "errors": null,
-  "fetchedAt": 1797912453843
- },
- "causal": {
-  "tier": "causal",
-  "baseAction": "WAIT",
-  "finalAction": "WAIT",
-  "confidence": "—",
-  "changed": false,
-  "growthVotes": 1,
-  "goldVote": 0,
-  "triggered": [
-   "C4"
-  ],
-  "notes": [],
-  "factors": [
+  "gaps": [
    {
-    "id": "C1",
-    "name": "国内流动性闸门（中国10Y）",
-    "read": "-7bp / 20交易日",
-    "asof": "2026-12-21",
-    "mechanism": "国债利率上行 = 银行间资金变贵、信用扩张受限 → 成长股贴现率抬升与新增资金同时收缩",
-    "target": "创业板 / 半导体 / 高估值成长",
-    "evidence": "历史上中国10Y 20日上行>15bp 共 198 次，其后20交易日创业板平均 -2.91%、胜率 37.9%",
-    "evidenceKey": "中10Y↑>15bp → 创业板",
-    "vote": 0,
-    "tier": "causal"
-   },
-   {
-    "id": "C2",
-    "name": "全球贴现率（美债10Y）",
-    "read": "+10bp / 20交易日",
-    "asof": "2026-12-21",
-    "mechanism": "美债长端是全球风险资产的定价锚：上行直接抬高长久期资产（半导体/成长）的折现率",
-    "target": "半导体 / 成长（对A股大盘无稳定方向，故不作用于指数）",
-    "evidence": "历史上美10Y 20日上行>15bp 共 533 次，其后20交易日半导体平均 -2.04%、胜率 50.3%",
-    "evidenceKey": "美10Y↑>15bp → 半导体",
-    "vote": 0,
-    "tier": "causal"
-   },
-   {
-    "id": "C3",
-    "name": "黄金持有成本（实际利率）",
-    "read": "美10Y +10bp，金价20日 +0.7%",
-    "asof": "2026-12-21",
-    "mechanism": "黄金不生息，持有它的代价就是实际利率；利率下行 = 持有成本下降（不是「降息就一定涨」，看的是利率方向与幅度）",
-    "target": "黄金ETF",
-    "evidence": "美10Y 20日下行>15bp 共 565 次，其后20交易日黄金平均 1.38%、胜率 65.7%；月频相关 -0.236（利率降月黄金均涨 2.04%）",
-    "evidenceKey": "美10Y↓>15bp → 黄金",
-    "vote": 0,
-    "tier": "causal",
-    "divergence": null
-   },
-   {
-    "id": "C4",
-    "name": "美联储议息事件",
-    "read": "最近决议 2026-12-09 +25bp，距今 13 天（窗口内）",
-    "asof": "2026-12-09",
-    "mechanism": "决议改变的是政策利率路径预期 → 美元与美债曲线 → 全球风险偏好与无息资产持有成本",
-    "target": "创业板（加息压制）/ 黄金（降息利多）",
-    "evidence": "2015-2025 加息 20 次后20交易日创业板平均 -2.44%、胜率 30.0%；降息 10 次后黄金平均 4.68%、胜率 80.0%",
-    "evidenceKey": "FOMC 加息 → 创业板 / 降息 → 黄金",
-    "vote": -1,
-    "tier": "causal",
-    "inWindow": true,
-    "src": "内置+Fed官网(30条新)",
-    "stale": false,
-    "staleNote": null
+    "key": "chain",
+    "name": "链式推演",
+    "reason": "已 524 小时未更新（阈值 96h）",
+    "hard": false,
+    "asof": "2026-11-30 16:00",
+    "ageHours": 524.1
    }
   ],
-  "correlation": {
-   "score": 3.3,
-   "items": [
-    {
-     "name": "费城半导体",
-     "chgPct": -0.68,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "日经225",
-     "chgPct": -0.15,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "恒生指数",
-     "chgPct": 0.23,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "道琼斯",
-     "chgPct": 0.45,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "韩国KOSPI",
-     "chgPct": -1.77,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "纳斯达克",
-     "chgPct": 0.52,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "标普500",
-     "chgPct": 0.66,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "碳酸锂主连",
-     "chgPct": 1.15,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "玻璃主连",
-     "chgPct": 1.32,
-     "note": "情绪/联动，无稳定传导机制"
-    },
-    {
-     "name": "豆粕主连",
-     "chgPct": 1.53,
-     "note": "情绪/联动，无稳定传导机制"
-    }
-   ],
-   "tier": "correlation",
-   "note": "等权平均涨跌幅×10，压到±100；只用于描述风险偏好，不参与 ADD/TRIM/EXIT 判定"
-  },
-  "context": {
-   "us10Chg": 10.0,
-   "cn10Chg": -7.1,
-   "goldMom20": 0.66,
-   "growthMom20": 1.83
-  },
-  "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
-  "asof": "2026-12-21",
-  "builtAt": "2026-12-22 12:07:40",
-  "yields": {
-   "record": {
-    "value": 5.02,
-    "date": "2026-12-21",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 4.98,
-    "date": "2026-12-18",
-    "src": "FRED"
-   },
-   "deltaBp": 4.0,
-   "verdict": "日期不同（记录源 2026-12-21 / 校验源 2026-12-18），差值 +4bp 属 T+1 差异，不视为矛盾"
-  }
+  "incomplete": false,
+  "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "integrity": {
-  "ok": true,
-  "missing": [],
-  "errored": [],
-  "empty": [],
-  "softMissing": [],
-  "checkedAt": "2026-12-22 12:07:54"
- },
- "runtime": {
-  "source": "local",
-  "degraded": false,
-  "reason": null,
-  "observedAt": "2026-12-22 12:07:54"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 11.19,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 40.39,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-22T04:08:14.029Z"
+ "extrasAsOf": "2026-12-22 12:05:19"
 }
