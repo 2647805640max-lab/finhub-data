@@ -492,16 +492,16 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-24 01:29:43",
+  "builtAt": "2026-12-24 02:00:39",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 7,
+   "newItems": 8,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 131,
+   "recent": 125,
    "clusters": [
     {
      "keyword": "美元",
@@ -522,21 +522,21 @@
      ]
     },
     {
-     "keyword": "股权",
-     "n": 4,
-     "sample": [
-      "华之杰：终止发行股份及支付现金购买格丽明83.51%股权",
-      "万祥科技：拟增资收购苏州承峻51%股权 延伸拓展主营业务",
-      "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权"
-     ]
-    },
-    {
      "keyword": "预估为",
      "n": 4,
      "sample": [
       "美国11月份个人消费支出环比增长0.4% 预估为0.3%",
       "美国第三季度GDP季调后环比折年率终值增长4.3% 预估为4.3%",
       "美国上周首次申领失业救济人数为18.1万人 预估为18.8万人"
+     ]
+    },
+    {
+     "keyword": "股权",
+     "n": 3,
+     "sample": [
+      "万祥科技：拟增资收购苏州承峻51%股权 延伸拓展主营业务",
+      "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
+      "剑桥科技：1.78亿元竞得高速光模块子公司浙江剑桥33.33%股权 实现全资控股"
      ]
     },
     {
@@ -599,17 +599,17 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 561 小时未更新（阈值 96h）",
+    "reason": "已 562 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 561.5
+    "ageHours": 562.0
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-24 01:29:43",
+  "builtAt": "2026-12-24 02:00:39",
   "inSession": false,
   "items": [
    {
@@ -617,7 +617,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-24 01:17",
+    "asof": "2026-12-24 01:48",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 26,
@@ -631,7 +631,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-23 16:00",
-    "ageHours": 9.5,
+    "ageHours": 10.0,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -643,7 +643,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-24 01:29",
+    "asof": "2026-12-24 01:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -656,7 +656,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-24 01:29",
+    "asof": "2026-12-24 01:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -669,7 +669,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-24 01:18",
+    "asof": "2026-12-24 01:48",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -682,7 +682,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-24 01:17",
+    "asof": "2026-12-24 01:48",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -695,7 +695,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-24 01:18",
+    "asof": "2026-12-24 01:48",
     "ageHours": 0.2,
     "valid": true,
     "limitHours": 96,
@@ -709,7 +709,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-23 16:00",
-    "ageHours": 9.5,
+    "ageHours": 10.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -722,7 +722,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-23 16:00",
-    "ageHours": 9.5,
+    "ageHours": 10.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -735,7 +735,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-22 16:00",
-    "ageHours": 33.5,
+    "ageHours": 34.0,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -747,7 +747,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-24 01:29",
+    "asof": "2026-12-24 01:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -761,11 +761,11 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 561.5,
+    "ageHours": 562.0,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
-    "reason": "已 561 小时未更新（阈值 96h）",
+    "reason": "已 562 小时未更新（阈值 96h）",
     "hard": false
    }
   ],
@@ -773,10 +773,10 @@
    {
     "key": "chain",
     "name": "链式推演",
-    "reason": "已 561 小时未更新（阈值 96h）",
+    "reason": "已 562 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 561.5
+    "ageHours": 562.0
    }
   ],
   "counts": {
@@ -1275,7 +1275,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-22",
-  "builtAt": "2026-12-24 01:48:36"
+  "builtAt": "2026-12-24 01:48:36",
+  "yields": {
+   "record": {
+    "value": 5.02,
+    "date": "2026-12-22",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.02,
+    "date": "2026-12-21",
+    "src": "FRED"
+   },
+   "deltaBp": 0.0,
+   "verdict": "日期不同（记录源 2026-12-22 / 校验源 2026-12-21），差值 +0bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1290,5 +1304,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-24 02:00:25"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 13.69,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 45.11,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-22",
+ "disciplineGeneratedAt": "2026-12-23T18:00:45.131Z"
 }
