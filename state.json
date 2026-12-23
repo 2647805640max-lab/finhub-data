@@ -979,10 +979,24 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-22",
-  "builtAt": "2026-12-23 14:59:41"
+  "builtAt": "2026-12-23 14:59:41",
+  "yields": {
+   "record": {
+    "value": 5.02,
+    "date": "2026-12-22",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.02,
+    "date": "2026-12-21",
+    "src": "FRED"
+   },
+   "deltaBp": 0.0,
+   "verdict": "日期不同（记录源 2026-12-22 / 校验源 2026-12-21），差值 +0bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "freshness": {
-  "builtAt": "2026-12-23 14:52:37",
+  "builtAt": "2026-12-23 14:59:59",
   "inSession": true,
   "items": [
    {
@@ -990,7 +1004,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-23 14:49",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 0.5,
@@ -1004,7 +1018,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-22 16:00",
-    "ageHours": 22.9,
+    "ageHours": 23.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -1016,7 +1030,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-23 14:49",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1029,7 +1043,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-23 14:49",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1042,7 +1056,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-23 14:50",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1055,7 +1069,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-23 14:50",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1068,7 +1082,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-23 14:50",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -1082,7 +1096,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-23 16:00",
-    "ageHours": -1.1,
+    "ageHours": -1.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -1095,7 +1109,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-23 16:00",
-    "ageHours": -1.1,
+    "ageHours": -1.0,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -1108,7 +1122,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-22 16:00",
-    "ageHours": 22.9,
+    "ageHours": 23.0,
     "valid": true,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -1120,7 +1134,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-23 14:49",
+    "asof": "2026-12-23 14:59",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1134,7 +1148,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 550.9,
+    "ageHours": 551.0,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -1149,7 +1163,7 @@
     "reason": "已 551 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 550.9
+    "ageHours": 551.0
    }
   ],
   "counts": {
@@ -1162,26 +1176,17 @@
   "confidenceAdjust": "提示"
  },
  "burst": {
-  "builtAt": "2026-12-23 14:47:53",
+  "builtAt": "2026-12-23 14:59:59",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 7,
+   "newItems": 13,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 296,
+   "recent": 292,
    "clusters": [
-    {
-     "keyword": "两部门",
-     "n": 6,
-     "sample": [
-      "两部门：推动数智技术赋能医疗、医保、医药“三医”协同普惠服务",
-      "两部门：有序扩大服务业数字领域开放",
-      "两部门：推进医疗健康数智化建设 发展智能疏导、虚拟陪伴等心理健康服务"
-     ]
-    },
     {
      "keyword": "涨停",
      "n": 6,
@@ -1201,21 +1206,21 @@
      ]
     },
     {
+     "keyword": "业务",
+     "n": 5,
+     "sample": [
+      "联美控股在新疆成立数字能源公司，含AI业务",
+      "梦百合在上海成立大数据科技公司，含AI业务",
+      "震安科技成立超算技术公司，含多项AI业务"
+     ]
+    },
+    {
      "keyword": "台交所加权股",
      "n": 4,
      "sample": [
       "台交所加权股价指数下跌1.1%",
       "台交所加权股价指数下跌2%",
       "台交所加权股价指数下跌3.1%"
-     ]
-    },
-    {
-     "keyword": "业务",
-     "n": 4,
-     "sample": [
-      "联美控股在新疆成立数字能源公司，含AI业务",
-      "梦百合在上海成立大数据科技公司，含AI业务",
-      "震安科技成立超算技术公司，含多项AI业务"
      ]
     },
     {
@@ -1243,6 +1248,15 @@
       "港股物理AI股走强 来福谐波涨超6%",
       "港股重型机械股走强 第一拖拉机股份涨超5%",
       "港股大型科网股走强 腾讯涨幅扩大至5%"
+     ]
+    },
+    {
+     "keyword": "恒生指数涨",
+     "n": 3,
+     "sample": [
+      "港股开盘：恒生指数涨0.87%，恒生科技指数涨1.03%",
+      "港股开盘：恒生指数涨0.86%，恒生科技指数涨1.03%",
+      "港股午评：恒生指数涨2.15%，恒生科技指数涨2.02%"
      ]
     }
    ]
@@ -1297,11 +1311,33 @@
     "reason": "已 551 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 550.8
+    "ageHours": 551.0
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-23 14:52:37"
+ "extrasAsOf": "2026-12-23 14:52:37",
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 13.69,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 45.11,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-22",
+ "disciplineGeneratedAt": "2026-12-23T07:00:04.480Z"
 }
