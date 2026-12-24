@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24 15:08:47",
- "ts": 1798096127896,
+ "generatedAt": "2026-12-24 15:11:07",
+ "ts": 1798096267462,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 59127424.0
    }
   ],
-  "fetchedAt": 1798096128673
+  "fetchedAt": 1798096268285
  },
  "bonds": {
   "asof": "2026-12-23",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798096129484,
+  "fetchedAt": 1798096272904,
   "quotes": {
    "items": [
     {
@@ -180,27 +180,27 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.24,
-     "chgPct": -0.12,
-     "asof": "2026-12-24 06:58"
+     "price": 106.23,
+     "chgPct": -0.13,
+     "asof": "2026-12-24 07:01"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3669.1,
-     "chgPct": 1.4,
-     "asof": "2026-12-24 06:58"
+     "price": 3670.1,
+     "chgPct": 1.42,
+     "asof": "2026-12-24 07:01"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.8,
-     "chgPct": -0.6,
-     "asof": "2026-12-24 06:58"
+     "price": 80.71,
+     "chgPct": -0.71,
+     "asof": "2026-12-24 07:01"
     },
     {
      "code": "HG=F",
@@ -208,8 +208,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.53,
-     "chgPct": 1.12,
-     "asof": "2026-12-24 06:58"
+     "chgPct": 0.99,
+     "asof": "2026-12-24 07:01"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798096131223
+   "fetchedAt": 1798096274143
   },
   "fred": {
    "items": [
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798096140186
+  "fetchedAt": 1798096284277
  },
  "commodity": {
   "OIL": {
-   "price": 87.741,
+   "price": 87.631,
    "prev": 88.45,
-   "chgPct": -0.8,
-   "time": "15:08:59"
+   "chgPct": -0.93,
+   "time": "15:11:20"
   },
   "CL": {
-   "price": 80.751,
+   "price": 80.655,
    "prev": 81.29,
-   "chgPct": -0.66,
-   "time": "15:09:00"
+   "chgPct": -0.78,
+   "time": "15:11:23"
   },
   "XAU": {
-   "price": 3652.53,
+   "price": 3650.05,
    "prev": 3624.21,
-   "chgPct": 0.78,
-   "time": "15:08:00"
+   "chgPct": 0.71,
+   "time": "15:11:00"
   }
  },
  "engine": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-24T15:09:04.910811+08:00",
+   "checkedAt": "2026-12-24T15:11:30.083974+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -979,7 +979,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-23",
-  "builtAt": "2026-12-24 15:09:07"
+  "builtAt": "2026-12-24 15:11:32"
  },
  "freshness": {
   "builtAt": "2026-12-24 14:59:52",
