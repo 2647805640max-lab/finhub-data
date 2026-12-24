@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24 12:31:56",
- "ts": 1798086716943,
+ "generatedAt": "2026-12-24 12:34:13",
+ "ts": 1798086853740,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 34094944.0
    }
   ],
-  "fetchedAt": 1798086717767
+  "fetchedAt": 1798086854603
  },
  "bonds": {
   "asof": "2026-12-23",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798086718479,
+  "fetchedAt": 1798086855920,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5251.32,
-     "chgPct": 0.53,
-     "asof": "2026-12-24 04:11"
+     "price": 5256.51,
+     "chgPct": 0.63,
+     "asof": "2026-12-24 04:14"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60538.0,
-     "chgPct": 0.57,
-     "asof": "2026-12-24 04:16"
+     "price": 60513.01,
+     "chgPct": 0.53,
+     "asof": "2026-12-24 04:19"
     },
     {
      "code": "^HSI",
@@ -182,34 +182,34 @@
      "unit": "",
      "price": 106.22,
      "chgPct": -0.14,
-     "asof": "2026-12-24 04:21"
+     "asof": "2026-12-24 04:24"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3653.7,
-     "chgPct": 0.97,
-     "asof": "2026-12-24 04:21"
+     "price": 3655.3,
+     "chgPct": 1.01,
+     "asof": "2026-12-24 04:24"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.96,
-     "chgPct": -0.41,
-     "asof": "2026-12-24 04:21"
+     "price": 80.92,
+     "chgPct": -0.46,
+     "asof": "2026-12-24 04:24"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.51,
-     "chgPct": 0.8,
-     "asof": "2026-12-24 04:21"
+     "price": 5.52,
+     "chgPct": 0.86,
+     "asof": "2026-12-24 04:24"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798086719779
+   "fetchedAt": 1798086857587
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60538.0,
-    "chgPct": 0.57,
-    "asof": "2026-12-24 04:16",
+    "price": 60513.01,
+    "chgPct": 0.53,
+    "asof": "2026-12-24 04:19",
     "src": "yahoo"
    },
    {
@@ -631,9 +631,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5251.32,
-    "chgPct": 0.53,
-    "asof": "2026-12-24 04:11",
+    "price": 5256.51,
+    "chgPct": 0.63,
+    "asof": "2026-12-24 04:14",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798086727007
+  "fetchedAt": 1798086866985
  },
  "commodity": {
   "OIL": {
-   "price": 87.817,
+   "price": 87.776,
    "prev": 88.45,
-   "chgPct": -0.72,
-   "time": "12:32:05"
+   "chgPct": -0.76,
+   "time": "12:34:25"
   },
   "CL": {
-   "price": 80.858,
+   "price": 80.822,
    "prev": 81.29,
-   "chgPct": -0.53,
-   "time": "12:32:05"
+   "chgPct": -0.58,
+   "time": "12:34:26"
   },
   "XAU": {
-   "price": 3638.4,
+   "price": 3638.35,
    "prev": 3624.21,
    "chgPct": 0.39,
-   "time": "12:31:00"
+   "time": "12:34:00"
   }
  },
  "engine": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-24T12:32:11.395069+08:00",
+   "checkedAt": "2026-12-24T12:34:31.754710+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -924,7 +924,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": 0.57,
+     "chgPct": 0.53,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -939,7 +939,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 0.53,
+     "chgPct": 0.63,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -979,7 +979,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-23",
-  "builtAt": "2026-12-24 12:32:13"
+  "builtAt": "2026-12-24 12:34:34"
  },
  "freshness": {
   "builtAt": "2026-12-24 12:26:43",
