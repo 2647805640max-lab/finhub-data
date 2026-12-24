@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24 12:43:43",
- "ts": 1798087423727,
+ "generatedAt": "2026-12-24 12:46:07",
+ "ts": 1798087567779,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 34094944.0
    }
   ],
-  "fetchedAt": 1798087424549
+  "fetchedAt": 1798087568670
  },
  "bonds": {
   "asof": "2026-12-23",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798087426453,
+  "fetchedAt": 1798087569975,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5250.4,
-     "chgPct": 0.52,
-     "asof": "2026-12-24 04:23"
+     "price": 5251.22,
+     "chgPct": 0.53,
+     "asof": "2026-12-24 04:26"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60564.37,
+     "price": 60564.68,
      "chgPct": 0.61,
-     "asof": "2026-12-24 04:28"
+     "asof": "2026-12-24 04:31"
     },
     {
      "code": "^HSI",
@@ -180,36 +180,36 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.21,
-     "chgPct": -0.14,
-     "asof": "2026-12-24 04:33"
+     "price": 106.22,
+     "chgPct": -0.13,
+     "asof": "2026-12-24 04:36"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3654.5,
-     "chgPct": 0.99,
-     "asof": "2026-12-24 04:33"
+     "price": 3654.0,
+     "chgPct": 0.98,
+     "asof": "2026-12-24 04:36"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 80.82,
-     "chgPct": -0.58,
-     "asof": "2026-12-24 04:33"
+     "price": 80.83,
+     "chgPct": -0.57,
+     "asof": "2026-12-24 04:36"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.52,
-     "chgPct": 0.82,
-     "asof": "2026-12-24 04:32"
+     "price": 5.51,
+     "chgPct": 0.79,
+     "asof": "2026-12-24 04:36"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798087427782
+   "fetchedAt": 1798087571292
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60564.37,
+    "price": 60564.68,
     "chgPct": 0.61,
-    "asof": "2026-12-24 04:28",
+    "asof": "2026-12-24 04:31",
     "src": "yahoo"
    },
    {
@@ -631,9 +631,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5250.4,
-    "chgPct": 0.52,
-    "asof": "2026-12-24 04:23",
+    "price": 5251.22,
+    "chgPct": 0.53,
+    "asof": "2026-12-24 04:26",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798087438053
+  "fetchedAt": 1798087582628
  },
  "commodity": {
   "OIL": {
-   "price": 87.749,
+   "price": 87.778,
    "prev": 88.45,
-   "chgPct": -0.79,
-   "time": "12:43:54"
+   "chgPct": -0.76,
+   "time": "12:46:00"
   },
   "CL": {
-   "price": 80.802,
+   "price": 80.813,
    "prev": 81.29,
-   "chgPct": -0.6,
-   "time": "12:43:53"
+   "chgPct": -0.59,
+   "time": "12:46:08"
   },
   "XAU": {
-   "price": 3638.73,
+   "price": 3638.67,
    "prev": 3624.21,
    "chgPct": 0.4,
-   "time": "12:43:00"
+   "time": "12:46:00"
   }
  },
  "engine": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-24T12:44:02.305450+08:00",
+   "checkedAt": "2026-12-24T12:46:26.904227+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -939,7 +939,7 @@
     },
     {
      "name": "韩国KOSPI",
-     "chgPct": 0.52,
+     "chgPct": 0.53,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -979,7 +979,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-23",
-  "builtAt": "2026-12-24 12:44:07"
+  "builtAt": "2026-12-24 12:46:29"
  },
  "freshness": {
   "builtAt": "2026-12-24 12:39:06",
