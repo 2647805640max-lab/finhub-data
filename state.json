@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 12:24:44",
- "ts": 1798172684523,
+ "generatedAt": "2026-12-25 12:27:05",
+ "ts": 1798172825450,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798172685338
+  "fetchedAt": 1798172826267
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798172686283,
+  "fetchedAt": 1798172827358,
   "quotes": {
    "items": [
     {
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60177.42,
-     "chgPct": -0.72,
-     "asof": "2026-12-25 04:09"
+     "price": 60201.89,
+     "chgPct": -0.68,
+     "asof": "2026-12-25 04:12"
     },
     {
      "code": "^HSI",
@@ -181,8 +181,8 @@
      "kind": "idx",
      "unit": "",
      "price": 106.06,
-     "chgPct": -0.29,
-     "asof": "2026-12-24 04:59"
+     "chgPct": -0.28,
+     "asof": "2026-12-24 23:04"
     },
     {
      "code": "GC=F",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798172688791
+   "fetchedAt": 1798172828708
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60177.42,
-    "chgPct": -0.72,
-    "asof": "2026-12-25 04:09",
+    "price": 60201.89,
+    "chgPct": -0.68,
+    "asof": "2026-12-25 04:12",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798172698706
+  "fetchedAt": 1798172835875
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T12:25:03.455150+08:00",
+   "checkedAt": "2026-12-25T12:27:20.318589+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -918,7 +918,7 @@
    }
   ],
   "correlation": {
-   "score": -3.2,
+   "score": -3.1,
    "items": [
     {
      "name": "费城半导体",
@@ -927,7 +927,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.72,
+     "chgPct": -0.68,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -982,7 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 12:25:05"
+  "builtAt": "2026-12-25 12:27:22"
  },
  "freshness": {
   "builtAt": "2026-12-25 12:20:57",
