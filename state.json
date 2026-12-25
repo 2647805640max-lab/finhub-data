@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 12:01:20",
- "ts": 1798171280414,
+ "generatedAt": "2026-12-25 12:03:46",
+ "ts": 1798171426189,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798171281226
+  "fetchedAt": 1798171426971
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798171282221,
+  "fetchedAt": 1798171427667,
   "quotes": {
    "items": [
     {
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60214.83,
-     "chgPct": -0.66,
-     "asof": "2026-12-25 03:46"
+     "price": 60225.69,
+     "chgPct": -0.64,
+     "asof": "2026-12-25 03:48"
     },
     {
      "code": "^HSI",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798171283506
+   "fetchedAt": 1798171428997
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60214.83,
-    "chgPct": -0.66,
-    "asof": "2026-12-25 03:46",
+    "price": 60225.69,
+    "chgPct": -0.64,
+    "asof": "2026-12-25 03:48",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798171294560
+  "fetchedAt": 1798171437246
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T12:01:39.316074+08:00",
+   "checkedAt": "2026-12-25T12:04:01.809094+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -927,7 +927,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.66,
+     "chgPct": -0.64,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -982,7 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 12:01:46"
+  "builtAt": "2026-12-25 12:04:04"
  },
  "freshness": {
   "builtAt": "2026-12-25 11:56:54",
