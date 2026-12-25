@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 12:40:59",
- "ts": 1798173659092,
+ "generatedAt": "2026-12-25 12:43:18",
+ "ts": 1798173798453,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798173659909
+  "fetchedAt": 1798173799348
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798173660722,
+  "fetchedAt": 1798173800227,
   "quotes": {
    "items": [
     {
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60274.75,
+     "price": 60278.03,
      "chgPct": -0.56,
-     "asof": "2026-12-25 04:26"
+     "asof": "2026-12-25 04:28"
     },
     {
      "code": "^HSI",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798173662097
+   "fetchedAt": 1798173801548
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60274.75,
+    "price": 60278.03,
     "chgPct": -0.56,
-    "asof": "2026-12-25 04:26",
+    "asof": "2026-12-25 04:28",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798173671315
+  "fetchedAt": 1798173811486
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T12:41:15.974590+08:00",
+   "checkedAt": "2026-12-25T12:43:36.046274+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -982,7 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 12:41:18"
+  "builtAt": "2026-12-25 12:43:38"
  },
  "freshness": {
   "builtAt": "2026-12-25 12:32:29",
