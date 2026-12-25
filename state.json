@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 11:56:44",
- "ts": 1798171004547,
+ "generatedAt": "2026-12-25 11:59:02",
+ "ts": 1798171142095,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798171005336
+  "fetchedAt": 1798171142902
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798171006488,
+  "fetchedAt": 1798171143696,
   "quotes": {
    "items": [
     {
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60223.94,
-     "chgPct": -0.65,
-     "asof": "2026-12-25 03:41"
+     "price": 60208.16,
+     "chgPct": -0.67,
+     "asof": "2026-12-25 03:44"
     },
     {
      "code": "^HSI",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798171007880
+   "fetchedAt": 1798171145041
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60223.94,
-    "chgPct": -0.65,
-    "asof": "2026-12-25 03:41",
+    "price": 60208.16,
+    "chgPct": -0.67,
+    "asof": "2026-12-25 03:44",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798171014919
+  "fetchedAt": 1798171152264
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T11:56:59.544314+08:00",
+   "checkedAt": "2026-12-25T11:59:17.773535+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -927,7 +927,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.65,
+     "chgPct": -0.67,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -982,7 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 11:57:02"
+  "builtAt": "2026-12-25 11:59:20"
  },
  "freshness": {
   "builtAt": "2026-12-25 11:56:54",
@@ -1336,5 +1336,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-25 11:47:07"
+ "extrasAsOf": "2026-12-25 11:56:54"
 }
