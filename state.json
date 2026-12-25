@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 12:08:29",
- "ts": 1798171709739,
+ "generatedAt": "2026-12-25 12:10:49",
+ "ts": 1798171849998,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798171710527
+  "fetchedAt": 1798171850893
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798171711394,
+  "fetchedAt": 1798171851673,
   "quotes": {
    "items": [
     {
@@ -126,27 +126,27 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60203.85,
-     "chgPct": -0.68,
-     "asof": "2026-12-25 03:53"
+     "price": 60237.05,
+     "chgPct": -0.62,
+     "asof": "2026-12-25 03:55"
     },
     {
      "code": "^HSI",
      "name": "恒生指数",
      "kind": "idx",
      "unit": "",
-     "price": 22697.41,
+     "price": 22697.4,
      "chgPct": 0.46,
-     "asof": "2026-12-24 04:09"
+     "asof": "2026-12-24 08:10"
     },
     {
      "code": "^DJI",
      "name": "道琼斯",
      "kind": "idx",
      "unit": "",
-     "price": 50539.15,
+     "price": 50539.1,
      "chgPct": 0.86,
-     "asof": "2026-12-24 18:50"
+     "asof": "2026-12-24 21:00"
     },
     {
      "code": "^IXIC",
@@ -164,7 +164,7 @@
      "unit": "",
      "price": 7430.93,
      "chgPct": 0.71,
-     "asof": "2026-12-24 18:41"
+     "asof": "2026-12-24 21:00"
     },
     {
      "code": "^VIX",
@@ -173,7 +173,7 @@
      "unit": "",
      "price": 14.82,
      "chgPct": -5.49,
-     "asof": "2026-12-24 18:15"
+     "asof": "2026-12-24 21:15"
     },
     {
      "code": "DX-Y.NYB",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798171712684
+   "fetchedAt": 1798171852956
   },
   "fred": {
    "items": [
@@ -604,27 +604,27 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60203.85,
-    "chgPct": -0.68,
-    "asof": "2026-12-25 03:53",
+    "price": 60237.05,
+    "chgPct": -0.62,
+    "asof": "2026-12-25 03:55",
     "src": "yahoo"
    },
    {
     "code": "^HSI",
     "name": "恒生指数",
     "kind": "idx",
-    "price": 22697.41,
+    "price": 22697.4,
     "chgPct": 0.46,
-    "asof": "2026-12-24 04:09",
+    "asof": "2026-12-24 08:10",
     "src": "yahoo"
    },
    {
     "code": "^DJI",
     "name": "道琼斯",
     "kind": "idx",
-    "price": 50539.15,
+    "price": 50539.1,
     "chgPct": 0.86,
-    "asof": "2026-12-24 18:50",
+    "asof": "2026-12-24 21:00",
     "src": "yahoo"
    },
    {
@@ -651,7 +651,7 @@
     "kind": "idx",
     "price": 7430.93,
     "chgPct": 0.71,
-    "asof": "2026-12-24 18:41",
+    "asof": "2026-12-24 21:00",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798171723802
+  "fetchedAt": 1798171860961
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T12:08:47.885474+08:00",
+   "checkedAt": "2026-12-25T12:11:05.631450+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -927,7 +927,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.68,
+     "chgPct": -0.62,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -982,7 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 12:08:49"
+  "builtAt": "2026-12-25 12:11:08"
  },
  "freshness": {
   "builtAt": "2026-12-25 12:08:39",
@@ -1336,5 +1336,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-25 11:56:54"
+ "extrasAsOf": "2026-12-25 12:08:39"
 }
