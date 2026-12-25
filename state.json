@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25 12:43:18",
- "ts": 1798173798453,
+ "generatedAt": "2026-12-25 12:45:38",
+ "ts": 1798173938265,
  "source": "vps",
  "tunnelUrl": "https://thermal-horn-duke-secret.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 32442278.0
    }
   ],
-  "fetchedAt": 1798173799348
+  "fetchedAt": 1798173939085
  },
  "bonds": {
   "asof": "2026-12-24",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798173800227,
+  "fetchedAt": 1798173939944,
   "quotes": {
    "items": [
     {
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60278.03,
-     "chgPct": -0.56,
-     "asof": "2026-12-25 04:28"
+     "price": 60285.91,
+     "chgPct": -0.54,
+     "asof": "2026-12-25 04:30"
     },
     {
      "code": "^HSI",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798173801548
+   "fetchedAt": 1798173941182
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60278.03,
-    "chgPct": -0.56,
-    "asof": "2026-12-25 04:28",
+    "price": 60285.91,
+    "chgPct": -0.54,
+    "asof": "2026-12-25 04:30",
     "src": "yahoo"
    },
    {
@@ -686,7 +686,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798173811486
+  "fetchedAt": 1798173952323
  },
  "commodity": {
   "OIL": {
@@ -823,7 +823,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-25T12:43:36.046274+08:00",
+   "checkedAt": "2026-12-25T12:45:56.990464+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -927,7 +927,7 @@
     },
     {
      "name": "日经225",
-     "chgPct": -0.56,
+     "chgPct": -0.54,
      "note": "情绪/联动，无稳定传导机制"
     },
     {
@@ -982,21 +982,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-25 12:43:38",
-  "yields": {
-   "record": {
-    "value": 5.04,
-    "date": "2026-12-24",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 5.02,
-    "date": "2026-12-22",
-    "src": "FRED"
-   },
-   "deltaBp": 2.0,
-   "verdict": "日期不同（记录源 2026-12-24 / 校验源 2026-12-22），差值 +2bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-25 12:45:59"
  },
  "freshness": {
   "builtAt": "2026-12-25 12:43:58",
@@ -1349,27 +1335,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2026-12-25 12:32:29",
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 13.69,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 45.11,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-25T04:44:03.335Z"
+ "extrasAsOf": "2026-12-25 12:32:29"
 }
