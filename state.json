@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 23:54:11",
- "ts": 1798300451065,
+ "generatedAt": "2026-12-27 00:25:15",
+ "ts": 1798302315664,
  "overseas": {
-  "fetchedAt": 1798299092091,
+  "fetchedAt": 1798300909504,
   "quotes": {
    "items": [
     {
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798299093538
+   "fetchedAt": 1798300910802
   },
   "fred": {
    "items": [
@@ -814,7 +814,7 @@
     "amount": 54330362.0
    }
   ],
-  "fetchedAt": 1798299091363
+  "fetchedAt": 1798300908724
  },
  "bonds": {
   "asof": "2026-12-25",
@@ -972,7 +972,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-26T23:31:45.407431+08:00",
+   "checkedAt": "2026-12-27T00:02:03.306192+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1093,7 +1093,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798299100844
+  "fetchedAt": 1798300918909
  },
  "causal": {
   "tier": "causal",
@@ -1151,7 +1151,7 @@
    {
     "id": "C4",
     "name": "美联储议息事件",
-    "read": "最近决议 2026-12-09 +25bp，距今 17 天（窗口内）",
+    "read": "最近决议 2026-12-09 +25bp，距今 18 天（窗口内）",
     "asof": "2026-12-09",
     "mechanism": "决议改变的是政策利率路径预期 → 美元与美债曲线 → 全球风险偏好与无息资产持有成本",
     "target": "创业板（加息压制）/ 黄金（降息利多）",
@@ -1230,21 +1230,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-26 23:31:47",
-  "yields": {
-   "record": {
-    "value": 5.04,
-    "date": "2026-12-24",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 5.02,
-    "date": "2026-12-22",
-    "src": "FRED"
-   },
-   "deltaBp": 2.0,
-   "verdict": "日期不同（记录源 2026-12-24 / 校验源 2026-12-22），差值 +2bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-27 00:02:06"
  },
  "integrity": {
   "ok": true,
@@ -1252,34 +1238,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-26 23:54:40"
+  "checkedAt": "2026-12-27 00:25:40"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-26 23:54:40"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 13.69,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 45.11,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-26T15:55:06.421Z"
+  "observedAt": "2026-12-27 00:25:40"
+ }
 }
