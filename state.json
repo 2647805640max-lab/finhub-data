@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 12:55:35",
- "ts": 1798433735990,
+ "generatedAt": "2026-12-28 12:57:57",
+ "ts": 1798433877482,
  "source": "vps",
  "tunnelUrl": "https://post-demonstration-accidents-loading.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 30305020.0
    }
   ],
-  "fetchedAt": 1798433736800
+  "fetchedAt": 1798433878322
  },
  "bonds": {
   "asof": "2026-12-25",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798433737560,
+  "fetchedAt": 1798433879253,
   "quotes": {
    "items": [
     {
@@ -108,9 +108,9 @@
      "name": "韩国KOSPI",
      "kind": "idx",
      "unit": "",
-     "price": 5165.51,
+     "price": 5165.44,
      "chgPct": -1.54,
-     "asof": "2026-12-28 04:35"
+     "asof": "2026-12-28 04:37"
     },
     {
      "code": "^SOX",
@@ -126,9 +126,9 @@
      "name": "日经225",
      "kind": "idx",
      "unit": "",
-     "price": 60026.26,
+     "price": 60030.35,
      "chgPct": -0.36,
-     "asof": "2026-12-28 04:40"
+     "asof": "2026-12-28 04:42"
     },
     {
      "code": "^HSI",
@@ -181,35 +181,35 @@
      "kind": "idx",
      "unit": "",
      "price": 106.3,
-     "chgPct": 0.22,
-     "asof": "2026-12-28 04:45"
+     "chgPct": 0.23,
+     "asof": "2026-12-28 04:47"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3624.2,
-     "chgPct": -0.62,
-     "asof": "2026-12-28 04:45"
+     "price": 3622.7,
+     "chgPct": -0.66,
+     "asof": "2026-12-28 04:47"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 81.03,
-     "chgPct": 0.12,
-     "asof": "2026-12-28 04:45"
+     "price": 81.01,
+     "chgPct": 0.1,
+     "asof": "2026-12-28 04:47"
     },
     {
      "code": "HG=F",
      "name": "COMEX铜",
      "kind": "fut",
      "unit": "usd",
-     "price": 5.49,
-     "chgPct": -0.51,
-     "asof": "2026-12-28 04:45"
+     "price": 5.48,
+     "chgPct": -0.54,
+     "asof": "2026-12-28 04:47"
     },
     {
      "code": "^TNX",
@@ -231,7 +231,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798433739745
+   "fetchedAt": 1798433880535
   },
   "fred": {
    "items": [
@@ -604,9 +604,9 @@
     "code": "^N225",
     "name": "日经225",
     "kind": "idx",
-    "price": 60026.26,
+    "price": 60030.35,
     "chgPct": -0.36,
-    "asof": "2026-12-28 04:40",
+    "asof": "2026-12-28 04:42",
     "src": "yahoo"
    },
    {
@@ -631,9 +631,9 @@
     "code": "^KS11",
     "name": "韩国KOSPI",
     "kind": "idx",
-    "price": 5165.51,
+    "price": 5165.44,
     "chgPct": -1.54,
-    "asof": "2026-12-28 04:35",
+    "asof": "2026-12-28 04:37",
     "src": "yahoo"
    },
    {
@@ -686,26 +686,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798433750922
+  "fetchedAt": 1798433892560
  },
  "commodity": {
   "OIL": {
-   "price": 88.192,
+   "price": 88.273,
    "prev": 88.22,
-   "chgPct": -0.03,
-   "time": "12:55:18"
+   "chgPct": 0.06,
+   "time": "12:58:07"
   },
   "CL": {
-   "price": 80.966,
+   "price": 81.065,
    "prev": 80.93,
-   "chgPct": 0.04,
-   "time": "12:55:48"
+   "chgPct": 0.17,
+   "time": "12:58:07"
   },
   "XAU": {
-   "price": 3613.62,
+   "price": 3615.69,
    "prev": 3636.76,
-   "chgPct": -0.64,
-   "time": "12:55:00"
+   "chgPct": -0.58,
+   "time": "12:58:00"
   }
  },
  "engine": {
@@ -822,7 +822,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-28T12:55:55.503022+08:00",
+   "checkedAt": "2026-12-28T12:58:17.614994+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -981,7 +981,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-24",
-  "builtAt": "2026-12-28 12:55:57"
+  "builtAt": "2026-12-28 12:58:19"
  },
  "freshness": {
   "builtAt": "2026-12-28 12:49:13",
