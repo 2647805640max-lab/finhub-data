@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 09:18:59",
- "ts": 1798507139963,
+ "generatedAt": "2026-12-29 09:21:52",
+ "ts": 1798507312240,
  "overseas": {
   "fetchedAt": 1798505586192,
   "quotes": {
@@ -581,7 +581,7 @@
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-29 09:16:41",
+  "builtAt": "2026-12-29 09:19:43",
   "inSession": true,
   "items": [
    {
@@ -615,7 +615,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-29 09:15",
+    "asof": "2026-12-29 09:18",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -628,7 +628,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-29 09:15",
+    "asof": "2026-12-29 09:18",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 40,
@@ -719,7 +719,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-29 09:15",
+    "asof": "2026-12-29 09:18",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -1254,12 +1254,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-29 09:19:28"
+  "checkedAt": "2026-12-29 09:22:20"
  },
  "runtime": {
   "source": "local-fallback",
   "degraded": true,
   "reason": "vps_unavailable",
-  "observedAt": "2026-12-29 09:19:28"
+  "observedAt": "2026-12-29 09:22:20"
  }
 }
