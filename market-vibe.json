@@ -1,33 +1,11 @@
 {
   "schema": "market-vibe/v1",
-  "generatedAt": "2026-12-30 06:32:22",
+  "generatedAt": "2026-12-30 07:05:31",
   "producer": "tools/export-market-vibe.py",
   "source": "新浪日 K（CN_MarketData.getKLineData, scale=240, 140 根）；指数不复权",
   "caliber": "收盘口径；非交易时段最后一条 K 线即最近交易日",
   "asOf": "2026-12-29",
   "indices": [
-    {
-      "code": "sh000300",
-      "name": "沪深300",
-      "asOf": "2026-12-29",
-      "close": 3912.01,
-      "prevClose": 3899.96,
-      "chgPct": 0.31,
-      "ret5Pct": -1.13,
-      "ret20Pct": -4.17,
-      "ret60Pct": -9.97,
-      "dd60Pct": -10.23,
-      "high60": 4357.62,
-      "distFromHigh60Pct": -10.23,
-      "ma20": 3981.9,
-      "ma60": 4049.86,
-      "aboveMa20": false,
-      "aboveMa60": false,
-      "state": "中期空头排列",
-      "hint": "中期空头排列，60 日回撤 -10.2%",
-      "volRatio20": 0.93,
-      "bars": 140
-    },
     {
       "code": "sh000001",
       "name": "上证指数",
@@ -95,17 +73,23 @@
       "bars": 140
     }
   ],
-  "missing": [],
+  "missing": [
+    {
+      "code": "sh000300",
+      "name": "沪深300",
+      "error": "RuntimeError: 空响应"
+    }
+  ],
   "overall": {
     "state": "全线上涨",
     "asOf": "2026-12-29",
-    "upCount": 4,
+    "upCount": 3,
     "downCount": 0,
     "violent": [],
     "deepDrawdown": [
       "创业板指"
     ],
-    "hint": "全线上涨（4/4 上涨）；仍处深跌区间：创业板指。"
+    "hint": "全线上涨（3/3 上涨）；仍处深跌区间：创业板指。"
   },
   "rules": [
     "R1 |单日涨跌| ≥ 3% → 当日剧烈",
