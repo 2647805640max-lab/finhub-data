@@ -492,16 +492,16 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2026-12-30 16:46:17",
+  "builtAt": "2026-12-30 17:17:35",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 21,
+   "newItems": 27,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 256,
+   "recent": 250,
    "clusters": [
     {
      "keyword": "上海",
@@ -522,48 +522,21 @@
      ]
     },
     {
-     "keyword": "长方榕",
-     "n": 4,
-     "sample": [
-      "中兴通讯董事长方榕：一轮深刻的产业重塑正在展开",
-      "中兴通讯董事长方榕：2026年经营规模稳步攀升",
-      "中兴通讯董事长方榕：牢牢掌握6G等方向未来竞争主动权"
-     ]
-    },
-    {
-     "keyword": "中兴通讯董事",
-     "n": 4,
-     "sample": [
-      "中兴通讯董事长方榕：一轮深刻的产业重塑正在展开",
-      "中兴通讯董事长方榕：2026年经营规模稳步攀升",
-      "中兴通讯董事长方榕：牢牢掌握6G等方向未来竞争主动权"
-     ]
-    },
-    {
-     "keyword": "国家能源局",
-     "n": 4,
-     "sample": [
-      "国家能源局：进一步推动抽水蓄能高质量发展",
-      "国家能源局：加快推动抽水蓄能与各类新型储能技术集成融合发展 支持探索建设抽水蓄能和新型储能一体化项目",
-      "国家能源局：力争到2030年额定水头以上机组发电稳定运行最低功率拓展至15%以下 调相深度提升至额定功率80%以"
-     ]
-    },
-    {
-     "keyword": "亿美元",
-     "n": 3,
-     "sample": [
-      "摩根士丹利：维持台积电“增持”评级 预计2027年资本开支飙至800亿至850亿美元",
-      "机构：工业需求稳定成长 预计2031年红外线感测市场规模将达21.97亿美元",
-      "国家外汇管理局：9月末我国银行业对外金融资产22484亿美元 对外净资产6838亿美元"
-     ]
-    },
-    {
      "keyword": "机构",
      "n": 3,
      "sample": [
       "机构：2035年全球物理AI设备出货量预计突破3500万台",
       "机构：《GTA6》累计销量达6540万份 创造57亿美元销售额",
       "机构：工业需求稳定成长 预计2031年红外线感测市场规模将达21.97亿美元"
+     ]
+    },
+    {
+     "keyword": "国家能源局",
+     "n": 3,
+     "sample": [
+      "国家能源局：加快推动抽水蓄能与各类新型储能技术集成融合发展 支持探索建设抽水蓄能和新型储能一体化项目",
+      "国家能源局：力争到2030年额定水头以上机组发电稳定运行最低功率拓展至15%以下 调相深度提升至额定功率80%以",
+      "国家能源局：到2030年全国抽水蓄能装机规模达到1.6亿千瓦左右 新一代抽水蓄能技术取得突破"
      ]
     },
     {
@@ -574,21 +547,39 @@
       "稀土概念盘中拉升，催化 板块行情，稀有金属ETF鹏华涨超2%",
       "反内卷与AI需求增长共振，催化板块行情，化工ETF鹏华涨超2%"
      ]
+    },
+    {
+     "keyword": "亿美元",
+     "n": 3,
+     "sample": [
+      "机构：工业需求稳定成长 预计2031年红外线感测市场规模将达21.97亿美元",
+      "国家外汇管理局：9月末我国银行业对外金融资产22484亿美元 对外净资产6838亿美元",
+      "国家外汇局：11月我国国际收支货物和服务贸易出口4752亿美元 顺差1052亿美元"
+     ]
+    },
+    {
+     "keyword": "七部门",
+     "n": 3,
+     "sample": [
+      "七部门：支持央国企、龙头企业牵头或参与设立产业发展基金 加大对产业链上下游优质创业项目和中小企业投资力度",
+      "七部门：支持大企业依法通过股权投资、战略入股等方式 与掌握关键核心技术、创新能力突出的优质中小企业建立资本纽带",
+      "七部门：鼓励开发和推广标准化、平台化、集成化的算力产品 降低中小企业数据、算力利用门槛"
+     ]
     }
    ]
   },
   "cards": [],
   "watchlist": [
    {
-    "event": "经济数据",
-    "confidence": "mid",
+    "event": "贸易管制",
+    "confidence": "high",
     "keywords": [
-     "gdp"
+     "关税"
     ],
     "clusterDocs": 0,
     "buckets": [
      "权益",
-     "债券"
+     "半导体"
     ],
     "type": "watch",
     "note": "单关键词或密度不足，只进观察清单"
@@ -601,7 +592,7 @@
     "reason": "已 193 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-22 16:00",
-    "ageHours": 192.8
+    "ageHours": 193.3
    },
    {
     "key": "chain",
@@ -609,14 +600,14 @@
     "reason": "已 721 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 720.8
+    "ageHours": 721.3
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2026-12-30 16:46:17",
+  "builtAt": "2026-12-30 17:17:35",
   "inSession": false,
   "items": [
    {
@@ -624,7 +615,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2026-12-30 16:41",
+    "asof": "2026-12-30 17:12",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 26,
@@ -638,7 +629,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-29 16:00",
-    "ageHours": 24.8,
+    "ageHours": 25.3,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -650,7 +641,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2026-12-30 16:45",
+    "asof": "2026-12-30 17:16",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -663,7 +654,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2026-12-30 16:45",
+    "asof": "2026-12-30 17:16",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -676,7 +667,7 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2026-12-30 16:41",
+    "asof": "2026-12-30 17:12",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -689,7 +680,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2026-12-30 16:41",
+    "asof": "2026-12-30 17:12",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -702,7 +693,7 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2026-12-30 16:42",
+    "asof": "2026-12-30 17:12",
     "ageHours": 0.1,
     "valid": true,
     "limitHours": 96,
@@ -716,7 +707,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2026-12-30 16:00",
-    "ageHours": 0.8,
+    "ageHours": 1.3,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -729,7 +720,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2026-12-30 16:00",
-    "ageHours": 0.8,
+    "ageHours": 1.3,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -742,7 +733,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-22 16:00",
-    "ageHours": 192.8,
+    "ageHours": 193.3,
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -754,7 +745,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2026-12-30 16:45",
+    "asof": "2026-12-30 17:16",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -768,7 +759,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 720.8,
+    "ageHours": 721.3,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -783,7 +774,7 @@
     "reason": "已 193 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-22 16:00",
-    "ageHours": 192.8
+    "ageHours": 193.3
    },
    {
     "key": "chain",
@@ -791,7 +782,7 @@
     "reason": "已 721 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 720.8
+    "ageHours": 721.3
    }
   ],
   "counts": {
@@ -1288,7 +1279,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-29",
-  "builtAt": "2026-12-30 17:12:20"
+  "builtAt": "2026-12-30 17:12:20",
+  "yields": {
+   "record": {
+    "value": 5.07,
+    "date": "2026-12-29",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.04,
+    "date": "2026-12-28",
+    "src": "FRED"
+   },
+   "deltaBp": 3.0,
+   "verdict": "日期不同（记录源 2026-12-29 / 校验源 2026-12-28），差值 +3bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1303,5 +1308,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2026-12-30 17:17:12"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 13.69,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 45.11,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-22",
+ "disciplineGeneratedAt": "2026-12-30T09:17:40.956Z"
 }
