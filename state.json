@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 20:23:21",
- "ts": 1798633401905,
+ "generatedAt": "2026-12-30 20:54:33",
+ "ts": 1798635273706,
  "overseas": {
-  "fetchedAt": 1798632844800,
+  "fetchedAt": 1798634667933,
   "quotes": {
    "items": [
     {
@@ -73,36 +73,36 @@
      "name": "VIX恐慌指数",
      "kind": "idx",
      "unit": "",
-     "price": 15.58,
-     "chgPct": 0.19,
-     "asof": "2026-12-30 11:59"
+     "price": 15.59,
+     "chgPct": 0.26,
+     "asof": "2026-12-30 12:29"
     },
     {
      "code": "DX-Y.NYB",
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.93,
+     "price": 106.92,
      "chgPct": 0.11,
-     "asof": "2026-12-30 12:04"
+     "asof": "2026-12-30 12:34"
     },
     {
      "code": "GC=F",
      "name": "COMEX黄金",
      "kind": "fut",
      "unit": "usd",
-     "price": 3547.2,
-     "chgPct": -0.48,
-     "asof": "2026-12-30 12:04"
+     "price": 3539.8,
+     "chgPct": -0.69,
+     "asof": "2026-12-30 12:34"
     },
     {
      "code": "CL=F",
      "name": "WTI原油",
      "kind": "fut",
      "unit": "usd",
-     "price": 76.67,
-     "chgPct": -2.86,
-     "asof": "2026-12-30 12:04"
+     "price": 76.75,
+     "chgPct": -2.76,
+     "asof": "2026-12-30 12:34"
     },
     {
      "code": "HG=F",
@@ -110,8 +110,8 @@
      "kind": "fut",
      "unit": "usd",
      "price": 5.5,
-     "chgPct": 1.17,
-     "asof": "2026-12-30 12:03"
+     "chgPct": 1.21,
+     "asof": "2026-12-30 12:34"
     },
     {
      "code": "^TNX",
@@ -133,7 +133,7 @@
     }
    ],
    "errors": null,
-   "fetchedAt": 1798632846017
+   "fetchedAt": 1798634670176
   },
   "fred": {
    "items": [
@@ -862,7 +862,7 @@
     "amount": 47970590.0
    }
   ],
-  "fetchedAt": 1798632843572
+  "fetchedAt": 1798634665731
  },
  "bonds": {
   "asof": "2026-12-30",
@@ -887,22 +887,22 @@
  },
  "commodity": {
   "OIL": {
-   "price": 85.153,
+   "price": 85.144,
    "prev": 87.18,
-   "chgPct": -2.33,
-   "time": "20:14:16"
+   "chgPct": -2.34,
+   "time": "20:44:38"
   },
   "CL": {
-   "price": 76.852,
+   "price": 76.807,
    "prev": 78.93,
-   "chgPct": -2.63,
-   "time": "20:14:16"
+   "chgPct": -2.69,
+   "time": "20:44:38"
   },
   "XAU": {
-   "price": 3535.75,
+   "price": 3529.96,
    "prev": 3543.09,
-   "chgPct": -0.21,
-   "time": "20:14:00"
+   "chgPct": -0.37,
+   "time": "20:44:00"
   }
  },
  "engine": {
@@ -1018,7 +1018,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-30T20:14:22.402107+08:00",
+   "checkedAt": "2026-12-30T20:44:47.171826+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1139,7 +1139,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798632856540
+  "fetchedAt": 1798634681231
  },
  "causal": {
   "tier": "causal",
@@ -1273,21 +1273,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-29",
-  "builtAt": "2026-12-30 20:14:24",
-  "yields": {
-   "record": {
-    "value": 5.07,
-    "date": "2026-12-29",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 5.04,
-    "date": "2026-12-28",
-    "src": "FRED"
-   },
-   "deltaBp": 3.0,
-   "verdict": "日期不同（记录源 2026-12-29 / 校验源 2026-12-28），差值 +3bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-30 20:44:49"
  },
  "integrity": {
   "ok": true,
@@ -1295,34 +1281,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-30 20:23:45"
+  "checkedAt": "2026-12-30 20:54:58"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-30 20:23:45"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 13.69,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 45.11,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-30T12:24:15.790Z"
+  "observedAt": "2026-12-30 20:54:58"
+ }
 }
