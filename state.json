@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 08:18:31",
- "ts": 1798676311361,
+ "generatedAt": "2026-12-31 08:49:33",
+ "ts": 1798678173865,
  "overseas": {
-  "fetchedAt": 1798674719346,
+  "fetchedAt": 1798676539222,
   "quotes": {
    "items": [
     {
@@ -83,7 +83,7 @@
      "kind": "idx",
      "unit": "",
      "price": 106.98,
-     "chgPct": 0.16,
+     "chgPct": -0.02,
      "asof": "2026-12-30 23:04"
     },
     {
@@ -110,7 +110,7 @@
     "WTI原油:KeyError",
     "COMEX铜:KeyError"
    ],
-   "fetchedAt": 1798674720707
+   "fetchedAt": 1798676540816
   },
   "fred": {
    "items": [
@@ -837,7 +837,7 @@
     "amount": 47970590.0
    }
   ],
-  "fetchedAt": 1798674718182
+  "fetchedAt": 1798676538431
  },
  "bonds": {
   "asof": "2026-12-30",
@@ -868,16 +868,16 @@
    "time": "06:59:03"
   },
   "CL": {
-   "price": 77.342,
+   "price": 77.361,
    "prev": 76.36,
-   "chgPct": 1.29,
-   "time": "07:51:54"
+   "chgPct": 1.31,
+   "time": "08:22:24"
   },
   "XAU": {
-   "price": 3518.32,
+   "price": 3520.71,
    "prev": 3526.4,
-   "chgPct": -0.23,
-   "time": "07:52:00"
+   "chgPct": -0.16,
+   "time": "08:22:00"
   }
  },
  "engine": {
@@ -993,7 +993,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-31T07:52:15.210659+08:00",
+   "checkedAt": "2026-12-31T08:22:32.690796+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -1114,7 +1114,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798674729440
+  "fetchedAt": 1798676548052
  },
  "causal": {
   "tier": "causal",
@@ -1248,21 +1248,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-30",
-  "builtAt": "2026-12-31 07:52:17",
-  "yields": {
-   "record": {
-    "value": 5.06,
-    "date": "2026-12-30",
-    "src": "东财 datacenter"
-   },
-   "check": {
-    "value": 5.07,
-    "date": "2026-12-29",
-    "src": "FRED"
-   },
-   "deltaBp": -1.0,
-   "verdict": "日期不同（记录源 2026-12-30 / 校验源 2026-12-29），差值 -1bp 属 T+1 差异，不视为矛盾"
-  }
+  "builtAt": "2026-12-31 08:22:35"
  },
  "integrity": {
   "ok": true,
@@ -1270,34 +1256,12 @@
   "errored": [],
   "empty": [],
   "softMissing": [],
-  "checkedAt": "2026-12-31 08:19:00"
+  "checkedAt": "2026-12-31 08:49:54"
  },
  "runtime": {
   "source": "local",
   "degraded": false,
   "reason": null,
-  "observedAt": "2026-12-31 08:19:00"
- },
- "discipline": {
-  "status": "NON_COMPLIANT",
-  "strictRiskPct": 13.69,
-  "strictRiskCapPct": 15,
-  "targetStrictRiskPct": 15,
-  "goldPct": 45.11,
-  "goldAlertPct": 30,
-  "goldMaxPct": 35,
-  "thesisGate": "valid",
-  "breaches": [
-   "G1_GOLD_CONCENTRATION"
-  ]
- },
- "externalSignal": {
-  "marketAction": "WAIT",
-  "addRiskAllowed": false,
-  "marketRegime": "external-caution",
-  "confidence": "observed"
- },
- "combined": "REBALANCE_DOWN",
- "disciplineAsOf": "2026-12-22",
- "disciplineGeneratedAt": "2026-12-31T00:19:20.195Z"
+  "observedAt": "2026-12-31 08:49:54"
+ }
 }
