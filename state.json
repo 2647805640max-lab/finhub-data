@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 12:17:30",
- "ts": 1798690650471,
+ "generatedAt": "2026-12-31 12:19:54",
+ "ts": 1798690794064,
  "source": "vps",
  "tunnelUrl": "https://post-demonstration-accidents-loading.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 31919898.0
    }
   ],
-  "fetchedAt": 1798690651305
+  "fetchedAt": 1798690794883
  },
  "bonds": {
   "asof": "2026-12-30",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798690653620,
+  "fetchedAt": 1798690795851,
   "quotes": {
    "items": [
     {
@@ -137,7 +137,7 @@
      "unit": "",
      "price": 22713.64,
      "chgPct": -0.04,
-     "asof": "2026-12-31 04:02"
+     "asof": "2026-12-31 04:04"
     },
     {
      "code": "^DJI",
@@ -180,9 +180,9 @@
      "name": "美元指数",
      "kind": "idx",
      "unit": "",
-     "price": 106.99,
-     "chgPct": -0.01,
-     "asof": "2026-12-31 04:07"
+     "price": 107.0,
+     "chgPct": 0.0,
+     "asof": "2026-12-31 04:09"
     },
     {
      "code": "^TNX",
@@ -208,7 +208,7 @@
     "WTI原油:KeyError",
     "COMEX铜:KeyError"
    ],
-   "fetchedAt": 1798690655043
+   "fetchedAt": 1798690797173
   },
   "fred": {
    "items": [
@@ -592,7 +592,7 @@
     "kind": "idx",
     "price": 22713.64,
     "chgPct": -0.04,
-    "asof": "2026-12-31 04:02",
+    "asof": "2026-12-31 04:04",
     "src": "yahoo"
    },
    {
@@ -663,26 +663,26 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798690666243
+  "fetchedAt": 1798690810387
  },
  "commodity": {
   "OIL": {
-   "price": 87.45,
+   "price": 87.441,
    "prev": 84.32,
-   "chgPct": 3.71,
-   "time": "12:17:40"
+   "chgPct": 3.7,
+   "time": "12:20:08"
   },
   "CL": {
-   "price": 79.303,
+   "price": 79.293,
    "prev": 76.36,
-   "chgPct": 3.85,
-   "time": "12:17:44"
+   "chgPct": 3.84,
+   "time": "12:20:08"
   },
   "XAU": {
-   "price": 3573.58,
+   "price": 3573.34,
    "prev": 3526.4,
-   "chgPct": 1.34,
-   "time": "12:17:00"
+   "chgPct": 1.33,
+   "time": "12:20:00"
   }
  },
  "engine": {
@@ -798,7 +798,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2026-12-31T12:17:51.142943+08:00",
+   "checkedAt": "2026-12-31T12:20:14.890955+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -954,7 +954,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-30",
-  "builtAt": "2026-12-31 12:17:54"
+  "builtAt": "2026-12-31 12:20:17"
  },
  "freshness": {
   "builtAt": "2026-12-31 12:13:43",
