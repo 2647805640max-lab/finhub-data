@@ -1,242 +1,1308 @@
 {
-  "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2027-01-01 12:31:51",
-  "ts": 1798777911741,
-  "producer": "investment-os/tools/export-state.py（本机降级产出）",
-  "runtime": {
-    "source": "local-degraded",
-    "degraded": true,
-    "degradedWhy": "本机契约缺 overseas/burst/causal/expanded/tunnelUrl 等字段源，与 VPS 链路状态无关",
-    "linkState": "vps-ok",
-    "linkProbe": [
-      "代理出网 HTTP 200 出口 104.223.115.5 (570ms)",
-      "SSH 104.223.115.5:22 可达 (164ms)"
-    ],
-    "linkProbedAt": "2027-01-01 12:31:51",
-    "reason": "VPS 链路实测可达（代理出网 + SSH 均通）；但该 state.json 仍由本机脚本产出，请确认 VPS 侧 run.py 是否已接管同一路径",
-    "observedAt": "2027-01-01 12:31:51",
-    "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
+ "generatedAt": "2027-01-01 12:48:41",
+ "ts": 1798778921570,
+ "overseas": {
+  "fetchedAt": 1798778870002,
+  "quotes": {
+   "items": [
+    {
+     "code": "^KS11",
+     "name": "韩国KOSPI",
+     "kind": "idx",
+     "unit": "",
+     "price": 5177.8,
+     "chgPct": -1.16,
+     "asof": "2026-12-30 11:05"
+    },
+    {
+     "code": "^SOX",
+     "name": "费城半导体",
+     "kind": "idx",
+     "unit": "",
+     "price": 9339.92,
+     "chgPct": -1.59,
+     "asof": "2026-12-31 22:15"
+    },
+    {
+     "code": "^N225",
+     "name": "日经225",
+     "kind": "idx",
+     "unit": "",
+     "price": 61060.46,
+     "chgPct": 0.5,
+     "asof": "2026-12-30 06:45"
+    },
+    {
+     "code": "^HSI",
+     "name": "恒生指数",
+     "kind": "idx",
+     "unit": "",
+     "price": 22773.48,
+     "chgPct": 0.22,
+     "asof": "2026-12-31 04:08"
+    },
+    {
+     "code": "^DJI",
+     "name": "道琼斯",
+     "kind": "idx",
+     "unit": "",
+     "price": 49520.8,
+     "chgPct": -0.88,
+     "asof": "2026-12-31 21:00"
+    },
+    {
+     "code": "^IXIC",
+     "name": "纳斯达克",
+     "kind": "idx",
+     "unit": "",
+     "price": 24493.17,
+     "chgPct": -0.96,
+     "asof": "2026-12-31 22:15"
+    },
+    {
+     "code": "^GSPC",
+     "name": "标普500",
+     "kind": "idx",
+     "unit": "",
+     "price": 7265.61,
+     "chgPct": -0.9,
+     "asof": "2026-12-31 21:30"
+    },
+    {
+     "code": "^VIX",
+     "name": "VIX恐慌指数",
+     "kind": "idx",
+     "unit": "",
+     "price": 17.69,
+     "chgPct": 5.17,
+     "asof": "2026-12-31 21:15"
+    },
+    {
+     "code": "DX-Y.NYB",
+     "name": "美元指数",
+     "kind": "idx",
+     "unit": "",
+     "price": 107.45,
+     "chgPct": 0.01,
+     "asof": "2026-12-31 23:00"
+    },
+    {
+     "code": "^TNX",
+     "name": "美10Y收益率",
+     "kind": "yld",
+     "unit": "%",
+     "price": 5.2,
+     "chgPct": 2.85,
+     "asof": "2026-12-31 19:59"
+    },
+    {
+     "code": "^TYX",
+     "name": "美30Y收益率",
+     "kind": "yld",
+     "unit": "%",
+     "price": 5.58,
+     "chgPct": 2.01,
+     "asof": "2026-12-31 19:59"
+    }
+   ],
+   "errors": [
+    "COMEX黄金:KeyError",
+    "WTI原油:KeyError",
+    "COMEX铜:KeyError"
+   ],
+   "fetchedAt": 1798778871376
   },
-  "degradedFields": [
-    "engine.scores/votes/mainStage",
-    "overseas",
-    "burst",
-    "causal",
-    "expanded",
-    "externalSignal(部分)",
-    "tunnelUrl"
+  "fred": {
+   "items": [
+    {
+     "id": "DGS10",
+     "name": "美10Y国债",
+     "unit": "%",
+     "value": 5.06,
+     "chg": -0.01,
+     "asof": "2026-12-30"
+    },
+    {
+     "id": "DGS30",
+     "name": "美30Y国债",
+     "unit": "%",
+     "value": 5.47,
+     "chg": 0.01,
+     "asof": "2026-12-30"
+    },
+    {
+     "id": "DFII10",
+     "name": "美10Y实际利率",
+     "unit": "%",
+     "value": 2.9,
+     "chg": 0.01,
+     "asof": "2026-12-30"
+    },
+    {
+     "id": "T10YIE",
+     "name": "美10Y通胀预期",
+     "unit": "%",
+     "value": 2.2,
+     "chg": 0.04,
+     "asof": "2026-12-31"
+    }
+   ],
+   "errors": null
+  },
+  "fedChanges": [
+   {
+    "effective": "2003-06-25",
+    "bp": -25,
+    "level": "1.00"
+   },
+   {
+    "effective": "2004-06-30",
+    "bp": 25,
+    "level": "1.25"
+   },
+   {
+    "effective": "2004-08-10",
+    "bp": 25,
+    "level": "1.50"
+   },
+   {
+    "effective": "2004-09-21",
+    "bp": 25,
+    "level": "1.75"
+   },
+   {
+    "effective": "2004-11-10",
+    "bp": 25,
+    "level": "2.00"
+   },
+   {
+    "effective": "2004-12-14",
+    "bp": 25,
+    "level": "2.25"
+   },
+   {
+    "effective": "2005-02-02",
+    "bp": 25,
+    "level": "2.50"
+   },
+   {
+    "effective": "2005-03-22",
+    "bp": 25,
+    "level": "2.75"
+   },
+   {
+    "effective": "2005-05-03",
+    "bp": 25,
+    "level": "3.00"
+   },
+   {
+    "effective": "2005-06-30",
+    "bp": 25,
+    "level": "3.25"
+   },
+   {
+    "effective": "2005-08-09",
+    "bp": 25,
+    "level": "3.50"
+   },
+   {
+    "effective": "2005-09-20",
+    "bp": 25,
+    "level": "3.75"
+   },
+   {
+    "effective": "2005-11-01",
+    "bp": 25,
+    "level": "4.00"
+   },
+   {
+    "effective": "2005-12-13",
+    "bp": 25,
+    "level": "4.25"
+   },
+   {
+    "effective": "2006-01-31",
+    "bp": 25,
+    "level": "4.50"
+   },
+   {
+    "effective": "2006-03-28",
+    "bp": 25,
+    "level": "4.75"
+   },
+   {
+    "effective": "2006-05-10",
+    "bp": 25,
+    "level": "5.00"
+   },
+   {
+    "effective": "2006-06-29",
+    "bp": 25,
+    "level": "5.25"
+   },
+   {
+    "effective": "2007-09-18",
+    "bp": -50,
+    "level": "4.75"
+   },
+   {
+    "effective": "2007-10-31",
+    "bp": -25,
+    "level": "4.50"
+   },
+   {
+    "effective": "2007-12-11",
+    "bp": -25,
+    "level": "4.25"
+   },
+   {
+    "effective": "2008-01-22",
+    "bp": -75,
+    "level": "3.50"
+   },
+   {
+    "effective": "2008-01-30",
+    "bp": -50,
+    "level": "3.00"
+   },
+   {
+    "effective": "2008-03-18",
+    "bp": -75,
+    "level": "2.25"
+   },
+   {
+    "effective": "2008-04-30",
+    "bp": -25,
+    "level": "2.00"
+   },
+   {
+    "effective": "2008-10-08",
+    "bp": -50,
+    "level": "1.50"
+   },
+   {
+    "effective": "2008-10-29",
+    "bp": -50,
+    "level": "1.00"
+   },
+   {
+    "effective": "2015-12-17",
+    "bp": 25,
+    "level": "0.25-0.50"
+   },
+   {
+    "effective": "2016-12-15",
+    "bp": 25,
+    "level": "0.50-0.75"
+   },
+   {
+    "effective": "2017-03-16",
+    "bp": 25,
+    "level": "0.75-1.00"
+   },
+   {
+    "effective": "2017-06-15",
+    "bp": 25,
+    "level": "1.00-1.25"
+   },
+   {
+    "effective": "2017-12-14",
+    "bp": 25,
+    "level": "1.25-1.50"
+   },
+   {
+    "effective": "2018-03-22",
+    "bp": 25,
+    "level": "1.50-1.75"
+   },
+   {
+    "effective": "2018-06-14",
+    "bp": 25,
+    "level": "1.75-2.00"
+   },
+   {
+    "effective": "2018-09-27",
+    "bp": 25,
+    "level": "2.00-2.25"
+   },
+   {
+    "effective": "2018-12-20",
+    "bp": 25,
+    "level": "2.25-2.50"
+   },
+   {
+    "effective": "2019-08-01",
+    "bp": -25,
+    "level": "2.00-2.25"
+   },
+   {
+    "effective": "2019-09-19",
+    "bp": -25,
+    "level": "1.75-2.00"
+   },
+   {
+    "effective": "2019-10-31",
+    "bp": -25,
+    "level": "1.50-1.75"
+   },
+   {
+    "effective": "2020-03-16",
+    "bp": -100,
+    "level": "0-0.25"
+   },
+   {
+    "effective": "2022-03-17",
+    "bp": 25,
+    "level": "0.25-0.50"
+   },
+   {
+    "effective": "2022-05-05",
+    "bp": 50,
+    "level": "0.75-1.00"
+   },
+   {
+    "effective": "2022-06-16",
+    "bp": 75,
+    "level": "1.50-1.75"
+   },
+   {
+    "effective": "2022-07-28",
+    "bp": 75,
+    "level": "2.25-2.50"
+   },
+   {
+    "effective": "2022-09-22",
+    "bp": 75,
+    "level": "3.00-3.25"
+   },
+   {
+    "effective": "2022-11-03",
+    "bp": 75,
+    "level": "3.75-4.00"
+   },
+   {
+    "effective": "2022-12-15",
+    "bp": 50,
+    "level": "4.25-4.50"
+   },
+   {
+    "effective": "2023-02-02",
+    "bp": 25,
+    "level": "4.50-4.75"
+   },
+   {
+    "effective": "2023-03-23",
+    "bp": 25,
+    "level": "4.75-5.00"
+   },
+   {
+    "effective": "2023-05-04",
+    "bp": 25,
+    "level": "5.00-5.25"
+   },
+   {
+    "effective": "2023-07-27",
+    "bp": 25,
+    "level": "5.25-5.50"
+   },
+   {
+    "effective": "2024-09-19",
+    "bp": -50,
+    "level": "4.75-5.00"
+   },
+   {
+    "effective": "2024-11-08",
+    "bp": -25,
+    "level": "4.50-4.75"
+   },
+   {
+    "effective": "2024-12-19",
+    "bp": -25,
+    "level": "4.25-4.50"
+   },
+   {
+    "effective": "2025-09-18",
+    "bp": -25,
+    "level": "4.00-4.25"
+   },
+   {
+    "effective": "2025-10-30",
+    "bp": -25,
+    "level": "3.75-4.00"
+   },
+   {
+    "effective": "2025-12-11",
+    "bp": -25,
+    "level": "3.50-3.75"
+   },
+   {
+    "effective": "2026-09-17",
+    "bp": 25,
+    "level": "3.75-4.00"
+   },
+   {
+    "effective": "2026-12-10",
+    "bp": 25,
+    "level": "4.00-4.25"
+   }
   ],
-  "provenance": {
-    "market": {
-      "file": "contracts/market-live.json",
-      "asOf": "2027-01-01 12:30:46"
-    },
-    "bonds": {
-      "file": "contracts/factors-live.json",
-      "asOf": "2027-01-01 12:25:00"
-    },
-    "commodity": {
-      "file": "contracts/market-live.json",
-      "asOf": "2027-01-01 12:30:46"
-    },
-    "discipline": {
-      "file": "contracts/board.json",
-      "asOf": "2027-01-01 12:31:38"
-    },
-    "engine": {
-      "file": "contracts/board.json（仅 action）",
-      "asOf": "2027-01-01 12:31:38"
-    }
+  "fedMeetings": {
+   "2026": [
+    "January",
+    "March",
+    "April",
+    "June",
+    "July",
+    "September"
+   ],
+   "2027": [
+    "January",
+    "March",
+    "April",
+    "June",
+    "July",
+    "September",
+    "October",
+    "November"
+   ]
   },
-  "market": {
-    "indices": [
-      {
-        "code": "sh000300",
-        "name": "沪深300",
-        "price": 3985.8,
-        "chg": 35.28,
-        "chgPct": 0.89,
-        "asOf": "2026-12-31 16:14:09",
-        "note": "本机 market-live.json（腾讯指数源）"
-      },
-      {
-        "code": "sz399001",
-        "name": "深证成指",
-        "price": 10497.77,
-        "chg": 173.59,
-        "chgPct": 1.68,
-        "asOf": "2026-12-31 16:14:48",
-        "note": "本机 market-live.json（腾讯指数源）"
-      },
-      {
-        "code": "sz399006",
-        "name": "创业板指",
-        "price": 2227.2,
-        "chg": 31.86,
-        "chgPct": 1.45,
-        "asOf": "2026-12-31 16:14:03",
-        "note": "本机 market-live.json（腾讯指数源）"
-      },
-      {
-        "code": "sh000001",
-        "name": "上证指数",
-        "price": 3610.97,
-        "chg": 27.4,
-        "chgPct": 0.76,
-        "asOf": "2026-12-31 16:14:27",
-        "note": "本机 market-live.json（腾讯指数源）"
-      }
+  "errors": null
+ },
+ "burst": {
+  "builtAt": "2027-01-01 04:18:21",
+  "poll": {
+   "ok": true,
+   "cached": false,
+   "newItems": 15,
+   "error": null
+  },
+  "cluster": {
+   "windowHours": 6,
+   "recent": 193,
+   "clusters": [
+    {
+     "keyword": "美股三大指数",
+     "n": 6,
+     "sample": [
+      "美股三大指数集体下跌 加密货币概念股走高 航空股走低",
+      "美股三大指数集体下跌 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨"
+     ]
+    },
+    {
+     "keyword": "集体下跌",
+     "n": 4,
+     "sample": [
+      "美股三大指数集体下跌 加密货币概念股走高 航空股走低",
+      "美股三大指数集体下跌 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨"
+     ]
+    },
+    {
+     "keyword": "年期国债收益",
+     "n": 4,
+     "sample": [
+      "美国10年期国债收益率升至5.175%",
+      "美国5年期和7年期国债收益率日内上涨10个基点",
+      "美国2年期国债收益率日内上涨10个基点 至4.95%"
+     ]
+    },
+    {
+     "keyword": "股走高",
+     "n": 3,
+     "sample": [
+      "美股三大指数集体下跌 加密货币概念股走高 航空股走低",
+      "美股三大指数集体下跌 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨"
+     ]
+    },
+    {
+     "keyword": "加密货币概念",
+     "n": 3,
+     "sample": [
+      "美股三大指数集体下跌 加密货币概念股走高 航空股走低",
+      "美股三大指数集体下跌 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨"
+     ]
+    },
+    {
+     "keyword": "个基点",
+     "n": 3,
+     "sample": [
+      "美国5年期和7年期国债收益率日内上涨10个基点",
+      "美国2年期国债收益率日内上涨10个基点 至4.95%",
+      "美国五年期国债收益率涨15个基点 刷新日高至5.04%"
+     ]
+    },
+    {
+     "keyword": "国际油价大涨",
+     "n": 3,
+     "sample": [
+      "美股三大指数集体下跌 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
+      "美股三大指数集体下跌 纳指跌超1% 国际油价大涨"
+     ]
+    },
+    {
+     "keyword": "前值",
+     "n": 3,
+     "sample": [
+      "美国上周30年期按揭贷款/抵押贷款利率报7.25% 前值7.21%",
+      "据美国联邦住宅贷款抵押公司房地美，美国上周30年期固定利率抵押贷款平均利率为7.25%，前值7.21%",
+      "美国至12月30日当周外国央行持有美国国债减少19.79亿美元 前值50.86亿美元"
+     ]
+    }
+   ]
+  },
+  "cards": [],
+  "watchlist": [
+   {
+    "event": "地缘冲突",
+    "confidence": "mid",
+    "keywords": [
+     "战争"
     ],
-    "asOf": "2027-01-01 12:30:46"
+    "clusterDocs": 0,
+    "buckets": [
+     "黄金",
+     "原油"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
+   },
+   {
+    "event": "信用事件",
+    "confidence": "high",
+    "keywords": [
+     "调查"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
+     "权益"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
+   },
+   {
+    "event": "异动行情",
+    "confidence": "mid",
+    "keywords": [
+     "暴跌"
+    ],
+    "clusterDocs": 0,
+    "buckets": [
+     "权益"
+    ],
+    "type": "watch",
+    "note": "单关键词或密度不足，只进观察清单"
+   }
+  ],
+  "gaps": [
+   {
+    "key": "holdings",
+    "name": "持仓快照",
+    "reason": "已 228 小时未更新（阈值 168h）",
+    "hard": false,
+    "asof": "2026-12-22 16:00",
+    "ageHours": 228.3
+   },
+   {
+    "key": "chain",
+    "name": "链式推演",
+    "reason": "已 756 小时未更新（阈值 96h）",
+    "hard": false,
+    "asof": "2026-11-30 16:00",
+    "ageHours": 756.3
+   }
+  ],
+  "incomplete": false,
+  "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
+ },
+ "freshness": {
+  "builtAt": "2027-01-01 04:18:21",
+  "inSession": false,
+  "items": [
+   {
+    "key": "market",
+    "name": "A股四大指数",
+    "tier": "quote",
+    "source": "新浪实时（本机）/ VPS",
+    "asof": "2027-01-01 12:17",
+    "ageHours": -8.0,
+    "valid": true,
+    "limitHours": 26,
+    "invalidIf": "交易时段超过 30 分钟未更新；收盘后超过 26 小时（跨过一个交易日）",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "bonds",
+    "name": "中美国债收益率",
+    "tier": "daily",
+    "source": "东财 datacenter（收盘口径，唯一记录源）",
+    "asof": "2026-12-31 16:00",
+    "ageHours": 12.3,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "commodity",
+    "name": "商品盘中观测",
+    "tier": "quote",
+    "source": "新浪 hf_（非判定口径）",
+    "asof": "2027-01-01 04:17",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "engine",
+    "name": "投资引擎裁决",
+    "tier": "daily",
+    "source": "invest-engine core_engine_v1_1（收盘序列）",
+    "asof": "2027-01-01 04:17",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 40 小时未重跑（引擎按日线，盘中不重跑属正常）",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "expanded",
+    "name": "扩展指数/商品主力",
+    "tier": "quote",
+    "source": "VPS 海外层 / 新浪",
+    "asof": "2027-01-01 12:17",
+    "ageHours": -8.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "overseas",
+    "name": "海外宏观（VIX/美元/金/美债）",
+    "tier": "quote",
+    "source": "Yahoo + FRED（VPS 直连）",
+    "asof": "2027-01-01 12:17",
+    "ageHours": -8.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "causal",
+    "name": "因子推演（因果层 C1-C4）",
+    "tier": "daily",
+    "source": "macro_causal.build（东财+腾讯日线）",
+    "asof": "2027-01-01 12:17",
+    "ageHours": -8.0,
+    "valid": true,
+    "limitHours": 96,
+    "invalidIf": "超过 40 小时未重建",
+    "reason": null,
+    "hard": true
+   },
+   {
+    "key": "news",
+    "name": "每日新闻详读",
+    "tier": "daily",
+    "source": "~/projects/daily-news/digest_*.md",
+    "asof": "2027-01-01 16:00",
+    "ageHours": -11.7,
+    "valid": true,
+    "limitHours": 40,
+    "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "newsscore",
+    "name": "AI 新闻情绪分",
+    "tier": "daily",
+    "source": "DeepSeek 打分（按 digest 日期缓存）",
+    "asof": "2027-01-01 16:00",
+    "ageHours": -11.7,
+    "valid": true,
+    "limitHours": 40,
+    "invalidIf": "与 digest 不同日 / 打分报错",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "holdings",
+    "name": "持仓快照",
+    "tier": "manual",
+    "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
+    "asof": "2026-12-22 16:00",
+    "ageHours": 228.3,
+    "valid": false,
+    "limitHours": 168,
+    "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
+    "reason": "已 228 小时未更新（阈值 168h）",
+    "hard": false
+   },
+   {
+    "key": "alerts",
+    "name": "告警",
+    "tier": "quote",
+    "source": "finwatch alerts.json",
+    "asof": "2027-01-01 04:17",
+    "ageHours": 0.0,
+    "valid": true,
+    "limitHours": 168,
+    "invalidIf": "超过 7 天无数据",
+    "reason": null,
+    "hard": false
+   },
+   {
+    "key": "chain",
+    "name": "链式推演",
+    "tier": "daily",
+    "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
+    "asof": "2026-11-30 16:00",
+    "ageHours": 756.3,
+    "valid": false,
+    "limitHours": 96,
+    "invalidIf": "超过 96 小时未更新",
+    "reason": "已 756 小时未更新（阈值 96h）",
+    "hard": false
+   }
+  ],
+  "gaps": [
+   {
+    "key": "holdings",
+    "name": "持仓快照",
+    "reason": "已 228 小时未更新（阈值 168h）",
+    "hard": false,
+    "asof": "2026-12-22 16:00",
+    "ageHours": 228.3
+   },
+   {
+    "key": "chain",
+    "name": "链式推演",
+    "reason": "已 756 小时未更新（阈值 96h）",
+    "hard": false,
+    "asof": "2026-11-30 16:00",
+    "ageHours": 756.3
+   }
+  ],
+  "counts": {
+   "total": 12,
+   "valid": 10,
+   "invalid": 2,
+   "hardInvalid": 0
   },
-  "bonds": {
-    "F2": {
-      "value": 1.5641,
-      "prev": 1.5589,
-      "spread": null,
-      "date": "2026-12-31",
-      "source": "中债国债收益率曲线 10 年（经 factors-live.json）"
+  "incomplete": false,
+  "confidenceAdjust": "提示"
+ },
+ "tunnelUrl": "https://post-demonstration-accidents-loading.trycloudflare.com",
+ "market": {
+  "indices": [
+   {
+    "code": "sh000001",
+    "name": "上证指数",
+    "price": 3610.9718,
+    "chg": 27.4033,
+    "chgPct": 0.76
+   },
+   {
+    "code": "sh000300",
+    "name": "沪深300",
+    "price": 3985.7973,
+    "chg": 35.2772,
+    "chgPct": 0.89
+   },
+   {
+    "code": "sz399001",
+    "name": "深证成指",
+    "price": 10497.77,
+    "chg": 173.587,
+    "chgPct": 1.68
+   },
+   {
+    "code": "sz399006",
+    "name": "创业板指",
+    "price": 2227.2,
+    "chg": 31.864,
+    "chgPct": 1.45
+   }
+  ],
+  "watch": [
+   {
+    "code": "sh518880",
+    "name": "黄金ETF华安",
+    "price": 7.297,
+    "prev": 7.277,
+    "chgPct": 0.27,
+    "amount": 3958377261.0
+   },
+   {
+    "code": "sh512400",
+    "name": "有色ETF南方",
+    "price": 1.355,
+    "prev": 1.296,
+    "chgPct": 4.55,
+    "amount": 771990688.0
+   },
+   {
+    "code": "sh512480",
+    "name": "半导体ETF国联安",
+    "price": 0.735,
+    "prev": 0.725,
+    "chgPct": 1.38,
+    "amount": 735106551.0
+   },
+   {
+    "code": "sh515790",
+    "name": "光伏ETF",
+    "price": 0.61,
+    "prev": 0.599,
+    "chgPct": 1.84,
+    "amount": 112803009.0
+   },
+   {
+    "code": "sh516010",
+    "name": "游戏动漫ETF",
+    "price": 0.907,
+    "prev": 0.882,
+    "chgPct": 2.83,
+    "amount": 69474798.0
+   }
+  ],
+  "fetchedAt": 1798778869000
+ },
+ "bonds": {
+  "asof": "2026-12-31",
+  "F2": {
+   "value": 1.5641,
+   "prev": 1.5589,
+   "spread": 0.462,
+   "date": "2026-12-31"
+  },
+  "F3": {
+   "value": 5.59,
+   "prev": 5.47,
+   "us10y": 5.21,
+   "date": "2026-12-31"
+  },
+  "dates": {
+   "F2": "2026-12-31",
+   "F3": "2026-12-31",
+   "us10y": "2026-12-31",
+   "spread": "2026-12-31"
+  }
+ },
+ "commodity": {
+  "OIL": {
+   "price": 90.165,
+   "prev": 84.32,
+   "chgPct": 6.93,
+   "time": "03:59:59"
+  },
+  "CL": {
+   "price": 80.74,
+   "prev": 76.36,
+   "chgPct": 5.74,
+   "time": "05:59:58"
+  },
+  "XAU": {
+   "price": 3577.03,
+   "prev": 3526.4,
+   "chgPct": 1.44,
+   "time": "05:57:00"
+  }
+ },
+ "engine": {
+  "action": "WAIT",
+  "confidence": "—",
+  "scores": {
+   "opportunity": 18.8,
+   "risk": 28.8,
+   "diff": -10.0
+  },
+  "votes": {
+   "add": 0,
+   "run": 1,
+   "n": 4
+  },
+  "mainStage": "磨底",
+  "stageAgreement": 0.5,
+  "advice": "市场信号不清晰或优势不足；维持观察并等待下一次复核。",
+  "evidence": [
+   "[上证指数][机会10] 关口位置偏低：posInRange=17.6%（近B带）",
+   "[沪深300][机会35] O4 磨底右侧：阶段=磨底且收复ma20",
+   "[沪深300][机会35] 关口位置偏低：posInRange=7.5%（近B带）",
+   "[沪深300][机会35] 250日回撤 -21.22%，深度区机会溢价",
+   "[深证成指][机会15] 关口位置偏低：posInRange=6.6%（近B带）",
+   "[深证成指][机会15] 250日回撤 -35.88%，深度区机会溢价",
+   "[创业板指][机会15] 关口位置偏低：posInRange=2.0%（近B带）",
+   "[创业板指][机会15] 250日回撤 -49.06%，深度区机会溢价",
+   "[深证成指][风险40] X3 趋势破位：跌下ma20且空头排列+周能量low",
+   "[创业板指][风险75] X3 趋势破位：跌下ma20且空头排列+周能量low",
+   "[创业板指][风险75] X4 深度风险：250d回撤-49.06%仍单边下跌"
+  ],
+  "perIndex": [
+   {
+    "name": "上证指数",
+    "stage": "过渡/震荡",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    "F3": {
-      "value": 5.59,
-      "prev": null,
-      "us10y": null,
-      "date": "2026-12-31",
-      "source": "treasury_official"
+    "opp": 10.0,
+    "risk": 0.0,
+    "dd60": -5.32,
+    "posInRangePct": 17.6
+   },
+   {
+    "name": "沪深300",
+    "stage": "磨底",
+    "beat": "中性",
+    "energy": {
+     "D": "high",
+     "W": "low",
+     "M": "low"
     },
-    "_note": "F2/F3 的数据日期早于运行日是结构性的（中债收盘后才出、美债 15:30 ET 定价）"
-  },
-  "commodity": {
-    "OIL": {
-      "price": 90.165,
-      "prev": null,
-      "chgPct": null,
-      "time": "03:59:59",
-      "asOf": "2027-01-01 03:59:59",
-      "label": "布伦特原油",
-      "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
+    "opp": 35.0,
+    "risk": 0.0,
+    "dd60": -7.68,
+    "posInRangePct": 7.5
+   },
+   {
+    "name": "深证成指",
+    "stage": "磨底",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    "CL": {
-      "price": 80.74,
-      "prev": null,
-      "chgPct": null,
-      "time": "05:59:58",
-      "asOf": "2027-01-01 05:59:58",
-      "label": "纽约原油",
-      "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
+    "opp": 15.0,
+    "risk": 40.0,
+    "dd60": -16.96,
+    "posInRangePct": 6.6
+   },
+   {
+    "name": "创业板指",
+    "stage": "单边下跌",
+    "beat": "中性",
+    "energy": {
+     "D": "low",
+     "W": "low",
+     "M": "low"
     },
-    "XAU": {
-      "price": 3590.268,
-      "prev": null,
-      "chgPct": null,
-      "time": "05:59:58",
-      "asOf": "2027-01-01 05:59:58",
-      "label": "纽约黄金",
-      "note": "本机只取到最新价；昨收/涨跌未采集 → 置 null，不沿用旧值"
-    }
+    "opp": 15.0,
+    "risk": 75.0,
+    "dd60": -26.82,
+    "posInRangePct": 2.0
+   }
+  ],
+  "policy": {
+   "version": "personal_policy_v1",
+   "stable_target_total": 0.8,
+   "risk_target_total": 0.15,
+   "risk_max_total": 0.15,
+   "living_reserve_target_total": 0.05,
+   "drawdown_target": 0.05,
+   "drawdown_caution": 0.03,
+   "drawdown_high": 0.04,
+   "leverage_allowed": false,
+   "auto_live_trading": false,
+   "stocks_mode": "research_only"
   },
-  "discipline": {
-    "status": "COMPLIANT",
-    "strictRiskPct": 7.37,
-    "strictRiskCapPct": 15,
-    "targetStrictRiskPct": 15,
-    "authorityPct": 35.92,
-    "goldPct": 41.32,
-    "goldAlertPct": 30,
-    "goldMaxPct": 35,
-    "thesisGate": "valid",
-    "thesisNote": "2026-11-09 用户裁定「标为已处理」结案。前置事实：2026-10-31 T1 置 false（依据：10月 PMI 49.3% 破位、新订单 49.4%、建筑业新订单 40.0%，「主动补库未转收入」成立），对应减仓执行单 18,656.00 元。当前风险仓 9,436.59 元（10.71%），已低于目标 15%、处于无交易带 [8%,22%] 内，且在年风险预算 9,692 元以内——减仓动作已完成，无待执行事项。原 invalid 标志导致每次复检重复输出 REDUCE，属于已完结动作的噪音。结案条件：本标志仅表示「旧论点的对应动作已执行完毕」，不代表宏观改善；新证据（11 月 PMI，约 11-30）若再度恶化，将重新评估并置 false。",
-    "thesisUpdatedAt": 1794191096137,
-    "holdingsAsOf": "2026-12-22",
-    "holdingsAgeDays": 9.8,
-    "holdingsStale": true,
-    "positionBasis": "strict-risk-excl-gold-bond-cash-v4",
-    "crossCheck": {
-      "wealth": 118839.84,
-      "risky": 14904.68,
-      "gold": 49101.44,
-      "lowRisk": 54786.51,
-      "cash": 47.21,
-      "riskyPct": 12.54,
-      "goldPct": 41.32
-    },
-    "note": "仓位取 board.today.position（L1 真值）；crossCheck 用 finwatch 同一口径（strict-risk-excl-gold-bond-cash）从 holdings.json 自算，两者应一致，不一致就是上游口径出问题。"
+  "personalRiskCheck": {
+   "evaluated": false,
+   "status": "not_evaluated",
+   "note": "未提供 portfolio.json；当前仅为市场层信号。"
   },
-  "engine": {
-    "action": "ADD",
-    "confidence": null,
-    "scores": null,
-    "votes": null,
-    "mainStage": null,
-    "stageAgreement": null,
-    "source": "board.today.rebalance.action（本地降级：VPS 引擎分与投票未运行）"
-  },
-  "externalSignal": {
-    "marketAction": null,
-    "addRiskAllowed": null,
-    "marketRegime": null,
-    "confidence": null
-  },
-  "combined": "ADD",
-  "overseas": {
-    "ok": false,
-    "error": "本地降级：外盘情绪采集在 VPS 侧，未迁移",
-    "items": []
-  },
-  "burst": {
-    "ok": false,
-    "error": "本地降级：burst 未采集",
-    "recent": null
-  },
-  "causal": {
-    "tier": "unavailable",
-    "baseAction": null,
-    "finalAction": null,
-    "note": "本地降级：因果推演未运行"
-  },
-  "expanded": {
-    "items": [],
-    "note": "本地降级：扩展行情（港/美/汇）未采集"
-  },
-  "freshness": {
-    "builtAt": "2027-01-01 12:31:51",
-    "worst": "critical",
-    "staleCount": 1,
-    "items": [
-      {
-        "id": "market-live.json",
-        "label": "行情快照",
-        "asOf": "2027-01-01 12:30:46",
-        "ageDays": 0.0,
-        "maxAgeDays": 0.25,
-        "stale": false
-      },
-      {
-        "id": "factors-live.json",
-        "label": "三因子",
-        "asOf": "2027-01-01 12:25:00",
-        "ageDays": 0.0,
-        "maxAgeDays": 2.0,
-        "stale": false
-      },
-      {
-        "id": "board.json",
-        "label": "看板契约",
-        "asOf": "2027-01-01 12:31:38",
-        "ageDays": 0.0,
-        "maxAgeDays": 0.25,
-        "stale": false
-      },
-      {
-        "id": "holdings.json",
-        "label": "持仓快照",
-        "asOf": "2026-12-22 16:21:50",
-        "ageDays": 9.84,
-        "maxAgeDays": 1.5,
-        "stale": true
-      }
+  "marketAction": "WAIT",
+  "finalSuggestedAction": "WAIT",
+  "marketIntegrity": {
+   "schemaVersion": "1.0",
+   "status": "PASS",
+   "canRecommend": true,
+   "checkedAt": "2027-01-01T12:48:06.532970+08:00",
+   "policy": {
+    "maxMarketAgeDays": 4.0,
+    "requiredIndices": [
+     "sh000001",
+     "sh000300",
+     "sz399001",
+     "sz399006"
     ]
+   },
+   "checks": [
+    {
+     "id": "market",
+     "indices": 4,
+     "expectedIndices": 4,
+     "newestBar": "2026-12-31",
+     "maxAgeDays": 4.0
+    }
+   ],
+   "issues": [],
+   "message": "行情完整性通过"
   },
-  "tunnelUrl": null,
-  "holdingsIntegrityStatus": null
+  "actionScope": "market-only"
+ },
+ "expanded": {
+  "items": [
+   {
+    "code": "^SOX",
+    "name": "费城半导体",
+    "kind": "idx",
+    "price": 9339.92,
+    "chgPct": -1.59,
+    "asof": "2026-12-31 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^N225",
+    "name": "日经225",
+    "kind": "idx",
+    "price": 61060.46,
+    "chgPct": 0.5,
+    "asof": "2026-12-30 06:45",
+    "src": "yahoo"
+   },
+   {
+    "code": "^HSI",
+    "name": "恒生指数",
+    "kind": "idx",
+    "price": 22773.48,
+    "chgPct": 0.22,
+    "asof": "2026-12-31 04:08",
+    "src": "yahoo"
+   },
+   {
+    "code": "^DJI",
+    "name": "道琼斯",
+    "kind": "idx",
+    "price": 49520.8,
+    "chgPct": -0.88,
+    "asof": "2026-12-31 21:00",
+    "src": "yahoo"
+   },
+   {
+    "code": "^KS11",
+    "name": "韩国KOSPI",
+    "kind": "idx",
+    "price": 5177.8,
+    "chgPct": -1.16,
+    "asof": "2026-12-30 11:05",
+    "src": "yahoo"
+   },
+   {
+    "code": "^IXIC",
+    "name": "纳斯达克",
+    "kind": "idx",
+    "price": 24493.17,
+    "chgPct": -0.96,
+    "asof": "2026-12-31 22:15",
+    "src": "yahoo"
+   },
+   {
+    "code": "^GSPC",
+    "name": "标普500",
+    "kind": "idx",
+    "price": 7265.61,
+    "chgPct": -0.9,
+    "asof": "2026-12-31 21:30",
+    "src": "yahoo"
+   },
+   {
+    "code": "nf_LC0",
+    "name": "碳酸锂主连",
+    "kind": "fut",
+    "price": 86200.0,
+    "prev": 85660.0,
+    "chgPct": 0.63,
+    "asof": "2026-12-31",
+    "src": "sina"
+   },
+   {
+    "code": "nf_FG0",
+    "name": "玻璃主连",
+    "kind": "fut",
+    "price": 929.0,
+    "prev": 919.0,
+    "chgPct": 1.09,
+    "asof": "2026-12-31",
+    "src": "sina"
+   },
+   {
+    "code": "nf_M0",
+    "name": "豆粕主连",
+    "kind": "fut",
+    "price": 2884.0,
+    "prev": 2876.0,
+    "chgPct": 0.28,
+    "asof": "2026-12-31",
+    "src": "sina"
+   }
+  ],
+  "errors": null,
+  "fetchedAt": 1798778880689
+ },
+ "causal": {
+  "tier": "causal",
+  "baseAction": "WAIT",
+  "finalAction": "WAIT",
+  "confidence": "—",
+  "changed": false,
+  "growthVotes": 1,
+  "goldVote": 0,
+  "triggered": [
+   "C4"
+  ],
+  "notes": [],
+  "factors": [
+   {
+    "id": "C1",
+    "name": "国内流动性闸门（中国10Y）",
+    "read": "+1bp / 20交易日",
+    "asof": "2026-12-31",
+    "mechanism": "国债利率上行 = 银行间资金变贵、信用扩张受限 → 成长股贴现率抬升与新增资金同时收缩",
+    "target": "创业板 / 半导体 / 高估值成长",
+    "evidence": "历史上中国10Y 20日上行>15bp 共 198 次，其后20交易日创业板平均 -2.91%、胜率 37.9%",
+    "evidenceKey": "中10Y↑>15bp → 创业板",
+    "vote": 0,
+    "tier": "causal"
+   },
+   {
+    "id": "C2",
+    "name": "全球贴现率（美债10Y）",
+    "read": "+14bp / 20交易日",
+    "asof": "2026-12-31",
+    "mechanism": "美债长端是全球风险资产的定价锚：上行直接抬高长久期资产（半导体/成长）的折现率",
+    "target": "半导体 / 成长（对A股大盘无稳定方向，故不作用于指数）",
+    "evidence": "历史上美10Y 20日上行>15bp 共 534 次，其后20交易日半导体平均 -2.06%、胜率 50.2%",
+    "evidenceKey": "美10Y↑>15bp → 半导体",
+    "vote": 0,
+    "tier": "causal"
+   },
+   {
+    "id": "C3",
+    "name": "黄金持有成本（实际利率）",
+    "read": "美10Y +14bp，金价20日 -2.7%",
+    "asof": "2026-12-31",
+    "mechanism": "黄金不生息，持有它的代价就是实际利率；利率下行 = 持有成本下降（不是「降息就一定涨」，看的是利率方向与幅度）",
+    "target": "黄金ETF",
+    "evidence": "美10Y 20日下行>15bp 共 565 次，其后20交易日黄金平均 1.38%、胜率 65.7%；月频相关 -0.238（利率降月黄金均涨 2.04%）",
+    "evidenceKey": "美10Y↓>15bp → 黄金",
+    "vote": 0,
+    "tier": "causal",
+    "divergence": null
+   },
+   {
+    "id": "C4",
+    "name": "美联储议息事件",
+    "read": "最近决议 2026-12-09 +25bp，距今 23 天（窗口内）",
+    "asof": "2026-12-09",
+    "mechanism": "决议改变的是政策利率路径预期 → 美元与美债曲线 → 全球风险偏好与无息资产持有成本",
+    "target": "创业板（加息压制）/ 黄金（降息利多）",
+    "evidence": "2015-2025 加息 20 次后20交易日创业板平均 -2.44%、胜率 30.0%；降息 10 次后黄金平均 4.68%、胜率 80.0%",
+    "evidenceKey": "FOMC 加息 → 创业板 / 降息 → 黄金",
+    "vote": -1,
+    "tier": "causal",
+    "inWindow": true,
+    "src": "内置+Fed官网(30条新)",
+    "stale": false,
+    "staleNote": null
+   }
+  ],
+  "correlation": {
+   "score": -2.8,
+   "items": [
+    {
+     "name": "费城半导体",
+     "chgPct": -1.59,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "日经225",
+     "chgPct": 0.5,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "恒生指数",
+     "chgPct": 0.22,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "道琼斯",
+     "chgPct": -0.88,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "韩国KOSPI",
+     "chgPct": -1.16,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "纳斯达克",
+     "chgPct": -0.96,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "标普500",
+     "chgPct": -0.9,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "碳酸锂主连",
+     "chgPct": 0.63,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "玻璃主连",
+     "chgPct": 1.09,
+     "note": "情绪/联动，无稳定传导机制"
+    },
+    {
+     "name": "豆粕主连",
+     "chgPct": 0.28,
+     "note": "情绪/联动，无稳定传导机制"
+    }
+   ],
+   "tier": "correlation",
+   "note": "等权平均涨跌幅×10，压到±100；只用于描述风险偏好，不参与 ADD/TRIM/EXIT 判定"
+  },
+  "context": {
+   "us10Chg": 14.0,
+   "cn10Chg": 0.6,
+   "goldMom20": -2.69,
+   "growthMom20": -9.63
+  },
+  "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
+  "asof": "2026-12-31",
+  "builtAt": "2027-01-01 12:48:08"
+ },
+ "integrity": {
+  "ok": true,
+  "missing": [],
+  "errored": [],
+  "empty": [],
+  "softMissing": [],
+  "checkedAt": "2027-01-01 12:49:09"
+ },
+ "runtime": {
+  "source": "local",
+  "degraded": false,
+  "reason": null,
+  "observedAt": "2027-01-01 12:49:09"
+ }
 }
