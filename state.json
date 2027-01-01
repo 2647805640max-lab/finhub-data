@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 12:57:08",
- "ts": 1798779428080,
+ "generatedAt": "2027-01-01 12:59:24",
+ "ts": 1798779564266,
  "source": "vps",
  "tunnelUrl": "https://post-demonstration-accidents-loading.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 69474798.0
    }
   ],
-  "fetchedAt": 1798779428877
+  "fetchedAt": 1798779565070
  },
  "bonds": {
   "asof": "2026-12-31",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798779429721,
+  "fetchedAt": 1798779566173,
   "quotes": {
    "items": [
     {
@@ -144,9 +144,9 @@
      "name": "道琼斯",
      "kind": "idx",
      "unit": "",
-     "price": 49520.8,
+     "price": 49520.78,
      "chgPct": -0.88,
-     "asof": "2026-12-31 21:00"
+     "asof": "2026-12-31 21:30"
     },
     {
      "code": "^IXIC",
@@ -208,7 +208,7 @@
     "WTI原油:KeyError",
     "COMEX铜:KeyError"
    ],
-   "fetchedAt": 1798779431116
+   "fetchedAt": 1798779567480
   },
   "fred": {
    "items": [
@@ -599,9 +599,9 @@
     "code": "^DJI",
     "name": "道琼斯",
     "kind": "idx",
-    "price": 49520.8,
+    "price": 49520.78,
     "chgPct": -0.88,
-    "asof": "2026-12-31 21:00",
+    "asof": "2026-12-31 21:30",
     "src": "yahoo"
    },
    {
@@ -663,7 +663,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798779437098
+  "fetchedAt": 1798779579448
  },
  "commodity": {
   "OIL": {
@@ -796,7 +796,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2027-01-01T12:57:21.753822+08:00",
+   "checkedAt": "2027-01-01T12:59:43.901268+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -952,7 +952,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-31",
-  "builtAt": "2027-01-01 12:57:24"
+  "builtAt": "2027-01-01 12:59:47"
  },
  "freshness": {
   "builtAt": "2027-01-01 12:49:23",
