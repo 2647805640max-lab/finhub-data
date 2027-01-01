@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 13:01:47",
- "ts": 1798779707130,
+ "generatedAt": "2027-01-01 13:04:07",
+ "ts": 1798779847612,
  "source": "vps",
  "tunnelUrl": "https://post-demonstration-accidents-loading.trycloudflare.com",
  "market": {
@@ -76,7 +76,7 @@
     "amount": 69474798.0
    }
   ],
-  "fetchedAt": 1798779708926
+  "fetchedAt": 1798779848415
  },
  "bonds": {
   "asof": "2026-12-31",
@@ -100,7 +100,7 @@
   }
  },
  "overseas": {
-  "fetchedAt": 1798779709741,
+  "fetchedAt": 1798779849188,
   "quotes": {
    "items": [
     {
@@ -208,7 +208,7 @@
     "WTI原油:KeyError",
     "COMEX铜:KeyError"
    ],
-   "fetchedAt": 1798779711079
+   "fetchedAt": 1798779850488
   },
   "fred": {
    "items": [
@@ -663,7 +663,7 @@
    }
   ],
   "errors": null,
-  "fetchedAt": 1798779720161
+  "fetchedAt": 1798779859577
  },
  "commodity": {
   "OIL": {
@@ -796,7 +796,7 @@
    "schemaVersion": "1.0",
    "status": "PASS",
    "canRecommend": true,
-   "checkedAt": "2027-01-01T13:02:05.071498+08:00",
+   "checkedAt": "2027-01-01T13:04:23.899316+08:00",
    "policy": {
     "maxMarketAgeDays": 4.0,
     "requiredIndices": [
@@ -952,7 +952,7 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-31",
-  "builtAt": "2027-01-01 13:02:07"
+  "builtAt": "2027-01-01 13:04:33"
  },
  "freshness": {
   "builtAt": "2027-01-01 13:01:18",
@@ -1256,5 +1256,5 @@
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
- "extrasAsOf": "2027-01-01 12:49:23"
+ "extrasAsOf": "2027-01-01 13:01:18"
 }
