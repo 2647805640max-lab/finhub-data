@@ -1,7 +1,7 @@
 {
   "schema": "state/v1 (local-degraded)",
-  "generatedAt": "2027-01-01 12:26:16",
-  "ts": 1798777576731,
+  "generatedAt": "2027-01-01 12:31:51",
+  "ts": 1798777911741,
   "producer": "investment-os/tools/export-state.py（本机降级产出）",
   "runtime": {
     "source": "local-degraded",
@@ -9,12 +9,12 @@
     "degradedWhy": "本机契约缺 overseas/burst/causal/expanded/tunnelUrl 等字段源，与 VPS 链路状态无关",
     "linkState": "vps-ok",
     "linkProbe": [
-      "代理出网 HTTP 200 出口 104.223.115.5 (625ms)",
-      "SSH 104.223.115.5:22 可达 (203ms)"
+      "代理出网 HTTP 200 出口 104.223.115.5 (570ms)",
+      "SSH 104.223.115.5:22 可达 (164ms)"
     ],
-    "linkProbedAt": "2027-01-01 12:26:16",
+    "linkProbedAt": "2027-01-01 12:31:51",
     "reason": "VPS 链路实测可达（代理出网 + SSH 均通）；但该 state.json 仍由本机脚本产出，请确认 VPS 侧 run.py 是否已接管同一路径",
-    "observedAt": "2027-01-01 12:26:16",
+    "observedAt": "2027-01-01 12:31:51",
     "autoRestore": "VPS 恢复后 run.py 会覆盖同一路径 state.json（finhub-data），页面无需改动"
   },
   "degradedFields": [
@@ -29,7 +29,7 @@
   "provenance": {
     "market": {
       "file": "contracts/market-live.json",
-      "asOf": "2027-01-01 12:25:03"
+      "asOf": "2027-01-01 12:30:46"
     },
     "bonds": {
       "file": "contracts/factors-live.json",
@@ -37,15 +37,15 @@
     },
     "commodity": {
       "file": "contracts/market-live.json",
-      "asOf": "2027-01-01 12:25:03"
+      "asOf": "2027-01-01 12:30:46"
     },
     "discipline": {
       "file": "contracts/board.json",
-      "asOf": "2027-01-01 12:25:59"
+      "asOf": "2027-01-01 12:31:38"
     },
     "engine": {
       "file": "contracts/board.json（仅 action）",
-      "asOf": "2027-01-01 12:25:59"
+      "asOf": "2027-01-01 12:31:38"
     }
   },
   "market": {
@@ -87,7 +87,7 @@
         "note": "本机 market-live.json（腾讯指数源）"
       }
     ],
-    "asOf": "2027-01-01 12:25:03"
+    "asOf": "2027-01-01 12:30:46"
   },
   "bonds": {
     "F2": {
@@ -199,14 +199,14 @@
     "note": "本地降级：扩展行情（港/美/汇）未采集"
   },
   "freshness": {
-    "builtAt": "2027-01-01 12:26:16",
+    "builtAt": "2027-01-01 12:31:51",
     "worst": "critical",
     "staleCount": 1,
     "items": [
       {
         "id": "market-live.json",
         "label": "行情快照",
-        "asOf": "2027-01-01 12:25:03",
+        "asOf": "2027-01-01 12:30:46",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
@@ -222,7 +222,7 @@
       {
         "id": "board.json",
         "label": "看板契约",
-        "asOf": "2027-01-01 12:25:59",
+        "asOf": "2027-01-01 12:31:38",
         "ageDays": 0.0,
         "maxAgeDays": 0.25,
         "stale": false
