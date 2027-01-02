@@ -469,24 +469,33 @@
   "errors": null
  },
  "burst": {
-  "builtAt": "2027-01-02 12:52:17",
+  "builtAt": "2027-01-02 13:23:25",
   "poll": {
    "ok": true,
    "cached": false,
-   "newItems": 7,
+   "newItems": 13,
    "error": null
   },
   "cluster": {
    "windowHours": 6,
-   "recent": 160,
+   "recent": 162,
    "clusters": [
     {
-     "keyword": "爆炸声",
+     "keyword": "伊朗最高安全",
      "n": 3,
      "sample": [
-      "突发！原油暗盘直线拉升！特朗普下令对伊朗发动新一轮大规模空袭 伊朗多地传出爆炸声",
-      "伊朗多地传出爆炸声 德黑兰防空系统启动",
-      "伊拉克首都巴格达市区传出爆炸声"
+      "伊朗最高安全官员：将沉重打击所有参战方利益",
+      "伊朗最高安全官员称史无前例重击敌人",
+      "伊朗最高安全官员将向伊朗人民发表视频讲话"
+     ]
+    },
+    {
+     "keyword": "伊朗革命卫队",
+     "n": 3,
+     "sample": [
+      "伊朗革命卫队宣布对美以发动第二波和第三波攻势",
+      "伊朗革命卫队对美以发动第4波打击",
+      "伊朗革命卫队说禁止油轮停靠海湾和阿曼湾港口"
      ]
     }
    ]
@@ -498,6 +507,7 @@
     "confidence": "mid",
     "keywords": [
      "袭击",
+     "冲突",
      "中东"
     ],
     "clusterDocs": 0,
@@ -516,7 +526,7 @@
     "reason": "已 261 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-22 16:00",
-    "ageHours": 260.9
+    "ageHours": 261.4
    },
    {
     "key": "chain",
@@ -524,14 +534,14 @@
     "reason": "已 789 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 788.9
+    "ageHours": 789.4
    }
   ],
   "incomplete": false,
   "rule": "单条快讯永不触发推演；假设卡只是待验证项，不改 action；缺口优先于结论"
  },
  "freshness": {
-  "builtAt": "2027-01-02 12:52:17",
+  "builtAt": "2027-01-02 13:23:25",
   "inSession": false,
   "items": [
    {
@@ -539,7 +549,7 @@
     "name": "A股四大指数",
     "tier": "quote",
     "source": "新浪实时（本机）/ VPS",
-    "asof": "2027-01-02 12:25",
+    "asof": "2027-01-02 12:55",
     "ageHours": 0.5,
     "valid": true,
     "limitHours": 26,
@@ -553,7 +563,7 @@
     "tier": "daily",
     "source": "东财 datacenter（收盘口径，唯一记录源）",
     "asof": "2026-12-31 16:00",
-    "ageHours": 44.9,
+    "ageHours": 45.4,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "中国10Y 超过 40 小时未更新（含一个交易日）；美债 T+1，放宽到 96 小时",
@@ -565,7 +575,7 @@
     "name": "商品盘中观测",
     "tier": "quote",
     "source": "新浪 hf_（非判定口径）",
-    "asof": "2027-01-02 12:51",
+    "asof": "2027-01-02 13:22",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -578,7 +588,7 @@
     "name": "投资引擎裁决",
     "tier": "daily",
     "source": "invest-engine core_engine_v1_1（收盘序列）",
-    "asof": "2027-01-02 12:51",
+    "asof": "2027-01-02 13:22",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 96,
@@ -591,8 +601,8 @@
     "name": "扩展指数/商品主力",
     "tier": "quote",
     "source": "VPS 海外层 / 新浪",
-    "asof": "2027-01-02 12:25",
-    "ageHours": 0.4,
+    "asof": "2027-01-02 12:55",
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -604,7 +614,7 @@
     "name": "海外宏观（VIX/美元/金/美债）",
     "tier": "quote",
     "source": "Yahoo + FRED（VPS 直连）",
-    "asof": "2027-01-02 12:25",
+    "asof": "2027-01-02 12:55",
     "ageHours": 0.5,
     "valid": true,
     "limitHours": 96,
@@ -617,8 +627,8 @@
     "name": "因子推演（因果层 C1-C4）",
     "tier": "daily",
     "source": "macro_causal.build（东财+腾讯日线）",
-    "asof": "2027-01-02 12:25",
-    "ageHours": 0.4,
+    "asof": "2027-01-02 12:55",
+    "ageHours": 0.5,
     "valid": true,
     "limitHours": 96,
     "invalidIf": "超过 40 小时未重建",
@@ -631,7 +641,7 @@
     "tier": "daily",
     "source": "~/projects/daily-news/digest_*.md",
     "asof": "2027-01-02 16:00",
-    "ageHours": -3.1,
+    "ageHours": -2.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "digest 不是当天的（超过 40 小时）或条目为空",
@@ -644,7 +654,7 @@
     "tier": "daily",
     "source": "DeepSeek 打分（按 digest 日期缓存）",
     "asof": "2027-01-02 16:00",
-    "ageHours": -3.1,
+    "ageHours": -2.6,
     "valid": true,
     "limitHours": 40,
     "invalidIf": "与 digest 不同日 / 打分报错",
@@ -657,7 +667,7 @@
     "tier": "manual",
     "source": "手工登记（券商/建行/支付宝）+ ~/.dsh/finwatch",
     "asof": "2026-12-22 16:00",
-    "ageHours": 260.9,
+    "ageHours": 261.4,
     "valid": false,
     "limitHours": 168,
     "invalidIf": "超过 7 天未更新（手工快照，不自动采）",
@@ -669,7 +679,7 @@
     "name": "告警",
     "tier": "quote",
     "source": "finwatch alerts.json",
-    "asof": "2027-01-02 12:51",
+    "asof": "2027-01-02 13:22",
     "ageHours": 0.0,
     "valid": true,
     "limitHours": 168,
@@ -683,7 +693,7 @@
     "tier": "daily",
     "source": "C:/Users/26478/projects/q4-2026/reports/chain-model.md + daily-log",
     "asof": "2026-11-30 16:00",
-    "ageHours": 788.9,
+    "ageHours": 789.4,
     "valid": false,
     "limitHours": 96,
     "invalidIf": "超过 96 小时未更新",
@@ -698,7 +708,7 @@
     "reason": "已 261 小时未更新（阈值 168h）",
     "hard": false,
     "asof": "2026-12-22 16:00",
-    "ageHours": 260.9
+    "ageHours": 261.4
    },
    {
     "key": "chain",
@@ -706,7 +716,7 @@
     "reason": "已 789 小时未更新（阈值 96h）",
     "hard": false,
     "asof": "2026-11-30 16:00",
-    "ageHours": 788.9
+    "ageHours": 789.4
    }
   ],
   "counts": {
@@ -1201,7 +1211,21 @@
   },
   "rule": "因果因子（有机制+历史可复现）可改 action；相关因子只进评分，永不投票",
   "asof": "2026-12-31",
-  "builtAt": "2027-01-02 12:55:53"
+  "builtAt": "2027-01-02 12:55:53",
+  "yields": {
+   "record": {
+    "value": 5.21,
+    "date": "2026-12-31",
+    "src": "东财 datacenter"
+   },
+   "check": {
+    "value": 5.06,
+    "date": "2026-12-30",
+    "src": "FRED"
+   },
+   "deltaBp": 15.0,
+   "verdict": "日期不同（记录源 2026-12-31 / 校验源 2026-12-30），差值 +15bp 属 T+1 差异，不视为矛盾"
+  }
  },
  "integrity": {
   "ok": true,
@@ -1216,5 +1240,27 @@
   "degraded": false,
   "reason": null,
   "observedAt": "2027-01-02 13:23:04"
- }
+ },
+ "discipline": {
+  "status": "NON_COMPLIANT",
+  "strictRiskPct": 13.69,
+  "strictRiskCapPct": 15,
+  "targetStrictRiskPct": 15,
+  "goldPct": 45.11,
+  "goldAlertPct": 30,
+  "goldMaxPct": 35,
+  "thesisGate": "valid",
+  "breaches": [
+   "G1_GOLD_CONCENTRATION"
+  ]
+ },
+ "externalSignal": {
+  "marketAction": "WAIT",
+  "addRiskAllowed": false,
+  "marketRegime": "external-caution",
+  "confidence": "observed"
+ },
+ "combined": "REBALANCE_DOWN",
+ "disciplineAsOf": "2026-12-22",
+ "disciplineGeneratedAt": "2027-01-02T05:23:30.143Z"
 }
